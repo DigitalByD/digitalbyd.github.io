@@ -1903,21 +1903,37 @@ body.dd-home .dd-phone-screen iframe {
     }
 }
 
-/* The homepage hero no longer includes the editorial image panel. */
-body.dd-home:not(.dd-shop) .dd-hero {
+/* Text-only hero (used when the hero has no .dd-hero-visual panel). */
+body.dd-home:not(.dd-shop) .dd-hero.dd-hero-text-only {
     display: flex;
     min-height: min(640px, calc(100svh - 86px));
     align-items: center;
     padding: clamp(44px, 8vw, 96px) 0;
 }
 
-body.dd-home:not(.dd-shop) .dd-hero-copy {
+body.dd-home:not(.dd-shop) .dd-hero.dd-hero-text-only .dd-hero-copy {
     max-width: 700px;
 }
 
 @media (max-width: 800px) {
-    body.dd-home:not(.dd-shop) .dd-hero {
+    body.dd-home:not(.dd-shop) .dd-hero.dd-hero-text-only {
         min-height: auto;
         padding: 42px 0;
     }
+}
+
+/* Hero previews are buttons that open the phone preview. */
+body.dd-home button.dd-hero-image {
+    cursor: pointer;
+    font: inherit;
+    transition: transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s ease;
+}
+body.dd-home button.dd-hero-image:hover,
+body.dd-home button.dd-hero-image:focus-visible {
+    transform: translateY(-6px);
+    box-shadow: 0 32px 70px rgba(48,37,33,.18);
+}
+@media (prefers-reduced-motion: reduce) {
+    body.dd-home button.dd-hero-image { transition: none; }
+    body.dd-home button.dd-hero-image:hover { transform: none; }
 }

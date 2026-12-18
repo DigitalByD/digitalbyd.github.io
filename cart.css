@@ -479,3 +479,14 @@ body.dd-home.dd-cart-page .dd-footer {
     body.dd-home.dd-cart-page *::before,
     body.dd-home.dd-cart-page *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+/* Products without a preview image keep the same row layout. */
+body.dd-home.dd-cart-page .cart-item-placeholder {
+    display: grid;
+    place-items: center;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 34px;
+    font-style: italic;
+    color: #9a6a76;
+    background: linear-gradient(160deg, #f3ebe4, #e9dcd6);
+}

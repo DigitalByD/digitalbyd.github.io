@@ -1076,3 +1076,8 @@ textarea {
     scroll-behavior: auto !important;
   }
 }
+
+/* Decorative glows must never cause horizontal scrolling on phones. */
+.response-shell {
+  overflow-x: clip;
+}

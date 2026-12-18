@@ -3,16 +3,29 @@
     const ORDER_KEY = "digitalbyd-last-order";
     const FORMSPREE_ENDPOINT = "https://formspree.io/f/mvkkqonk";
 
+    function escapeHtml(value) {
+        return String(value == null ? "" : value).replace(/[&<>"']/g, function(ch) {
+            return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
+        });
+    }
+
     function loadCart() {
         try {
-            return JSON.parse(localStorage.getItem(CART_KEY)) || [];
+            const cart = JSON.parse(localStorage.getItem(CART_KEY));
+            return Array.isArray(cart) ? cart.filter(function(item) {
+                return item && item.key && Number(item.quantity) > 0;
+            }) : [];
         } catch (error) {
             return [];
         }
     }
 
     function saveCart(cart) {
-        localStorage.setItem(CART_KEY, JSON.stringify(cart));
+        try {
+            localStorage.setItem(CART_KEY, JSON.stringify(cart));
+        } catch (error) {
+            // Storage can be unavailable (private mode); the cart then lives only for this page.
+        }
         renderCartBadges();
     }
 
@@ -44,7 +57,7 @@
             const formErrors = result && Array.isArray(result.errors)
                 ? result.errors.map(function(item) { return item.message; }).filter(Boolean).join(" ")
                 : "";
-            throw new Error(formErrors || "Trimiterea nu a fost acceptată de Formspree.");
+            throw new Error(formErrors || "Trimiterea nu a fost acceptată.");
         }
 
         return result;
@@ -113,7 +126,7 @@
         }
 
         saveCart(cart);
-        showToast(item.name + " a fost adaugat in cos");
+        showToast(item.name + " a fost adăugat în coș");
     }
 
     function addSimpleProduct(button) {
@@ -241,25 +254,28 @@
         }
 
         itemsHost.innerHTML = cart.map(function(item) {
+            const key = escapeHtml(item.key);
             return [
-                '<article class="cart-item">',
-                item.image ? '<img class="cart-item-image" src="' + item.image + '" alt="' + item.name + '">' : "",
+                '<article class="cart-item' + (item.image ? "" : " cart-item-no-image") + '">',
+                item.image
+                    ? '<img class="cart-item-image" src="' + escapeHtml(item.image) + '" alt="' + escapeHtml(item.name) + '" loading="lazy">'
+                    : '<span class="cart-item-image cart-item-placeholder" aria-hidden="true">' + escapeHtml((item.name || "D").charAt(0)) + "</span>",
                 '<div class="cart-item-body">',
                 '<div class="cart-item-head">',
                 '<div>',
-                '<span class="cart-item-category">' + item.category + "</span>",
-                "<h3>" + item.name + "</h3>",
-                item.note ? '<p class="cart-item-note">' + item.note + "</p>" : "",
+                '<span class="cart-item-category">' + escapeHtml(item.category) + "</span>",
+                "<h3>" + escapeHtml(item.name) + "</h3>",
+                item.note ? '<p class="cart-item-note">' + escapeHtml(item.note) + "</p>" : "",
                 "</div>",
                 '<strong class="cart-item-price">' + formatPrice(item.price) + "</strong>",
                 "</div>",
                 '<div class="cart-item-actions">',
                 '<div class="cart-qty">',
-                '<button type="button" onclick="DigitalByDStore.changeQuantity(\'' + item.key + '\', -1)">-</button>',
-                "<span>" + item.quantity + "</span>",
-                '<button type="button" onclick="DigitalByDStore.changeQuantity(\'' + item.key + '\', 1)">+</button>',
+                '<button type="button" data-cart-action="decrease" data-cart-key="' + key + '" aria-label="Scade cantitatea pentru ' + escapeHtml(item.name) + '">−</button>',
+                '<span aria-live="polite">' + Number(item.quantity) + "</span>",
+                '<button type="button" data-cart-action="increase" data-cart-key="' + key + '" aria-label="Crește cantitatea pentru ' + escapeHtml(item.name) + '">+</button>',
                 "</div>",
-                '<button class="text-button" type="button" onclick="DigitalByDStore.removeItem(\'' + item.key + '\')">Sterge</button>',
+                '<button class="text-button" type="button" data-cart-action="remove" data-cart-key="' + key + '">Șterge</button>',
                 "</div>",
                 "</div>",
                 "</article>"
@@ -278,6 +294,21 @@
         if (submitButton) {
             submitButton.disabled = false;
         }
+    }
+
+    function bindCartActions() {
+        const itemsHost = document.querySelector("[data-cart-items]");
+        if (!itemsHost) return;
+
+        itemsHost.addEventListener("click", function(event) {
+            const button = event.target.closest("[data-cart-action]");
+            if (!button) return;
+            const key = button.dataset.cartKey;
+            const action = button.dataset.cartAction;
+            if (action === "increase") changeQuantity(key, 1);
+            if (action === "decrease") changeQuantity(key, -1);
+            if (action === "remove") removeItem(key);
+        });
     }
 
     function bindCheckoutForm() {
@@ -300,7 +331,7 @@
 
             if (!cart.length) {
                 event.preventDefault();
-                showToast("Cosul este gol");
+                showToast("Coșul este gol");
                 return;
             }
 
@@ -369,6 +400,9 @@
 
             try {
                 await sendFormspree(form, formData);
+
+                saveCart([]);
+                renderCartPage();
 
                 if (successPanel) {
                     if (successCopy) {
@@ -461,20 +495,25 @@
         const raw = localStorage.getItem(ORDER_KEY);
 
         if (!raw) {
-            host.innerHTML = '<p class="payment-empty">Nu exista inca o comanda trimisa din cos.</p>';
+            host.innerHTML = '<p class="payment-empty">Nu există încă o comandă trimisă din coș.</p>';
             if (totalHost) {
                 totalHost.textContent = formatPrice(0);
             }
             if (paymentCopy) {
-                paymentCopy.textContent = "Dupa trimiterea comenzii, aici apare mesajul de confirmare si urmatorii pasi.";
+                paymentCopy.textContent = "După trimiterea comenzii, aici apar mesajul de confirmare și pașii următori.";
             }
             if (paymentStatus) {
-                paymentStatus.textContent = "Trimite mai intai comanda din cos pentru a putea continua.";
+                paymentStatus.textContent = "Trimite mai întâi comanda din coș pentru a putea continua.";
             }
             return;
         }
 
-        const order = JSON.parse(raw);
+        let order = {};
+        try {
+            order = JSON.parse(raw) || {};
+        } catch (error) {
+            order = {};
+        }
 
         if (totalHost) {
             totalHost.textContent = formatPrice(order.total || 0);
@@ -483,7 +522,7 @@
         host.innerHTML = (order.items || []).map(function(item) {
             return [
                 '<div class="payment-line">',
-                "<strong>" + item.name + "</strong>",
+                "<strong>" + escapeHtml(item.name) + "</strong>",
                 "<span>" + item.quantity + " x " + formatPrice(item.price) + "</span>",
                 "</div>"
             ].join("");
@@ -508,16 +547,17 @@
         }
 
         if (paymentCopy) {
-            paymentCopy.textContent = "Iti multumim pentru comanda. In urmatoarele 1-2 zile vei fi contactat pentru plata si pentru stabilirea tuturor detaliilor finale.";
+            paymentCopy.textContent = "Îți mulțumim pentru comandă. În următoarele 1–2 zile te vom contacta pentru plată și pentru stabilirea tuturor detaliilor finale.";
         }
         if (paymentStatus) {
-            paymentStatus.textContent = "Vei primi telefonic sau pe email toate informatiile despre plata si despre pasii urmatori.";
+            paymentStatus.textContent = "Vei primi telefonic sau pe email toate informațiile despre plată și despre pașii următori.";
         }
     }
 
     document.addEventListener("DOMContentLoaded", function() {
         renderCartBadges();
         renderCartPage();
+        bindCartActions();
         bindCheckoutForm();
         bindEmailForms();
         renderPaymentPage();

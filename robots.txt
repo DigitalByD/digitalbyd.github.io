@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /cosul-meu.html
+Disallow: /plata.html
+
+Sitemap: https://digitalbyd.com/sitemap.xml

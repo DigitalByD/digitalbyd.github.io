@@ -51,7 +51,7 @@ body::after {
 body::before {
   background:
     linear-gradient(180deg, rgba(17, 11, 8, 0.4), rgba(17, 11, 8, 0.72)),
-    url("img/bg.jpg") center top / cover no-repeat;
+    url("img/bg.webp") center top / cover no-repeat;
   opacity: 0.22;
 }
 
