@@ -2,11 +2,12 @@
 <html lang="ro">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Coșul meu | DigitalByD Studio</title>
     <meta name="description" content="Revizuiește produsele alese și trimite comanda ta către DigitalByD Studio.">
-    <link rel="canonical" href="https://digitalbyd.com/cosul-meu.html">
     <meta name="robots" content="noindex, follow">
+    <meta name="theme-color" content="#FBF8F3">
+    <link rel="canonical" href="https://digitalbyd.com/cosul-meu.html">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -21,208 +22,187 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="DigitalByD Studio – invitații digitale pentru nuntă și botez">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="theme-color" content="#F8F5F0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="homepage.css">
-    <link rel="stylesheet" href="cart.css">
-    <link rel="stylesheet" href="premium.css">
-    <script src="premium.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/site.css?v=20261218">
+    <script src="js/site.js?v=20261218" defer></script>
 </head>
-<body class="dd-home dd-cart-page">
-    <header class="dd-header">
-        <div class="dd-nav">
-            <a href="index.html" class="dd-brand" aria-label="DigitalByD Studio - Acasă">
-                <span class="dd-brand-main">digital<span>by</span>d</span>
-                <span class="dd-brand-sub">INVITATION STUDIO</span>
+<body>
+<a class="skip-link" href="#main">Sari la conținut</a>
+<div class="topbar">
+    <div class="wrap topbar-inner">
+        <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg> Previzualizare gratuită pentru fiecare model</span>
+        <span class="topbar-sep" aria-hidden="true"></span>
+        <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg> Fără plată online</span>
+        <span class="topbar-sep" aria-hidden="true"></span>
+        <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg> Răspuns în 1–2 zile</span>
+    </div>
+</div>
+<header class="site-header" data-header>
+    <div class="wrap header-inner">
+        <a href="index.html" class="brand" aria-label="DigitalByD Studio – pagina principală">
+            <span class="brand-word">digital<em>by</em>d</span>
+            <span class="brand-sub">Invitation Studio</span>
+        </a>
+        <nav class="main-nav" id="mainNav" aria-label="Navigare principală">
+            <div class="main-nav-links">
+                <a href="shop.html#nunta" data-nav="nunta">Nuntă</a>
+                <a href="shop.html#botez" data-nav="botez">Botez</a>
+                <a href="shop.html#evenimente" data-nav="evenimente">Evenimente</a>
+                <a href="shop.html#extra" data-nav="extra">QR & extra</a>
+                <a href="index.html#preturi" data-nav="preturi">Prețuri</a>
+                <a href="contact.html" data-nav="contact">Contact</a>
+            </div>
+            <div class="main-nav-foot">
+                <a href="contact.html" class="btn btn-dark">Comandă personalizată <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                <p>Previzualizare gratuită · Fără plată online · Răspuns în 1–2 zile</p>
+            </div>
+        </nav>
+        <div class="header-actions">
+            <a href="contact.html" class="btn btn-outline btn-sm header-cta">Comandă personalizată</a>
+            <a href="cosul-meu.html" class="cart-button" data-cart-link aria-label="Coșul meu">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+                <span class="cart-count is-empty" data-cart-count>0</span>
             </a>
-
-            <a href="cosul-meu.html" class="dd-mobile-cart" data-cart-link aria-label="Deschide coșul meu" aria-current="page">
-                Coșul meu <span class="cart-count is-empty" data-cart-count>0</span>
-            </a>
-
-            <button class="dd-menu-toggle" id="menuToggle" type="button"
-                    aria-label="Deschide meniul" aria-expanded="false" aria-controls="mainNav">
+            <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mainNav" aria-label="Deschide meniul">
                 <span></span><span></span>
             </button>
-
-            <nav class="dd-nav-links" id="mainNav" aria-label="Navigare principală">
-                <a href="index.html">Acasă</a>
-                <a href="shop.html">Magazin</a>
-                <a href="cosul-meu.html" class="dd-cart-link is-active" data-cart-link aria-current="page">
-                    Coș <span class="cart-count is-empty" data-cart-count>0</span>
-                </a>
-            </nav>
         </div>
-    </header>
+    </div>
+</header>
+<main id="main" class="cart-page">
+    <section class="page-hero page-hero-compact">
+        <div class="wrap">
+            <ol class="checkout-steps" aria-label="Pașii comenzii">
+                <li class="is-active"><span>1</span> Coș</li>
+                <li class="is-active"><span>2</span> Datele tale</li>
+                <li><span>3</span> Confirmare în 1–2 zile</li>
+            </ol>
+            <h1>Coșul <em>tău.</em></h1>
+            <p class="page-lead">Verifică produsele alese și lasă-ne datele de contact. Nu plătești nimic acum: te contactăm pentru confirmare și personalizare.</p>
+        </div>
+    </section>
 
-    <main>
-        <section class="dd-cart-intro" aria-labelledby="cart-title">
-            <div class="dd-cart-intro-copy">
-                <p class="dd-eyebrow">DIGITALBYD STUDIO · COMANDA TA</p>
-                <h1 id="cart-title">Coșul tău.<br><em>Pasul spre o zi specială.</em></h1>
-                <p>Verifică produsele alese și lasă-ne detaliile pentru personalizare. Revenim cu confirmarea și pașii următori.</p>
-            </div>
-            <div class="dd-cart-next-step">
-                <span class="dd-cart-next-label">CE URMEAZĂ</span>
-                <div class="dd-cart-step-line" aria-hidden="true"><span></span><i></i></div>
-                <div class="dd-cart-step-copy">
-                    <span><strong>01</strong> Comanda ta</span>
-                    <span><strong>02</strong> Confirmare și detalii</span>
+    <section class="section section-flush">
+        <div class="wrap cart-layout">
+            <section class="cart-panel" aria-labelledby="cartProductsTitle">
+                <div class="cart-panel-head">
+                    <div>
+                        <h2 id="cartProductsTitle">Produse alese</h2>
+                        <p data-cart-items-count>0 produse</p>
+                    </div>
+                    <button class="text-button" type="button" data-clear-cart onclick="DigitalByDStore.clearCart()">Golește coșul</button>
                 </div>
-                <p>Primești răspuns pe email sau telefon pentru plata și pregătirea comenzii.</p>
-            </div>
-        </section>
+                <div class="cart-empty" data-cart-empty>
+                    <span class="cart-empty-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></span>
+                    <h3>Coșul tău este gol.</h3>
+                    <p>Alege un model din colecție, deschide previzualizarea și adaugă-l în coș cu pachetul dorit.</p>
+                    <a class="btn btn-dark" href="shop.html">Descoperă colecția <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                </div>
+                <div class="cart-items-list" data-cart-items aria-live="polite"></div>
+                <a class="link-arrow link-back" href="shop.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Continuă cumpărăturile</a>
+            </section>
 
-        <section class="dd-cart-content" aria-label="Produse și datele comenzii">
-            <div class="dd-cart-layout">
-                <section class="dd-cart-panel" aria-labelledby="cart-products-title">
-                    <div class="dd-cart-panel-head">
-                        <div>
-                            <p class="dd-eyebrow">SELECȚIA TA</p>
-                            <h2 id="cart-products-title">Produse alese</h2>
-                            <p class="dd-cart-count" data-cart-items-count>0 produse</p>
-                        </div>
-                        <button class="dd-cart-clear" type="button" data-clear-cart
-                                onclick="DigitalByDStore.clearCart()">Golește coșul</button>
+            <aside class="checkout-panel" aria-labelledby="checkoutTitle">
+                <h2 id="checkoutTitle">Finalizează comanda</h2>
+                <dl class="totals">
+                    <div><dt>Subtotal</dt><dd data-cart-subtotal>0 RON</dd></div>
+                    <div class="totals-total"><dt>Total estimativ</dt><dd data-cart-total>0 RON</dd></div>
+                </dl>
+                <p class="totals-note">Prețul final se confirmă împreună, după stabilirea detaliilor.</p>
+
+                <div class="checkout-success" data-checkout-success hidden tabindex="-1">
+                    <span class="success-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                    <h3>Mulțumim pentru comandă!</h3>
+                    <p data-checkout-success-copy>Comanda ta se trimite acum.</p>
+                    <a class="btn btn-dark btn-block" href="shop.html">Înapoi la colecție <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                </div>
+
+                <form class="form" action="https://formspree.io/f/mvkkqonk" method="POST" data-checkout-form>
+                    <input type="hidden" name="subject" value="Comandă nouă DigitalByD">
+                    <textarea name="order-summary" hidden></textarea>
+                    <input type="hidden" name="order-total" value="">
+                    <input type="hidden" name="order-count" value="">
+                    <div class="form-grid">
+                        <label class="field field-wide">
+                            <span>Nume complet <b aria-hidden="true">*</b></span>
+                            <input type="text" name="name" autocomplete="name" required>
+                        </label>
+                        <label class="field">
+                            <span>Email <b aria-hidden="true">*</b></span>
+                            <input type="email" name="email" autocomplete="email" required>
+                        </label>
+                        <label class="field">
+                            <span>Telefon <b aria-hidden="true">*</b></span>
+                            <input type="tel" name="phone" autocomplete="tel" placeholder="07xx xxx xxx" required>
+                        </label>
+                        <label class="field">
+                            <span>Tipul evenimentului <b aria-hidden="true">*</b></span>
+                            <select name="event-type" required>
+                                <option value="Nunta">Nuntă</option>
+                                <option value="Botez">Botez</option>
+                                <option value="Eveniment privat">Eveniment privat</option>
+                                <option value="Save the Date">Save the Date</option>
+                                <option value="Wedding Planner">Wedding Planner</option>
+                            </select>
+                        </label>
+                        <label class="field">
+                            <span>Data evenimentului</span>
+                            <input type="text" name="event-date" placeholder="Ex.: 14 iunie 2027">
+                        </label>
+                        <label class="field field-wide">
+                            <span>Mesaj sau preferințe</span>
+                            <textarea name="message" rows="3" placeholder="Nume, culori, locație sau alte detalii utile."></textarea>
+                        </label>
                     </div>
+                    <button class="btn btn-dark btn-block" type="submit" data-cart-submit>Trimite comanda <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                    <p class="dd-checkout-note form-note">Fără plată online. Te contactăm pentru confirmare și detalii.</p>
+                </form>
+            </aside>
+        </div>
+    </section>
+</main>
 
-                    <div class="dd-cart-empty" data-cart-empty>
-                        <span class="dd-cart-empty-mark" aria-hidden="true">D.</span>
-                        <h3>Coșul tău este încă gol.</h3>
-                        <p>Alege modelul care vi se potrivește, apoi îl poți personaliza aici.</p>
-                        <a class="dd-button dd-button-dark" href="shop.html">Descoperă magazinul <span><svg class="dd-arrow-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>
-                    </div>
-
-                    <div class="cart-items-list" data-cart-items aria-live="polite"></div>
-
-                    <a class="dd-cart-continue" href="shop.html"><span aria-hidden="true">←</span> Înapoi la magazin</a>
-                </section>
-
-                <aside class="dd-checkout-panel" aria-labelledby="checkout-title">
-                    <p class="dd-eyebrow">ULTIMUL PAS</p>
-                    <h2 id="checkout-title">Trimite comanda</h2>
-                    <p class="dd-checkout-intro">Completează datele de contact. Comanda ajunge la noi, iar noi revenim pentru confirmare.</p>
-
-                    <div class="dd-cart-total">
-                        <span>Subtotal produse</span>
-                        <strong class="dd-cart-subtotal" data-cart-subtotal>0 lei</strong>
-                        <span class="dd-cart-total-final">Total estimativ</span>
-                        <strong data-cart-total>0 lei</strong>
-                        <small>Prețurile finale și detaliile de livrare le confirmăm împreună.</small>
-                    </div>
-
-                    <div class="dd-checkout-success" data-checkout-success hidden tabindex="-1" role="status" aria-live="polite">
-                        <span class="dd-checkout-success-mark" aria-hidden="true">✓</span>
-                        <p class="dd-eyebrow">COMANDĂ TRIMISĂ</p>
-                        <h3>Mulțumim pentru comandă!</h3>
-                        <p data-checkout-success-copy>Comanda ta se trimite acum. Te vom contacta în următoarele 1–2 zile pe email sau telefon pentru confirmare și detaliile personalizării.</p>
-                        <a class="dd-button dd-button-dark" href="shop.html">Înapoi la magazin <span><svg class="dd-arrow-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>
-                    </div>
-
-                    <form action="https://formspree.io/f/mvkkqonk" method="POST" data-checkout-form>
-                        <input type="hidden" name="subject" value="Comandă nouă DigitalByD">
-                        <textarea name="order-summary" hidden></textarea>
-                        <input type="hidden" name="order-total" value="">
-                        <input type="hidden" name="order-count" value="">
-
-                        <div class="dd-checkout-fields">
-                            <p class="dd-field">
-                                <label for="customer-name">Numele complet <span>*</span></label>
-                                <input id="customer-name" type="text" name="name" autocomplete="name" required>
-                            </p>
-                            <p class="dd-field">
-                                <label for="customer-email">Email <span>*</span></label>
-                                <input id="customer-email" type="email" name="email" autocomplete="email" required>
-                            </p>
-                            <p class="dd-field">
-                                <label for="customer-phone">Telefon <span>*</span></label>
-                                <input id="customer-phone" type="tel" name="phone" autocomplete="tel" placeholder="Ex.: 07xx xxx xxx" required>
-                            </p>
-                            <p class="dd-field">
-                                <label for="event-type">Tipul evenimentului <span>*</span></label>
-                                <select id="event-type" name="event-type" required>
-                                    <option value="Nunta">Nuntă</option>
-                                    <option value="Botez">Botez</option>
-                                    <option value="Eveniment privat">Eveniment privat</option>
-                                    <option value="Save the Date">Save the Date</option>
-                                    <option value="Wedding Planner">Wedding Planner</option>
-                                </select>
-                            </p>
-                            <p class="dd-field dd-field-wide">
-                                <label for="event-date">Data evenimentului</label>
-                                <input id="event-date" type="text" name="event-date" placeholder="Ex.: 14 iunie 2026">
-                            </p>
-                            <p class="dd-field dd-field-wide">
-                                <label for="order-message">Mesaj sau preferințe</label>
-                                <textarea id="order-message" name="message" rows="3" placeholder="Modelul dorit, culori, nume, locație sau alte detalii utile."></textarea>
-                            </p>
-                        </div>
-
-                        <button class="dd-checkout-submit" type="submit" data-cart-submit>
-                            Trimite comanda <span aria-hidden="true"><svg class="dd-arrow-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5 4h7v7" /></svg></span>
-                        </button>
-                        <p class="dd-checkout-note">Fără plată online acum. Te contactăm pentru confirmare și detalii.</p>
-                    </form>
-                </aside>
-            </div>
-        </section>
-    </main>
-
-    <footer class="dd-footer dd-footer-rich">
-        <div class="dd-footer-top">
-            <div class="dd-footer-about">
-                <a href="index.html" class="dd-footer-brand">digital<span>by</span>d</a>
-                <p>Invitații digitale pentru nuntă, botez și evenimente speciale, create cu grijă pentru momentele pe care vrei să le ții minte.</p>
-                <a href="shop.html#cerere-personalizata" class="dd-underlined-link">Cere o invitație personalizată <span>→</span></a>
-            </div>
-            <nav class="dd-footer-col" aria-label="Colecție">
-                <span class="dd-footer-title">COLECȚIE</span>
-                <a href="shop.html#invitatii-nunta">Invitații de nuntă</a>
-                <a href="shop.html#invitatii-botez">Invitații de botez</a>
-                <a href="shop.html#evenimente-private">Evenimente private</a>
-                <a href="shop.html#qr-uri">QR pentru amintiri</a>
+<footer class="site-footer">
+    <div class="wrap footer-cta">
+        <div>
+            <p class="eyebrow">Invitația voastră, creată de la zero</p>
+            <h2>Nu găsiți exact ce vă doriți?<br><em>Îl creăm împreună.</em></h2>
+        </div>
+        <a href="contact.html" class="btn btn-light">Cere o ofertă personalizată <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="wrap footer-main">
+        <div class="footer-about">
+            <a href="index.html" class="brand brand-light" aria-label="DigitalByD Studio">
+                <span class="brand-word">digital<em>by</em>d</span>
+                <span class="brand-sub">Invitation Studio</span>
+            </a>
+            <p>Invitații digitale pentru nuntă, botez și evenimente speciale, create cu grijă pentru momentele pe care vrei să le ții minte.</p>
+        </div>
+        <nav class="footer-col" aria-label="Colecție">
+            <span class="footer-title">Colecție</span>
+                <a href="shop.html#nunta">Invitații de nuntă</a>
+                <a href="shop.html#botez">Invitații de botez</a>
+                <a href="shop.html#evenimente">Evenimente private</a>
+                <a href="shop.html#qr">QR pentru poze și video</a>
                 <a href="shop.html#save-the-date">Save the Date</a>
-                <a href="shop.html#wedding-planner">Wedding Planner</a>
-            </nav>
-            <nav class="dd-footer-col" aria-label="Studio">
-                <span class="dd-footer-title">STUDIO</span>
-                <a href="index.html">Acasă</a>
-                <a href="shop.html">Magazin</a>
-                <a href="shop.html#pachete">Pachete și prețuri</a>
-                <a href="cosul-meu.html">Coșul meu</a>
-            </nav>
-        </div>
-        <div class="dd-footer-bottom">
-            <span>© 2026 DigitalByD Studio. Toate drepturile rezervate.</span>
-            <span>Invitații digitale pentru momente speciale.</span>
-        </div>
-    </footer>
-
-    <script src="storefront.js"></script>
-    <script>
-        (function() {
-            const menuToggle = document.getElementById("menuToggle");
-            const mainNav = document.getElementById("mainNav");
-            if (!menuToggle || !mainNav) return;
-
-            function closeMenu() {
-                mainNav.classList.remove("is-open");
-                menuToggle.setAttribute("aria-expanded", "false");
-                menuToggle.setAttribute("aria-label", "Deschide meniul");
-            }
-
-            menuToggle.addEventListener("click", function() {
-                const isOpen = mainNav.classList.toggle("is-open");
-                menuToggle.setAttribute("aria-expanded", String(isOpen));
-                menuToggle.setAttribute("aria-label", isOpen ? "Închide meniul" : "Deschide meniul");
-            });
-
-            mainNav.querySelectorAll("a").forEach(function(link) {
-                link.addEventListener("click", closeMenu);
-            });
-        })();
-    </script>
+                <a href="shop.html#planner">Wedding Planner</a>
+        </nav>
+        <nav class="footer-col" aria-label="Informații">
+            <span class="footer-title">Informații</span>
+            <a href="index.html#cum-functioneaza">Cum funcționează</a>
+            <a href="index.html#preturi">Pachete și prețuri</a>
+            <a href="index.html#intrebari">Întrebări frecvente</a>
+            <a href="contact.html">Comandă personalizată</a>
+            <a href="cosul-meu.html">Coșul meu</a>
+        </nav>
+    </div>
+    <div class="wrap footer-bottom">
+        <span>© 2026 DigitalByD Studio. Toate drepturile rezervate.</span>
+        <a href="#main" class="back-top">Înapoi sus <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    </div>
+</footer>
+<script src="storefront.js?v=20261218"></script>
 </body>
 </html>

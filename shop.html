@@ -2,19 +2,19 @@
 <html lang="ro">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Magazin | Invitații digitale DigitalByD Studio</title>
-    <meta name="description" content="Descoperă colecția DigitalByD de invitații digitale pentru nuntă și botez, pachete personalizate, coduri QR și materiale de organizare.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Colecția | Invitații digitale DigitalByD Studio</title>
+    <meta name="description" content="Toată colecția DigitalByD: invitații digitale de nuntă și botez, evenimente private, QR pentru amintiri, Save the Date și Wedding Planner.">
+    <meta name="theme-color" content="#FBF8F3">
     <link rel="canonical" href="https://digitalbyd.com/shop.html">
-    <meta name="theme-color" content="#F8F5F0">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="DigitalByD Studio">
     <meta property="og:locale" content="ro_RO">
-    <meta property="og:title" content="Magazin | Invitații digitale DigitalByD Studio">
-    <meta property="og:description" content="Descoperă colecția DigitalByD de invitații digitale pentru nuntă și botez, pachete personalizate, coduri QR și materiale de organizare.">
+    <meta property="og:title" content="Colecția | Invitații digitale DigitalByD Studio">
+    <meta property="og:description" content="Toată colecția DigitalByD: invitații digitale de nuntă și botez, evenimente private, QR pentru amintiri, Save the Date și Wedding Planner.">
     <meta property="og:url" content="https://digitalbyd.com/shop.html">
     <meta property="og:image" content="https://digitalbyd.com/img/og-digitalbyd.jpg">
     <meta property="og:image:width" content="1200">
@@ -23,1195 +23,532 @@
     <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="homepage.css">
-    <link rel="stylesheet" href="shop.css">
-    <link rel="stylesheet" href="premium.css">
-    <script src="premium.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/site.css?v=20261218">
+    <script src="js/site.js?v=20261218" defer></script>
 </head>
-<body class="dd-home dd-shop">
-<header class="dd-header">
-    <div class="dd-nav">
-        <a href="index.html" class="dd-brand" aria-label="DigitalByD Studio - Acasă">
-            <span class="dd-brand-main">digital<span>by</span>d</span>
-            <span class="dd-brand-sub">INVITATION STUDIO</span>
+<body>
+<a class="skip-link" href="#main">Sari la conținut</a>
+<div class="topbar">
+    <div class="wrap topbar-inner">
+        <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg> Previzualizare gratuită pentru fiecare model</span>
+        <span class="topbar-sep" aria-hidden="true"></span>
+        <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg> Fără plată online</span>
+        <span class="topbar-sep" aria-hidden="true"></span>
+        <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg> Răspuns în 1–2 zile</span>
+    </div>
+</div>
+<header class="site-header" data-header>
+    <div class="wrap header-inner">
+        <a href="index.html" class="brand" aria-label="DigitalByD Studio – pagina principală">
+            <span class="brand-word">digital<em>by</em>d</span>
+            <span class="brand-sub">Invitation Studio</span>
         </a>
-
-        <a href="cosul-meu.html" class="dd-mobile-cart" data-cart-link aria-label="Deschide coșul meu">
-            Coșul meu <span class="cart-count is-empty" data-cart-count>0</span>
-        </a>
-
-        <button class="dd-menu-toggle" id="menuToggle" type="button"
-                aria-label="Deschide meniul" aria-expanded="false" aria-controls="mainNav">
-            <span></span><span></span>
-        </button>
-
-        <nav class="dd-nav-links" id="mainNav" aria-label="Navigare principală">
-            <a href="index.html">Acasă</a>
-            <a href="shop.html" class="is-active">Magazin</a>
-            <a href="cosul-meu.html" class="dd-cart-link" data-cart-link>
-                Coș <span class="cart-count is-empty" data-cart-count>0</span>
-            </a>
+        <nav class="main-nav" id="mainNav" aria-label="Navigare principală">
+            <div class="main-nav-links">
+                <a href="shop.html#nunta" data-nav="nunta">Nuntă</a>
+                <a href="shop.html#botez" data-nav="botez">Botez</a>
+                <a href="shop.html#evenimente" data-nav="evenimente">Evenimente</a>
+                <a href="shop.html#extra" data-nav="extra">QR & extra</a>
+                <a href="index.html#preturi" data-nav="preturi">Prețuri</a>
+                <a href="contact.html" data-nav="contact">Contact</a>
+            </div>
+            <div class="main-nav-foot">
+                <a href="contact.html" class="btn btn-dark">Comandă personalizată <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                <p>Previzualizare gratuită · Fără plată online · Răspuns în 1–2 zile</p>
+            </div>
         </nav>
+        <div class="header-actions">
+            <a href="contact.html" class="btn btn-outline btn-sm header-cta">Comandă personalizată</a>
+            <a href="cosul-meu.html" class="cart-button" data-cart-link aria-label="Coșul meu">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+                <span class="cart-count is-empty" data-cart-count>0</span>
+            </a>
+            <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mainNav" aria-label="Deschide meniul">
+                <span></span><span></span>
+            </button>
+        </div>
     </div>
 </header>
-
-    <main>
-        <section class="dd-category-strip shop-category-strip" aria-label="Categorii magazin">
-            <span class="dd-strip-label">DESCOPERĂ</span>
-            <a href="#pachete">Pachete <span><svg class="dd-arrow-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>
-            <a href="#invitatii-nunta">Nuntă <span><svg class="dd-arrow-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>
-            <a href="#invitatii-botez">Botez <span><svg class="dd-arrow-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>
-            <a href="#evenimente-private">Evenimente <span><svg class="dd-arrow-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>
-            <a href="#qr-uri">QR-uri <span><svg class="dd-arrow-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>
-            <a href="#save-the-date">Save the Date <span><svg class="dd-arrow-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>
-            <a href="#wedding-planner">Planner <span><svg class="dd-arrow-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>
-        </section>
-
-        <section class="dd-collection portfolio-section" id="pachete" aria-labelledby="pricing-title">
-            <div class="dd-section-top">
-                <div>
-                    <p class="dd-eyebrow">01 / PACHETE</p>
-                    <h2 id="pricing-title">Alege nivelul<br><em>potrivit evenimentului.</em></h2>
-                </div>
-                <div class="dd-section-description">
-                    <p>Alege nivelul dorit, apoi selectează modelul. Prețul final și comanda sunt disponibile și în preview.</p>
-                </div>
-            </div>
-
-            <div class="price-grid">
-                <article class="price-card">
-                    <span class="tag">Basic</span>
-                    <h3>Pachet Basic</h3>
-                    <span class="price-range">100 - 150 lei</span>
-                    <ul>
-                        <li>Detaliile esențiale ale evenimentului</li>
-                        <li>Fără formular RSVP</li>
-                        <li>Confirmări prin contact</li>
-                    </ul>
-                    <button class="package-tier-button" type="button" onclick="choosePackage('Basic')">Alege o invitație Basic <span><svg class="dd-arrow-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5 4h7v7" /></svg></span></button>
-                </article>
-
-                <article class="price-card">
-                    <span class="tag">Standard</span>
-                    <h3>Pachet Standard</h3>
-                    <span class="price-range">200 lei</span>
-                    <ul>
-                        <li>Structură completă și interactivă</li>
-                        <li>Formular RSVP simplu</li>
-                        <li>Potrivit pentru majoritatea evenimentelor</li>
-                    </ul>
-                    <button class="package-tier-button" type="button" onclick="choosePackage('Standard')">Alege o invitație Standard <span><svg class="dd-arrow-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5 4h7v7" /></svg></span></button>
-                </article>
-
-                <article class="price-card">
-                    <span class="tag">Premium</span>
-                    <h3>Pachet Premium</h3>
-                    <span class="price-range">250 - 400 lei</span>
-                    <ul>
-                        <li>Personalizare avansată</li>
-                        <li>RSVP, animații și muzică</li>
-                        <li>Extra efecte vizuale</li>
-                    </ul>
-                    <button class="package-tier-button" type="button" onclick="choosePackage('Premium')">Alege o invitație Premium <span><svg class="dd-arrow-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5 4h7v7" /></svg></span></button>
-                </article>
-            </div>
-        </section>
-
-        <section class="dd-collection portfolio-section category-block" id="invitatii-nunta" aria-labelledby="wedding-title">
-            <div class="dd-section-top">
-                <div>
-                    <p class="dd-eyebrow">02 / COLECȚIA DE NUNTĂ</p>
-                    <h2 id="wedding-title">Invitații<br><em>de nuntă.</em></h2>
-                </div>
-                <div class="dd-section-description">
-                    <p>De la minimal la editorial: alege direcția care vi se potrivește, apoi selectează pachetul dorit.</p>
-                </div>
-            </div>
-
-            <div class="category-grid">
-                <article class="product-card-premium">
-                    <div class="product-card-visual">
-                        <img src="img/invitatii/minimalist-premium-preview.webp" alt="Minimalist Premium" loading="lazy">
-                    </div>
-                    <div class="product-card-body">
-                        <div class="product-card-meta">
-                            <span class="tag">Minimal</span>
-                            <span class="inv-card-kind">Nunta</span>
-                        </div>
-                        <h3>Minimalist Premium</h3>
-                        <p>Invitatie curata si eleganta, perfecta pentru telefon.</p>
-                        <div class="package-chooser" data-id="minimalist-premium" data-model="Minimalist Premium" data-category="Invitatie de nunta" data-image="img/invitatii/minimalist-premium-preview.webp">
-                            <label for="minimalist-package">Alege pachetul</label>
-                            <select class="package-select" id="minimalist-package">
-                                <option value="120" data-package="Basic" data-note="Fara formular, doar detaliile evenimentului si date de contact pentru confirmari.">Basic - 120 lei</option>
-                                <option value="200" data-package="Standard" data-note="Formular simplu de confirmare si structura mai completa.">Standard - 200 lei</option>
-                                <option value="320" data-package="Premium" data-note="Personalizare completa, formular RSVP, animatii si extra efecte.">Premium - 320 lei</option>
-                            </select>
-                            <p class="package-current-price" aria-live="polite"><span>Preț selectat</span><strong></strong></p>
-                            <div class="card-actions">
-                                <button class="btn-primary" type="button" onclick="DigitalByDStore.addConfiguredProduct(this)">Adaugă în coș</button>
-                                <button class="btn-secondary" type="button" onclick="openGallery('minimalist')">Vezi modelul</button>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product-card-premium">
-                    <div class="product-card-visual">
-                        <img src="img/invitatii/elegant-preview.webp" alt="Elegant" loading="lazy">
-                    </div>
-                    <div class="product-card-body">
-                        <div class="product-card-meta">
-                            <span class="tag">Lux</span>
-                            <span class="inv-card-kind">Nunta</span>
-                        </div>
-                        <h3>Elegant</h3>
-                        <p>Model luminos si rafinat, cu look clasic premium.</p>
-                        <div class="package-chooser" data-id="elegant" data-model="Elegant" data-category="Invitatie de nunta" data-image="img/invitatii/elegant-preview.webp">
-                            <label for="elegant-package">Alege pachetul</label>
-                            <select class="package-select" id="elegant-package">
-                                <option value="150" data-package="Basic" data-note="Varianta simpla, cu detalii clare si contact pentru confirmari.">Basic - 150 lei</option>
-                                <option value="200" data-package="Standard" data-note="Formular simplu si prezentare adaptata modelului.">Standard - 200 lei</option>
-                                <option value="350" data-package="Premium" data-note="Personalizare premium, RSVP complet, animatii si muzica.">Premium - 350 lei</option>
-                            </select>
-                            <p class="package-current-price" aria-live="polite"><span>Preț selectat</span><strong></strong></p>
-                            <div class="card-actions">
-                                <button class="btn-primary" type="button" onclick="DigitalByDStore.addConfiguredProduct(this)">Adaugă în coș</button>
-                                <button class="btn-secondary" type="button" onclick="openGallery('elegant')">Vezi modelul</button>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product-card-premium">
-                    <div class="product-card-visual">
-                        <img src="img/invitatii/vintage-premium-preview.webp" alt="The Wedding Times" loading="lazy">
-                    </div>
-                    <div class="product-card-body">
-                        <div class="product-card-meta">
-                            <span class="tag">Editorial</span>
-                            <span class="inv-card-kind">Nunta</span>
-                        </div>
-                        <h3>The Wedding Times</h3>
-                        <p>Concept editorial memorabil, inspirat de un ziar de colectie.</p>
-                        <div class="package-chooser" data-id="wedding-times" data-model="The Wedding Times" data-category="Invitatie de nunta" data-image="img/invitatii/vintage-premium-preview.webp">
-                            <label for="times-package">Alege pachetul</label>
-                            <select class="package-select" id="times-package">
-                                <option value="150" data-package="Basic" data-note="Structura simplificata, fara formular, cu detalii de baza.">Basic - 150 lei</option>
-                                <option value="200" data-package="Standard" data-note="Formular simplu si structurare echilibrata.">Standard - 200 lei</option>
-                                <option value="380" data-package="Premium" data-note="Versiune premium completa, animatii, formulare si personalizare bogata.">Premium - 380 lei</option>
-                            </select>
-                            <p class="package-current-price" aria-live="polite"><span>Preț selectat</span><strong></strong></p>
-                            <div class="card-actions">
-                                <button class="btn-primary" type="button" onclick="DigitalByDStore.addConfiguredProduct(this)">Adaugă în coș</button>
-                                <button class="btn-secondary" type="button" onclick="openGallery('vintage')">Vezi modelul</button>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product-card-premium">
-                    <div class="product-card-visual">
-                        <img src="img/invitatii/boho-chic-preview.webp" alt="Boho Chic" loading="lazy">
-                    </div>
-                    <div class="product-card-body">
-                        <div class="product-card-meta">
-                            <span class="tag">Boho</span>
-                            <span class="inv-card-kind">Nunta</span>
-                        </div>
-                        <h3>Boho Chic</h3>
-                        <p>Model romantic si organic, cu vibe cald, floral si foarte placut pentru telefon.</p>
-                        <div class="package-chooser" data-id="boho-chic" data-model="Boho Chic" data-category="Invitatie de nunta" data-image="img/invitatii/boho-chic-preview.webp">
-                            <label for="boho-package">Alege pachetul</label>
-                            <select class="package-select" id="boho-package">
-                                <option value="150" data-package="Basic" data-note="Invitatie simpla, fara formular, cu datele evenimentului si contact pentru confirmari.">Basic - 150 lei</option>
-                                <option value="200" data-package="Standard" data-note="Formular simplu de confirmare si prezentare echilibrata.">Standard - 200 lei</option>
-                                <option value="360" data-package="Premium" data-note="Personalizare completa, RSVP, animatii si detalii premium in stil boho chic.">Premium - 360 lei</option>
-                            </select>
-                            <p class="package-current-price" aria-live="polite"><span>Preț selectat</span><strong></strong></p>
-                            <div class="card-actions">
-                                <button class="btn-primary" type="button" onclick="DigitalByDStore.addConfiguredProduct(this)">Adaugă în coș</button>
-                                <button class="btn-secondary" type="button" onclick="openGallery('bohoChic')">Vezi modelul</button>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product-card-premium">
-                    <div class="product-card-visual">
-                        <img src="img/invitatii/destination-travel-preview.webp" alt="Destination Travel" loading="lazy">
-                    </div>
-                    <div class="product-card-body">
-                        <div class="product-card-meta">
-                            <span class="tag">Travel</span>
-                            <span class="inv-card-kind">Nunta</span>
-                        </div>
-                        <h3>Destination / Travel</h3>
-                        <p>Perfecta pentru destination wedding, cu vibe de passport, itinerariu si vacanta eleganta.</p>
-                        <div class="package-chooser" data-id="destination-travel" data-model="Destination / Travel" data-category="Invitatie de nunta" data-image="img/invitatii/destination-travel-preview.webp">
-                            <label for="destination-package">Alege pachetul</label>
-                            <select class="package-select" id="destination-package">
-                                <option value="150" data-package="Basic" data-note="Structura clara, fara formular, cu detaliile esentiale si contact pentru confirmari.">Basic - 150 lei</option>
-                                <option value="200" data-package="Standard" data-note="RSVP simplu si prezentare mai completa pentru destination wedding.">Standard - 200 lei</option>
-                                <option value="380" data-package="Premium" data-note="Personalizare completa, RSVP, animatii si experienta travel premium.">Premium - 380 lei</option>
-                            </select>
-                            <p class="package-current-price" aria-live="polite"><span>Preț selectat</span><strong></strong></p>
-                            <div class="card-actions">
-                                <button class="btn-primary" type="button" onclick="DigitalByDStore.addConfiguredProduct(this)">Adaugă în coș</button>
-                                <button class="btn-secondary" type="button" onclick="openGallery('destinationTravel')">Vezi modelul</button>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product-card-premium">
-                    <div class="product-card-visual">
-                        <img src="img/invitatii/modern-bold-preview.webp" alt="Modern Bold" loading="lazy">
-                    </div>
-                    <div class="product-card-body">
-                        <div class="product-card-meta">
-                            <span class="tag">Bold</span>
-                            <span class="inv-card-kind">Nunta</span>
-                        </div>
-                        <h3>Modern Bold</h3>
-                        <p>Invitatie statement black-gold, pentru cupluri care vor o prezenta puternica si memorabila.</p>
-                        <div class="package-chooser" data-id="modern-bold" data-model="Modern Bold" data-category="Invitatie de nunta" data-image="img/invitatii/modern-bold-preview.webp">
-                            <label for="modern-bold-package">Alege pachetul</label>
-                            <select class="package-select" id="modern-bold-package">
-                                <option value="150" data-package="Basic" data-note="Varianta simpla, fara formular, cu detaliile principale si date de contact pentru confirmari.">Basic - 150 lei</option>
-                                <option value="200" data-package="Standard" data-note="Formular simplu si structura completa, adaptata stilului modern bold.">Standard - 200 lei</option>
-                                <option value="390" data-package="Premium" data-note="Personalizare premium, RSVP complet, cronometru, animatii si extra efecte.">Premium - 390 lei</option>
-                            </select>
-                            <p class="package-current-price" aria-live="polite"><span>Preț selectat</span><strong></strong></p>
-                            <div class="card-actions">
-                                <button class="btn-primary" type="button" onclick="DigitalByDStore.addConfiguredProduct(this)">Adaugă în coș</button>
-                                <button class="btn-secondary" type="button" onclick="openGallery('modernBold')">Vezi modelul</button>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <section class="dd-collection portfolio-section category-block" id="invitatii-botez" aria-labelledby="baptism-title">
-            <div class="dd-section-top">
-                <div>
-                    <p class="dd-eyebrow">03 / COLECȚIA DE BOTEZ</p>
-                    <h2 id="baptism-title">Invitații<br><em>de botez.</em></h2>
-                </div>
-                <div class="dd-section-description">
-                    <p>Designuri delicate și personalizabile pentru un eveniment de familie intim și plin de emoție.</p>
-                </div>
-            </div>
-
-            <div class="category-grid">
-                <article class="product-card-premium">
-                    <div class="product-card-visual">
-                        <img src="img/invitatii/baby-pastel-preview.webp" alt="Baby Pastel" loading="lazy">
-                    </div>
-                    <div class="product-card-body">
-                        <div class="product-card-meta">
-                            <span class="tag">Delicat</span>
-                            <span class="inv-card-kind">Botez</span>
-                        </div>
-                        <h3>Baby Pastel</h3>
-                        <p>Invitatie delicata si luminoasa, cu aer calm si elegant.</p>
-                        <div class="package-chooser" data-id="baby-pastel" data-model="Baby Pastel" data-category="Invitatie de botez" data-image="img/invitatii/baby-pastel-preview.webp">
-                            <label for="baby-package">Alege pachetul</label>
-                            <select class="package-select" id="baby-package">
-                                <option value="120" data-package="Basic" data-note="Detalii esentiale si confirmari prin contact direct.">Basic - 120 lei</option>
-                                <option value="200" data-package="Standard" data-note="Formular simplu si prezentare mai completa.">Standard - 200 lei</option>
-                                <option value="320" data-package="Premium" data-note="Personalizare completa, RSVP, animatii si experienta premium.">Premium - 320 lei</option>
-                            </select>
-                            <p class="package-current-price" aria-live="polite"><span>Preț selectat</span><strong></strong></p>
-                            <div class="card-actions">
-                                <button class="btn-primary" type="button" onclick="DigitalByDStore.addConfiguredProduct(this)">Adaugă în coș</button>
-                                <button class="btn-secondary" type="button" onclick="openGallery('babyPastel')">Vezi modelul</button>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product-card-premium">
-                    <div class="product-card-visual">
-                        <img src="img/invitatii/sweet-little-story-preview.webp" alt="Sweet Little Story" loading="lazy">
-                    </div>
-                    <div class="product-card-body">
-                        <div class="product-card-meta">
-                            <span class="tag">Story</span>
-                            <span class="inv-card-kind">Botez</span>
-                        </div>
-                        <h3>Sweet Little Story</h3>
-                        <p>Varianta calda si expresiva, cu ritm narativ de familie.</p>
-                        <div class="package-chooser" data-id="sweet-little-story" data-model="Sweet Little Story" data-category="Invitatie de botez" data-image="img/invitatii/sweet-little-story-preview.webp">
-                            <label for="sweet-package">Alege pachetul</label>
-                            <select class="package-select" id="sweet-package">
-                                <option value="130" data-package="Basic" data-note="Invitatie simplificata, fara formular, cu contact pentru confirmari.">Basic - 130 lei</option>
-                                <option value="200" data-package="Standard" data-note="RSVP simplu si prezentare adaptata modelului.">Standard - 200 lei</option>
-                                <option value="340" data-package="Premium" data-note="Varianta bogata, cu animatii, formulare si extra detalii.">Premium - 340 lei</option>
-                            </select>
-                            <p class="package-current-price" aria-live="polite"><span>Preț selectat</span><strong></strong></p>
-                            <div class="card-actions">
-                                <button class="btn-primary" type="button" onclick="DigitalByDStore.addConfiguredProduct(this)">Adaugă în coș</button>
-                                <button class="btn-secondary" type="button" onclick="openGallery('sweetLittleStory')">Vezi modelul</button>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product-card-premium">
-                    <div class="product-card-visual">
-                        <img src="img/invitatii/little-prince-princess-preview.webp" alt="Little Prince Princess" loading="lazy">
-                    </div>
-                    <div class="product-card-body">
-                        <div class="product-card-meta">
-                            <span class="tag">Regal</span>
-                            <span class="inv-card-kind">Botez</span>
-                        </div>
-                        <h3>Little Prince / Princess</h3>
-                        <p>Model regal premium, cu prezenta eleganta si memorabila.</p>
-                        <div class="package-chooser" data-id="little-prince-princess" data-model="Little Prince / Princess" data-category="Invitatie de botez" data-image="img/invitatii/little-prince-princess-preview.webp">
-                            <label for="prince-package">Alege pachetul</label>
-                            <select class="package-select" id="prince-package">
-                                <option value="150" data-package="Basic" data-note="Detalii de baza si confirmari prin datele de contact.">Basic - 150 lei</option>
-                                <option value="200" data-package="Standard" data-note="Formular simplu si structura completa.">Standard - 200 lei</option>
-                                <option value="380" data-package="Premium" data-note="Personalizare avansata, RSVP complet, animatii si extra look regal.">Premium - 380 lei</option>
-                            </select>
-                            <p class="package-current-price" aria-live="polite"><span>Preț selectat</span><strong></strong></p>
-                            <div class="card-actions">
-                                <button class="btn-primary" type="button" onclick="DigitalByDStore.addConfiguredProduct(this)">Adaugă în coș</button>
-                                <button class="btn-secondary" type="button" onclick="openGallery('littlePrincePrincess')">Vezi modelul</button>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <section class="dd-collection portfolio-section category-block" id="evenimente-private" aria-labelledby="private-title">
-            <div class="dd-section-top">
-                <div>
-                    <p class="dd-eyebrow">04 / MOMENTE SPECIALE</p>
-                    <h2 id="private-title">Evenimente<br><em>private.</em></h2>
-                </div>
-                <div class="dd-section-description">
-                    <p>Invitații pentru baluri, seri de gală, aniversări și petreceri cu o identitate proprie.</p>
-                </div>
-            </div>
-
-            <div class="category-grid">
-                <article class="product-card-premium" data-product-id="private-boboci" data-product-name="Invitatie eveniment privat - Balul Bobocilor" data-product-category="Eveniment privat" data-product-price="100" data-product-image="img/bob.webp" data-product-note="Model premium pentru bal, cu program, dress code si RSVP simplu.">
-                    <div class="product-card-visual">
-                        <img src="img/bob.webp" alt="Preview invitatie Balul Bobocilor" loading="lazy">
-                    </div>
-                    <div class="product-card-body">
-                        <div class="product-card-meta">
-                            <span class="tag">Gala</span>
-                            <span class="inv-card-kind">Privat</span>
-                        </div>
-                        <h3>Balul Bobocilor</h3>
-                        <p>Concept glam, potrivit pentru liceu, facultate sau gala de debut.</p>
-                        <span class="product-card-price">100 lei</span>
-                        <div class="card-actions">
-                            <button class="btn-primary" type="button" onclick="DigitalByDStore.addSimpleProduct(this)">Adaugă în coș</button>
-                            <button class="btn-secondary" type="button" onclick="openGallery('privateBoboci')">Vezi modelul</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product-card-premium" data-product-id="private-club" data-product-name="Invitatie eveniment privat - Club Night" data-product-category="Eveniment privat" data-product-price="100" data-product-image="img/club.webp" data-product-note="Model puternic pentru club party, launch sau majorat premium.">
-                    <div class="product-card-visual">
-                        <img src="img/club.webp" alt="Preview invitatie Club Night" loading="lazy">
-                    </div>
-                    <div class="product-card-body">
-                        <div class="product-card-meta">
-                            <span class="tag">Night</span>
-                            <span class="inv-card-kind">Privat</span>
-                        </div>
-                        <h3>Club Night</h3>
-                        <p>Vibe urban, neon si foarte bun pentru party, launch sau eveniment de club.</p>
-                        <span class="product-card-price">100 lei</span>
-                        <div class="card-actions">
-                            <button class="btn-primary" type="button" onclick="DigitalByDStore.addSimpleProduct(this)">Adaugă în coș</button>
-                            <button class="btn-secondary" type="button" onclick="openGallery('privateClubNight')">Vezi modelul</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product-card-premium" data-product-id="private-signature" data-product-name="Invitatie eveniment privat - Signature Soiree" data-product-category="Eveniment privat" data-product-price="100" data-product-image="img/18.webp" data-product-note="Concept personalizat pentru aniversari elegante, cina festiva sau petreceri private speciale.">
-                    <div class="product-card-visual">
-                        <img src="img/18.webp" alt="Preview invitatie Signature Soiree" loading="lazy">
-                    </div>
-                    <div class="product-card-body">
-                        <div class="product-card-meta">
-                            <span class="tag">Custom</span>
-                            <span class="inv-card-kind">Privat</span>
-                        </div>
-                        <h3>Signature Soiree</h3>
-                        <p>Varianta premium pentru aniversari elegante, white night sau private dinner.</p>
-                        <span class="product-card-price">100 lei</span>
-                        <div class="card-actions">
-                            <button class="btn-primary" type="button" onclick="DigitalByDStore.addSimpleProduct(this)">Adaugă în coș</button>
-                            <button class="btn-secondary" type="button" onclick="openGallery('privateSignatureSoiree')">Vezi modelul</button>
-                        </div>
-                    </div>
-                </article>
-            </div>
-
-        </section>
-
-        <section class="dd-collection portfolio-section category-block" id="qr-uri" aria-labelledby="qr-title">
-            <div class="dd-section-top">
-                <div>
-                    <p class="dd-eyebrow">05 / AMINTIRI ÎMPĂRTĂȘITE</p>
-                    <h2 id="qr-title">QR-uri pentru<br><em>poze și video.</em></h2>
-                </div>
-                <div class="dd-section-description">
-                    <p>Invitații încarcă fotografiile și videoclipurile de la eveniment printr-un cod QR cu design asortat.</p>
-                </div>
-            </div>
-
-            <div class="category-grid">
-                <article class="product-card-premium" data-product-id="qr-table" data-product-name="QR pentru mesele invitatilor" data-product-category="QR-uri" data-product-price="20" data-product-image="img/qr-previews/qr-black-gold-preview.webp" data-product-note="Set QR pentru colectarea pozelor si videoclipurilor de la mese.">
-                    <div class="product-card-visual">
-                        <img src="img/qr-previews/qr-black-gold-preview.webp" alt="Preview QR pentru mesele invitatilor" loading="lazy">
-                    </div>
-                    <div class="product-card-body">
-                        <div class="product-card-meta">
-                            <span class="tag">Popular</span>
-                            <span class="inv-card-kind">QR</span>
-                        </div>
-                        <h3>QR pentru mesele invitatilor</h3>
-                        <p>Practic, usor de scanat si simplu de folosit la eveniment.</p>
-                        <span class="product-card-price">20 lei/buc</span>
-                        <div class="card-actions">
-                            <button class="btn-primary" type="button" onclick="DigitalByDStore.addSimpleProduct(this)">Adaugă în coș</button>
-                            <button class="btn-secondary" type="button" onclick="openGallery('qrBlackGold')">Vezi modelul</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product-card-premium" data-product-id="qr-welcome" data-product-name="QR pentru intrare sau photo corner" data-product-category="QR-uri" data-product-price="20" data-product-image="img/qr-previews/qr-blue-arch-preview.webp" data-product-note="Potrivit pentru welcome sign, photo corner sau intrare.">
-                    <div class="product-card-visual">
-                        <img src="img/qr-previews/qr-blue-arch-preview.webp" alt="Preview QR pentru intrare sau photo corner" loading="lazy">
-                    </div>
-                    <div class="product-card-body">
-                        <div class="product-card-meta">
-                            <span class="tag">Welcome</span>
-                            <span class="inv-card-kind">QR</span>
-                        </div>
-                        <h3>QR pentru intrare</h3>
-                        <p>Excelent pentru un punct clar de upload chiar de la inceputul evenimentului.</p>
-                        <span class="product-card-price">20 lei/buc</span>
-                        <div class="card-actions">
-                            <button class="btn-primary" type="button" onclick="DigitalByDStore.addSimpleProduct(this)">Adaugă în coș</button>
-                            <button class="btn-secondary" type="button" onclick="openGallery('qrBlueArch')">Vezi modelul</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product-card-premium" data-product-id="qr-bundle" data-product-name="Pachet invitatie + QR-uri" data-product-category="QR-uri" data-product-price="20" data-product-image="img/qr-previews/qr-floral-ivory-preview.webp" data-product-note="Bundle cu invitatie digitala si QR pentru eveniment.">
-                    <div class="product-card-visual">
-                        <img src="img/qr-previews/qr-floral-ivory-preview.webp" alt="Preview pachet invitatie cu QR-uri" loading="lazy">
-                    </div>
-                    <div class="product-card-body">
-                        <div class="product-card-meta">
-                            <span class="tag">Bundle</span>
-                            <span class="inv-card-kind">QR</span>
-                        </div>
-                        <h3>Pachet invitatie + QR</h3>
-                        <p>O alegere potrivita daca vrei totul pregatit intr-un singur pachet.</p>
-                        <span class="product-card-price">20 lei/buc</span>
-                        <div class="card-actions">
-                            <button class="btn-primary" type="button" onclick="DigitalByDStore.addSimpleProduct(this)">Adaugă în coș</button>
-                            <button class="btn-secondary" type="button" onclick="openGallery('qrFloralIvory')">Vezi modelul</button>
-                        </div>
-                    </div>
-                </article>
-            </div>
-
-        </section>
-
-        <section class="dd-collection portfolio-section category-block" id="save-the-date" aria-labelledby="save-title">
-            <div class="dd-section-top">
-                <div>
-                    <p class="dd-eyebrow">06 / PRIMUL ANUNȚ</p>
-                    <h2 id="save-title"><em>Save the Date.</em></h2>
-                </div>
-                <div class="dd-section-description">
-                    <p>Un teaser digital elegant, trimis înaintea invitației, ca să le păstrezi data în calendar.</p>
-                </div>
-            </div>
-
-            <div class="save-date-grid">
-                <article class="save-date-card" data-product-id="save-castle-romance" data-product-name="Save the Date - Castle Romance" data-product-category="Save the Date" data-product-price="100" data-product-image="img/save-the-date/save-the-date-editorial-1.webp" data-product-note="Save the Date dramatic, cu look cinematic si vibe timeless.">
-                    <img src="img/save-the-date/save-the-date-editorial-1.webp" alt="Save the Date Castle Romance" loading="lazy">
-                    <div class="save-date-copy">
-                        <span class="save-date-date">25 Iulie 2026</span>
-                        <h3>Castle Romance</h3>
-                        <p>Cinematic si regal, perfect pentru un teaser memorabil.</p>
-                        <span class="product-card-price">100 lei</span>
-                        <div class="card-actions">
-                            <button class="btn-primary" type="button" onclick="DigitalByDStore.addSimpleProduct(this)">Adaugă în coș</button>
-                            <button class="btn-secondary" type="button" onclick="openGallery('saveCastleRomance')">Vezi modelul</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="save-date-card" data-product-id="save-reflection-editorial" data-product-name="Save the Date - Reflection Editorial" data-product-category="Save the Date" data-product-price="100" data-product-image="img/save-the-date/save-the-date-editorial-2.webp" data-product-note="Save the Date cu compozitie editoriala, reflexie si tonuri calde premium.">
-                    <img src="img/save-the-date/save-the-date-editorial-2.webp" alt="Save the Date Reflection Editorial" loading="lazy">
-                    <div class="save-date-copy">
-                        <span class="save-date-date">25 Iulie 2026</span>
-                        <h3>Reflection Editorial</h3>
-                        <p>Editorial cald, cu reflexie si un look fashion premium.</p>
-                        <span class="product-card-price">100 lei</span>
-                        <div class="card-actions">
-                            <button class="btn-primary" type="button" onclick="DigitalByDStore.addSimpleProduct(this)">Adaugă în coș</button>
-                            <button class="btn-secondary" type="button" onclick="openGallery('saveReflectionEditorial')">Vezi modelul</button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="save-date-card" data-product-id="save-noir-monogram" data-product-name="Save the Date - Noir Monogram" data-product-category="Save the Date" data-product-price="100" data-product-image="img/save-the-date/save-the-date-editorial-3.webp" data-product-note="Save the Date black and white, cu monograma si look editorial elegant.">
-                    <img src="img/save-the-date/save-the-date-editorial-3.webp" alt="Save the Date Noir Monogram" loading="lazy">
-                    <div class="save-date-copy">
-                        <span class="save-date-date">25 Iulie 2026</span>
-                        <h3>Noir Monogram</h3>
-                        <p>Black and white elegant, cu monograma si vibe modern.</p>
-                        <span class="product-card-price">100 lei</span>
-                        <div class="card-actions">
-                            <button class="btn-primary" type="button" onclick="DigitalByDStore.addSimpleProduct(this)">Adaugă în coș</button>
-                            <button class="btn-secondary" type="button" onclick="openGallery('saveNoirMonogram')">Vezi modelul</button>
-                        </div>
-                    </div>
-                </article>
-            </div>
-
-        </section>
-
-        <section class="dd-collection portfolio-section category-block" id="wedding-planner" aria-labelledby="planner-title">
-            <div class="dd-section-top">
-                <div>
-                    <p class="dd-eyebrow">07 / ORGANIZARE</p>
-                    <h2 id="planner-title">Wedding<br><em>Planner.</em></h2>
-                </div>
-                <div class="dd-section-description">
-                    <p>Instrumente digitale simple, create pentru o organizare mai clară și mai liniștită.</p>
-                </div>
-            </div>
-
-            <div class="planner-grid">
-                <article class="planner-card" data-product-id="planner-starter" data-product-name="Wedding Planner Starter Kit" data-product-category="Wedding Planner" data-product-price="80" data-product-note="Checklist, calendar si lista scurta de prioritati pentru organizare.">
-                    <span class="tag">Starter</span>
-                    <h3>Starter Kit</h3>
-                    <p>Checklist de baza, calendar si plan minim pentru un inceput mai clar al organizarii.</p>
-                    <span class="planner-price">80 lei</span>
-                    <div class="card-actions">
-                        <button class="btn-primary" type="button" onclick="DigitalByDStore.addSimpleProduct(this)">Adaugă în coș</button>
-                        <button class="btn-secondary" type="button" onclick="openContact('Wedding Planner Starter Kit')">Detalii</button>
-                    </div>
-                </article>
-
-                <article class="planner-card" data-product-id="planner-timeline" data-product-name="Wedding Day Timeline Pack" data-product-category="Wedding Planner" data-product-price="100" data-product-note="Timeline pentru ziua evenimentului si materiale utile pentru coordonare.">
-                    <span class="tag">Timeline</span>
-                    <h3>Wedding Day Timeline</h3>
-                    <p>Un pachet util pentru ordonarea momentelor din zi si o desfasurare mai clara.</p>
-                    <span class="planner-price">100 lei</span>
-                    <div class="card-actions">
-                        <button class="btn-primary" type="button" onclick="DigitalByDStore.addSimpleProduct(this)">Adaugă în coș</button>
-                        <button class="btn-secondary" type="button" onclick="openContact('Wedding Day Timeline Pack')">Detalii</button>
-                    </div>
-                </article>
-
-                <article class="planner-card" data-product-id="planner-premium" data-product-name="Wedding Planner Premium Bundle" data-product-category="Wedding Planner" data-product-price="350" data-product-note="Pachet complet cu organizare, timeline, guest notes si materiale digitale extra.">
-                    <span class="tag">Premium</span>
-                    <h3>Premium Planner Bundle</h3>
-                    <p>Bundle pentru cei care vor mai mult decat invitatia: invitatia digitala, excel pentru planificare si organizare cheltuieli, 20 de codur QR pentru poze si videoclipuri, Save the Date , personalizare dupa bunul plac si transportul gratuit al planselor cu codurile QR.</p>
-                    <span class="planner-price">350 lei</span>
-                    <div class="card-actions">
-                        <button class="btn-primary" type="button" onclick="DigitalByDStore.addSimpleProduct(this)">Adaugă în coș</button>
-                        <button class="btn-secondary" type="button" onclick="openContact('Wedding Planner Premium Bundle')">Detalii</button>
-                    </div>
-                </article>
-            </div>
-
-        </section>
-
-        <section class="dd-bottom-cta shop-bottom-cta">
-            <p class="dd-eyebrow">08 / URMĂTORUL PAS</p>
-            <h2>Ai găsit ce căutai?<br><em>Hai să pregătim comanda.</em></h2>
-            <p>Alege pachetul și modelul, iar produsele selectate te așteaptă în coș.</p>
-            <div class="dd-hero-actions shop-cta-actions">
-                <a href="cosul-meu.html" class="dd-button dd-button-light">Deschide coșul <span><svg class="dd-arrow-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>
-                <button class="dd-button dd-button-text" type="button" onclick="openContact('Pachet personalizat DigitalByD')">Cere o ofertă personalizată <span>→</span></button>
-            </div>
-        </section>
-
-        <section class="dd-collection portfolio-section custom-request-section" id="cerere-personalizata" aria-labelledby="custom-request-title">
-            <div class="contact-content custom-request-panel">
-                <p class="dd-eyebrow">09 / CERERE PERSONALIZATĂ</p>
-                <h2 id="custom-request-title">Spune-ne ce ai în minte.</h2>
-                <p class="contact-intro">Pentru un produs custom sau un pachet special, trimite-mi aici ideea ta si iti raspund cu varianta potrivita.</p>
-
-                <form name="custom-request" action="https://formspree.io/f/mvkkqonk"
-                      method="POST" data-email-form>
-                    <input type="hidden" name="subject" value="Ofertă personalizată DigitalByD">
-
-                    <p>
-                        <label>Numele tau
-                            <input type="text" name="name" required>
-                        </label>
-                    </p>
-
-                    <p>
-                        <label>Email
-                            <input type="email" name="email" required>
-                        </label>
-                    </p>
-
-                    <p>
-                        <label>Tip produs
-                            <select name="product" id="subjectField" required>
-                                <option value="Invitatie digitala">Invitatie digitala</option>
-                                <option value="QR pentru poze si videoclipuri">QR pentru poze si videoclipuri</option>
-                                <option value="Save the Date">Save the Date</option>
-                                <option value="Wedding Planner">Wedding Planner</option>
-                                <option value="Pachet personalizat">Pachet personalizat</option>
-                                <option value="Feedback despre site">Spune-ne ce părere ai</option>
-                            </select>
-                        </label>
-                    </p>
-
-                    <p>
-                        <label>Data evenimentului
-                            <input type="text" name="event-date" placeholder="Ex: 12 septembrie 2026">
-                        </label>
-                    </p>
-
-                    <p>
-                        <label>Mesaj
-                            <textarea name="message" id="messageField" required placeholder="Spune-mi ce produs vrei, ce stil preferi si orice detaliu important pentru eveniment."></textarea>
-                        </label>
-                    </p>
-
-                    <p>
-                        <button type="submit" class="btn-contact">Trimite cererea</button>
-                    </p>
-                </form>
-                <div class="dd-email-result" data-email-result hidden role="status" aria-live="polite"></div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="dd-footer dd-footer-rich">
-        <div class="dd-footer-top">
-            <div class="dd-footer-about">
-                <a href="index.html" class="dd-footer-brand">digital<span>by</span>d</a>
-                <p>Invitații digitale pentru nuntă, botez și evenimente speciale, create cu grijă pentru momentele pe care vrei să le ții minte.</p>
-                <a href="shop.html#cerere-personalizata" class="dd-underlined-link">Cere o invitație personalizată <span>→</span></a>
-            </div>
-            <nav class="dd-footer-col" aria-label="Colecție">
-                <span class="dd-footer-title">COLECȚIE</span>
-                <a href="shop.html#invitatii-nunta">Invitații de nuntă</a>
-                <a href="shop.html#invitatii-botez">Invitații de botez</a>
-                <a href="shop.html#evenimente-private">Evenimente private</a>
-                <a href="shop.html#qr-uri">QR pentru amintiri</a>
-                <a href="shop.html#save-the-date">Save the Date</a>
-                <a href="shop.html#wedding-planner">Wedding Planner</a>
-            </nav>
-            <nav class="dd-footer-col" aria-label="Studio">
-                <span class="dd-footer-title">STUDIO</span>
-                <a href="index.html">Acasă</a>
-                <a href="shop.html">Magazin</a>
-                <a href="shop.html#pachete">Pachete și prețuri</a>
-                <a href="cosul-meu.html">Coșul meu</a>
-            </nav>
+<main id="main">
+    <section class="page-hero">
+        <div class="wrap">
+            <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Acasă</a><span aria-hidden="true">/</span><span aria-current="page">Colecție</span></nav>
+            <h1>Colecția <em>DigitalByD.</em></h1>
+            <p class="page-lead">Alege categoria, deschide modelul preferat în previzualizare și adaugă-l în coș. Totul se personalizează pe evenimentul vostru.</p>
         </div>
-        <div class="dd-footer-bottom">
-            <span>© 2026 DigitalByD Studio. Toate drepturile rezervate.</span>
-            <span>Invitații digitale pentru momente speciale.</span>
-        </div>
-    </footer>
+    </section>
 
-    <div id="galleryModal" class="dd-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="galleryTitle">
-        <div class="dd-modal-backdrop" data-close-gallery></div>
-        <div class="dd-preview-dialog">
-            <button class="dd-modal-close" type="button" aria-label="Închide preview-ul" onclick="closeGallery()">×</button>
-
-            <div class="dd-preview-copy">
-                <p class="dd-eyebrow">PREVIEW INVITAȚIE</p>
-                <h2 id="galleryTitle">Invitație</h2>
-                <p id="galleryDescription"></p>
-                <div class="gallery-purchase" id="galleryPurchase" hidden>
-                    <label class="gallery-package-field" id="galleryPackageField" for="galleryPackageSelect">
-                        Alege pachetul
-                        <select class="package-select" id="galleryPackageSelect"></select>
-                    </label>
-                    <div class="gallery-price-row">
-                        <span>Preț</span>
-                        <strong id="galleryPrice" aria-live="polite"></strong>
-                    </div>
-                    <button type="button" id="galleryAddButton" class="dd-button dd-button-dark">
-                        Adaugă în coș <span><svg class="dd-arrow-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5 4h7v7" /></svg></span>
-                    </button>
-                </div>
-                <details id="galleryDetails" class="gallery-details" hidden>
-                    <summary>Detalii despre model</summary>
-                    <div id="galleryDetailsContent"></div>
-                </details>
-                <p id="galleryTip" class="dd-preview-instruction">Derulează în telefon pentru a vedea invitația completă.</p>
-                <div class="gallery-actions">
-                    <a href="cosul-meu.html" class="dd-button dd-button-outline">Deschide coșul <span>→</span></a>
-                </div>
-            </div>
-
-            <div class="dd-phone">
-                <div class="dd-phone-speaker"></div>
-                <div class="dd-phone-screen" id="galleryScroll" aria-live="polite">
-                    <iframe id="galleryFrame" title="Previzualizare invitație" src="about:blank" sandbox="allow-same-origin" hidden></iframe>
-                    <img id="galleryImage" alt="Preview complet invitație" hidden>
-                </div>
-                <div class="dd-phone-home"></div>
+    <div class="tabs-bar" data-tabs-bar>
+        <div class="wrap">
+            <div class="tabs" role="toolbar" aria-label="Filtrează colecția">
+                <button type="button" class="tab is-active" data-filter="all" aria-pressed="true">Toate <span>21</span></button><button type="button" class="tab" data-filter="nunta" aria-pressed="false">Nuntă <span>6</span></button><button type="button" class="tab" data-filter="botez" aria-pressed="false">Botez <span>3</span></button><button type="button" class="tab" data-filter="evenimente" aria-pressed="false">Evenimente <span>3</span></button><button type="button" class="tab" data-filter="qr" aria-pressed="false">QR amintiri <span>3</span></button><button type="button" class="tab" data-filter="save-the-date" aria-pressed="false">Save the Date <span>3</span></button><button type="button" class="tab" data-filter="planner" aria-pressed="false">Planner <span>3</span></button>
             </div>
         </div>
     </div>
 
-    <script>
-        const galleries = {
-            minimalist: {
-                title: "Minimalist Premium",
-                description: "Invitatie de nunta in format de telefon, cu tipografie eleganta si compozitie aerisita.",
-                details: `
-                    <p>Model potrivit pentru cupluri care vor o invitatie curata, moderna si usor de parcurs pe telefon.</p>
-                    <p>Include sectiuni pentru numele mirilor, data, locatie, program, detalii importante si confirmare RSVP, adaptate pe textul vostru.</p>
-                    <p>Se poate personaliza cu paleta voastra de culori, fonturi mai fine sau mai moderne si ordinea informatiilor din eveniment.</p>
-                `,
-                image: "img/invitatii/minimalist-premium-preview.webp",
-                page: "invitatii-live/minimalist/preview.html",
-                anchor: "#invitatii-nunta"
-            },
-            elegant: {
-                title: "Elegant",
-                description: "Model luminos si premium, foarte bun pentru nunti clasice si rafinate.",
-                details: `
-                    <p>Invitatie cu aspect cald, rafinat si festiv, gandita pentru nunti elegante, clasice sau ballroom.</p>
-                    <p>Poate include povestea voastra, programul zilei, harta locatiei, dress code, galerie foto si zona de confirmare.</p>
-                    <p>Culorile, accentele decorative si textele se ajusteaza dupa tema nuntii, astfel incat modelul sa para facut special pentru voi.</p>
-                `,
-                image: "img/invitatii/elegant-preview.webp",
-                page: "invitatii-live/elegant/preview.html",
-                anchor: "#invitatii-nunta"
-            },
-            vintage: {
-                title: "The Wedding Times",
-                description: "Concept editorial cu vibe de ziar de colectie si efect puternic de teaser.",
-                details: `
-                    <p>Concept tip editorial, ca un ziar de nunta digital, potrivit pentru cupluri care vor ceva memorabil si diferit.</p>
-                    <p>Textul poate fi scris ca o poveste, cu titluri, mici articole despre voi, program, locatie si detalii pentru invitati.</p>
-                    <p>Se personalizeaza cu numele voastre, data, fotografii, tonul textului si orice element care face invitatia mai personala.</p>
-                `,
-                image: "img/invitatii/vintage-premium-preview.webp",
-                page: "invitatii-live/vintage/preview.html",
-                anchor: "#invitatii-nunta"
-            },
-            bohoChic: {
-                title: "Boho Chic",
-                description: "Invitatie romantica si calda, cu directie boho premium si o atmosfera foarte placuta pentru telefon.",
-                details: `
-                    <p>Model cald si romantic, potrivit pentru nunti outdoor, in gradina, la cort, pe terasa sau in decoruri naturale.</p>
-                    <p>Include informatiile principale ale evenimentului, sectiuni vizuale aerisite si un ritm lin pentru parcurgerea pe telefon.</p>
-                    <p>Paleta, florile, accentele si textele se pot adapta pentru boho, rustic elegant, nude, ivory sau alte directii apropiate.</p>
-                `,
-                image: "img/invitatii/boho-chic-preview.webp",
-                page: "invitatii-live/boho-chic/preview.html",
-                anchor: "#invitatii-nunta"
-            },
-            destinationTravel: {
-                title: "Destination / Travel",
-                description: "Model pentru destination wedding, inspirat de passport, travel papers si vibe de plecare eleganta.",
-                details: `
-                    <p>Invitatie pentru nunti in alta tara, la mare, la munte sau in locuri unde calatoria face parte din poveste.</p>
-                    <p>Poate include program pe zile, locatie, harta, recomandari pentru cazare, dress code si informatii utile pentru invitati.</p>
-                    <p>Se personalizeaza in stil passport, boarding pass sau travel journal, cu textele, destinatia si culorile voastre.</p>
-                `,
-                image: "img/invitatii/destination-travel-preview.webp",
-                page: "invitatii-live/destination-travel/preview.html",
-                anchor: "#invitatii-nunta"
-            },
-            modernBold: {
-                title: "Modern Bold",
-                description: "Invitatie statement black-gold, cu directie editoriala puternica si prezenta premium.",
-                details: `
-                    <p>Model cu impact vizual puternic, potrivit pentru cupluri care vor o invitatie moderna, curajoasa si premium.</p>
-                    <p>Structura poate include numele mirilor, data, locatie, program, galerie foto, RSVP si detalii speciale pentru invitati.</p>
-                    <p>Se poate adapta pe black-gold, alb-negru, burgundy, emerald sau alta paleta statement care se potriveste evenimentului.</p>
-                `,
-                image: "img/invitatii/modern-bold-preview.webp",
-                page: "invitatii-live/modern-bold/preview.html",
-                anchor: "#invitatii-nunta"
-            },
-            privateBoboci: {
-                title: "Balul Bobocilor",
-                description: "Model premium pentru bal, cu prezenta glamour si structura perfecta pentru o invitatie memorabila.",
-                details: `
-                    <p>Ideal pentru licee, facultati sau gale de debut, cu program, dress code, locatie si RSVP clar asezate.</p>
-                    <p>Dupa ce imi trimiti detaliile evenimentului, pot adapta culorile, sigla, textele si ordinea informatiilor exact pe stilul dorit.</p>
-                `,
-                image: "img/bob.webp",
-                anchor: "#evenimente-private"
-            },
-            privateClubNight: {
-                title: "Club Night",
-                description: "Preview pentru petreceri de club, launch-uri sau majorate cu vibe urban, neon si ritm puternic.",
-                details: `
-                    <p>Foarte bun pentru evenimente private unde conteaza impactul vizual: DJ line-up, guest list, ora de acces si dress code.</p>
-                    <p>Designul poate fi facut pe culorile brandului, pe tema party-ului sau intr-o directie complet personalizata pentru client.</p>
-                `,
-                image: "img/club.webp",
-                anchor: "#evenimente-private"
-            },
-            privateSignatureSoiree: {
-                title: "Signature Soiree",
-                description: "Varianta premium pentru cina privata, aniversare eleganta sau seara de tip white party.",
-                details: `
-                    <p>Este modelul potrivit atunci cand vrei un concept mai rafinat, cu ton premium si informatii prezentate elegant.</p>
-                    <p>Pot include meniul, locatia, harta, programul serii si formular simplu de confirmare, in functie de pachetul ales.</p>
-                `,
-                image: "img/18.webp",
-                anchor: "#evenimente-private"
-            },
-            qrBlackGold: {
-                title: "QR Black Gold",
-                description: "Preview premium pentru QR de masa, cu fundal negru si accente aurii elegante.",
-                details: `
-                    <p>Codurile QR se livreaza tiparite pe carton gros, intr-un format elegant, gata de pus pe masa sau la intrare.</p>
-                    <p>Suportul este inclus, iar livrarea o stabilim ulterior impreuna, la adresa discutata direct cu clientul.</p>
-                `,
-                image: "img/qr-previews/qr-black-gold-preview.webp",
-                anchor: "#qr-uri"
-            },
-            qrBlueArch: {
-                title: "QR Blue Arch",
-                description: "Preview pentru QR de welcome sau photo corner, cu paleta bleu, ivory si detalii aurii.",
-                details: `
-                    <p>Acest model este foarte potrivit pentru intrare, photo corner sau zona de welcome, tiparit pe carton gros si livrat cu suport.</p>
-                    <p>Dupa comanda stabilim impreuna dimensiunea dorita si adresa unde vrei sa ajunga produsul final.</p>
-                `,
-                image: "img/qr-previews/qr-blue-arch-preview.webp",
-                anchor: "#qr-uri"
-            },
-            qrFloralIvory: {
-                title: "QR Floral Ivory",
-                description: "Preview delicat pentru pachetul cu QR, cu fundal ivory si accente florale elegante.",
-                details: `
-                    <p>Poate fi comandat separat sau in pachet cu invitatia digitala, tiparit pe carton gros si pregatit cu suport inclus.</p>
-                    <p>Livrarea fizica se face ulterior, la adresa pe care o stabilim impreuna dupa confirmarea comenzii.</p>
-                `,
-                image: "img/qr-previews/qr-floral-ivory-preview.webp",
-                anchor: "#qr-uri"
-            },
-            saveCastleRomance: {
-                title: "Save the Date - Castle Romance",
-                description: "Save the Date cinematic, potrivit pentru cupluri care vor un teaser regal si memorabil.",
-                details: `
-                    <p>Tu imi trimiti poza dorita, data si directia vizuala, iar eu construiesc designul in stilul ales pentru eveniment.</p>
-                    <p>Inainte de varianta finala putem ajusta textul, cromatica si compozitia, astfel incat teaserul sa se potriveasca perfect cu invitatia.</p>
-                `,
-                image: "img/save-the-date/save-the-date-editorial-1.webp",
-                anchor: "#save-the-date"
-            },
-            saveReflectionEditorial: {
-                title: "Save the Date - Reflection Editorial",
-                description: "Varianta editoriala, calda si rafinata, foarte buna pentru o lansare eleganta a datei evenimentului.",
-                details: `
-                    <p>Clientul imi trimite fotografia preferata, iar eu pregatesc compozitia, textul si vibe-ul final pentru varianta Save the Date.</p>
-                    <p>Este un produs bun de trimis inaintea invitatiei complete, ca teasing premium pentru familie, prieteni sau invitati.</p>
-                `,
-                image: "img/save-the-date/save-the-date-editorial-2.webp",
-                anchor: "#save-the-date"
-            },
-            saveNoirMonogram: {
-                title: "Save the Date - Noir Monogram",
-                description: "Preview black and white, elegant si modern, cu look foarte bun pentru cupluri care vor un teaser statement.",
-                details: `
-                    <p>Dupa ce primesc fotografia si textul dorit, fac designul in stilul ales si revin cu varianta pregatita pentru aprobare.</p>
-                    <p>Se poate personaliza cu monograma, data, locatie si directia de imagine dorita de client.</p>
-                `,
-                image: "img/save-the-date/save-the-date-editorial-3.webp",
-                anchor: "#save-the-date"
-            },
-            babyPastel: {
-                title: "Baby Pastel",
-                description: "Invitatie de botez delicata, blanda si foarte buna pentru format de telefon.",
-                details: `
-                    <p>Model dulce si luminos pentru botez, potrivit pentru teme pastelate, florale sau cu decoruri fine de familie.</p>
-                    <p>Include numele copilului, data, biserica, restaurantul, programul si mesajul pentru invitati, toate asezate clar pe telefon.</p>
-                    <p>Se poate personaliza cu roz pudrat, bleu, ivory, bej, accente florale sau elemente inspirate din decorul botezului.</p>
-                `,
-                image: "img/invitatii/baby-pastel-preview.webp",
-                page: "invitatii-live/baby-pastel/preview.html",
-                anchor: "#invitatii-botez"
-            },
-            sweetLittleStory: {
-                title: "Sweet Little Story",
-                description: "Model de botez cu ritm narativ si o atmosfera de familie foarte calda.",
-                details: `
-                    <p>Invitatie de botez cu poveste, potrivita cand vrei un ton cald, emotional si mai personal.</p>
-                    <p>Poate include un mesaj scurt despre copil, detaliile ceremoniei, petrecerea, harta locatiei si confirmarea invitatilor.</p>
-                    <p>Textul, culorile si micile detalii vizuale se ajusteaza dupa tema voastra: elegant, jucaus, delicat sau clasic.</p>
-                `,
-                image: "img/invitatii/sweet-little-story-preview.webp",
-                page: "invitatii-live/sweet-little-story/preview.html",
-                anchor: "#invitatii-botez"
-            },
-            littlePrincePrincess: {
-                title: "Little Prince / Princess",
-                description: "Invitatie de botez cu directie regala si compozitie premium.",
-                details: `
-                    <p>Model premium pentru botez, cu atmosfera regala, accente fine si compozitie eleganta pentru telefon.</p>
-                    <p>Include numele copilului, data, locatia ceremoniei, petrecerea, programul si mesajul familiei catre invitati.</p>
-                    <p>Se personalizeaza pentru fetita sau baietel, cu auriu, ivory, bleu, roz pudrat sau alte culori din tema evenimentului.</p>
-                `,
-                image: "img/invitatii/little-prince-princess-preview.webp",
-                page: "invitatii-live/little-prince-princess/preview.html",
-                anchor: "#invitatii-botez"
-            }
-        };
+    <div class="wrap catalog" data-catalog data-legacy='{"invitatii-nunta": "nunta", "colectie-invitatii": "nunta", "invitatii-botez": "botez", "evenimente-private": "evenimente", "qr-uri": "qr", "wedding-planner": "planner", "pachete": "nunta", "cerere-personalizata": "@contact"}'>
+        <section class="catalog-section" id="nunta" data-cat="nunta" aria-labelledby="t-nunta">
+            <div class="catalog-head">
+                <div>
+                    <p class="eyebrow">6 modele</p>
+                    <h2 id="t-nunta">Invitații de nuntă</h2>
+                </div>
+                <p>De la minimalist la editorial: alegeți direcția care vă reprezintă, apoi nivelul de personalizare.</p>
+            </div>
+            <details class="package-note">
+                <summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5 14.4 9l5.6.5-4.3 3.7 1.3 5.6L12 15.9 7 18.8l1.3-5.6L4 9.5 9.6 9z"/></svg> Fiecare model are 3 pachete: Basic, Standard și Premium. <span>Ce include fiecare?</span></summary>
+                <ul><li><strong>Basic</strong><span>120–150 lei</span><p>Detaliile esențiale ale evenimentului, cu confirmări prin contact direct.</p></li><li><strong>Standard</strong><span>200 lei</span><p>Structură completă și interactivă, cu formular RSVP pentru invitați.</p></li><li><strong>Premium</strong><span>320–390 lei</span><p>Personalizare avansată, RSVP, animații, muzică și efecte vizuale extra.</p></li></ul>
+            </details>
+            <div class="product-grid">
+                <article class="product-card">
+                    <button type="button" class="card-media card-media-phone" data-preview="minimalist" aria-label="Previzualizează: Minimalist Premium">
+                        <img src="img/invitatii/minimalist-premium-preview.webp" alt="Minimalist Premium – invitații de nuntă" loading="lazy" decoding="async">
+                        <span class="card-media-cta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg> Previzualizează</span>
+                    </button>
+                    <div class="card-body">
+                        <div class="card-meta"><span>Minimal</span><span>Nuntă</span></div>
+                        <h3 class="card-title"><button type="button" data-preview="minimalist">Minimalist Premium</button></h3>
+                        <p class="card-text">Curată și elegantă, cu tipografie fină și multă lumină.</p>
+                        <div class="card-foot">
+                            <span class="card-price">de la 120 lei</span>
+                            <button type="button" class="link-arrow" data-preview="minimalist">Previzualizează <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <button type="button" class="card-media card-media-phone" data-preview="elegant" aria-label="Previzualizează: Elegant">
+                        <img src="img/invitatii/elegant-preview.webp" alt="Elegant – invitații de nuntă" loading="lazy" decoding="async">
+                        <span class="card-media-cta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg> Previzualizează</span>
+                    </button>
+                    <div class="card-body">
+                        <div class="card-meta"><span>Clasic</span><span>Nuntă</span></div>
+                        <h3 class="card-title"><button type="button" data-preview="elegant">Elegant</button></h3>
+                        <p class="card-text">Luminos și rafinat, pentru nunți clasice și ballroom.</p>
+                        <div class="card-foot">
+                            <span class="card-price">de la 150 lei</span>
+                            <button type="button" class="link-arrow" data-preview="elegant">Previzualizează <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <button type="button" class="card-media card-media-phone" data-preview="vintage" aria-label="Previzualizează: The Wedding Times">
+                        <img src="img/invitatii/vintage-premium-preview.webp" alt="The Wedding Times – invitații de nuntă" loading="lazy" decoding="async">
+                        <span class="card-media-cta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg> Previzualizează</span>
+                    </button>
+                    <div class="card-body">
+                        <div class="card-meta"><span>Editorial</span><span>Nuntă</span></div>
+                        <h3 class="card-title"><button type="button" data-preview="vintage">The Wedding Times</button></h3>
+                        <p class="card-text">Un ziar de colecție despre povestea voastră.</p>
+                        <div class="card-foot">
+                            <span class="card-price">de la 150 lei</span>
+                            <button type="button" class="link-arrow" data-preview="vintage">Previzualizează <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <button type="button" class="card-media card-media-phone" data-preview="bohoChic" aria-label="Previzualizează: Boho Chic">
+                        <img src="img/invitatii/boho-chic-preview.webp" alt="Boho Chic – invitații de nuntă" loading="lazy" decoding="async">
+                        <span class="card-media-cta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg> Previzualizează</span>
+                    </button>
+                    <div class="card-body">
+                        <div class="card-meta"><span>Boho</span><span>Nuntă</span></div>
+                        <h3 class="card-title"><button type="button" data-preview="bohoChic">Boho Chic</button></h3>
+                        <p class="card-text">Romantică și caldă, cu accente florale și organice.</p>
+                        <div class="card-foot">
+                            <span class="card-price">de la 150 lei</span>
+                            <button type="button" class="link-arrow" data-preview="bohoChic">Previzualizează <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <button type="button" class="card-media card-media-phone" data-preview="destinationTravel" aria-label="Previzualizează: Destination / Travel">
+                        <img src="img/invitatii/destination-travel-preview.webp" alt="Destination / Travel – invitații de nuntă" loading="lazy" decoding="async">
+                        <span class="card-media-cta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg> Previzualizează</span>
+                    </button>
+                    <div class="card-body">
+                        <div class="card-meta"><span>Travel</span><span>Nuntă</span></div>
+                        <h3 class="card-title"><button type="button" data-preview="destinationTravel">Destination / Travel</button></h3>
+                        <p class="card-text">Pașaport, itinerariu și aer de vacanță elegantă.</p>
+                        <div class="card-foot">
+                            <span class="card-price">de la 150 lei</span>
+                            <button type="button" class="link-arrow" data-preview="destinationTravel">Previzualizează <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <button type="button" class="card-media card-media-phone" data-preview="modernBold" aria-label="Previzualizează: Modern Bold">
+                        <img src="img/invitatii/modern-bold-preview.webp" alt="Modern Bold – invitații de nuntă" loading="lazy" decoding="async">
+                        <span class="card-media-cta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg> Previzualizează</span>
+                    </button>
+                    <div class="card-body">
+                        <div class="card-meta"><span>Statement</span><span>Nuntă</span></div>
+                        <h3 class="card-title"><button type="button" data-preview="modernBold">Modern Bold</button></h3>
+                        <p class="card-text">Negru și auriu, pentru o prezență puternică.</p>
+                        <div class="card-foot">
+                            <span class="card-price">de la 150 lei</span>
+                            <button type="button" class="link-arrow" data-preview="modernBold">Previzualizează <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section><section class="catalog-section" id="botez" data-cat="botez" aria-labelledby="t-botez">
+            <div class="catalog-head">
+                <div>
+                    <p class="eyebrow">3 modele</p>
+                    <h2 id="t-botez">Invitații de botez</h2>
+                </div>
+                <p>Designuri delicate și personalizabile pentru un eveniment de familie plin de emoție.</p>
+            </div>
+            <details class="package-note">
+                <summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5 14.4 9l5.6.5-4.3 3.7 1.3 5.6L12 15.9 7 18.8l1.3-5.6L4 9.5 9.6 9z"/></svg> Fiecare model are 3 pachete: Basic, Standard și Premium. <span>Ce include fiecare?</span></summary>
+                <ul><li><strong>Basic</strong><span>120–150 lei</span><p>Detaliile esențiale ale evenimentului, cu confirmări prin contact direct.</p></li><li><strong>Standard</strong><span>200 lei</span><p>Structură completă și interactivă, cu formular RSVP pentru invitați.</p></li><li><strong>Premium</strong><span>320–390 lei</span><p>Personalizare avansată, RSVP, animații, muzică și efecte vizuale extra.</p></li></ul>
+            </details>
+            <div class="product-grid">
+                <article class="product-card">
+                    <button type="button" class="card-media card-media-phone" data-preview="babyPastel" aria-label="Previzualizează: Baby Pastel">
+                        <img src="img/invitatii/baby-pastel-preview.webp" alt="Baby Pastel – invitații de botez" loading="lazy" decoding="async">
+                        <span class="card-media-cta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg> Previzualizează</span>
+                    </button>
+                    <div class="card-body">
+                        <div class="card-meta"><span>Delicat</span><span>Botez</span></div>
+                        <h3 class="card-title"><button type="button" data-preview="babyPastel">Baby Pastel</button></h3>
+                        <p class="card-text">Blândă și luminoasă, în nuanțe pastelate.</p>
+                        <div class="card-foot">
+                            <span class="card-price">de la 120 lei</span>
+                            <button type="button" class="link-arrow" data-preview="babyPastel">Previzualizează <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <button type="button" class="card-media card-media-phone" data-preview="sweetLittleStory" aria-label="Previzualizează: Sweet Little Story">
+                        <img src="img/invitatii/sweet-little-story-preview.webp" alt="Sweet Little Story – invitații de botez" loading="lazy" decoding="async">
+                        <span class="card-media-cta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg> Previzualizează</span>
+                    </button>
+                    <div class="card-body">
+                        <div class="card-meta"><span>Poveste</span><span>Botez</span></div>
+                        <h3 class="card-title"><button type="button" data-preview="sweetLittleStory">Sweet Little Story</button></h3>
+                        <p class="card-text">Caldă și expresivă, cu ritm de poveste de familie.</p>
+                        <div class="card-foot">
+                            <span class="card-price">de la 130 lei</span>
+                            <button type="button" class="link-arrow" data-preview="sweetLittleStory">Previzualizează <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <button type="button" class="card-media card-media-phone" data-preview="littlePrincePrincess" aria-label="Previzualizează: Little Prince / Princess">
+                        <img src="img/invitatii/little-prince-princess-preview.webp" alt="Little Prince / Princess – invitații de botez" loading="lazy" decoding="async">
+                        <span class="card-media-cta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg> Previzualizează</span>
+                    </button>
+                    <div class="card-body">
+                        <div class="card-meta"><span>Regal</span><span>Botez</span></div>
+                        <h3 class="card-title"><button type="button" data-preview="littlePrincePrincess">Little Prince / Princess</button></h3>
+                        <p class="card-text">Atmosferă regală și compoziție premium.</p>
+                        <div class="card-foot">
+                            <span class="card-price">de la 150 lei</span>
+                            <button type="button" class="link-arrow" data-preview="littlePrincePrincess">Previzualizează <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section><section class="catalog-section" id="evenimente" data-cat="evenimente" aria-labelledby="t-evenimente">
+            <div class="catalog-head">
+                <div>
+                    <p class="eyebrow">3 modele</p>
+                    <h2 id="t-evenimente">Evenimente private</h2>
+                </div>
+                <p>Baluri, aniversări, seri de gală și petreceri, fiecare cu o identitate vizuală proprie.</p>
+            </div>
+            <div class="product-grid">
+                <article class="product-card">
+                    <button type="button" class="card-media" data-preview="privateBoboci" aria-label="Vezi detalii: Balul Bobocilor">
+                        <img src="img/bob.webp" alt="Balul Bobocilor – evenimente private" loading="lazy" decoding="async">
+                        <span class="card-media-cta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg> Vezi detalii</span>
+                    </button>
+                    <div class="card-body">
+                        <div class="card-meta"><span>Gală</span><span>Evenimente</span></div>
+                        <h3 class="card-title"><button type="button" data-preview="privateBoboci">Balul Bobocilor</button></h3>
+                        <p class="card-text">Glamour pentru liceu, facultate sau gală de debut.</p>
+                        <div class="card-foot">
+                            <span class="card-price">100 lei</span>
+                            <button type="button" class="link-arrow" data-preview="privateBoboci">Vezi detalii <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <button type="button" class="card-media" data-preview="privateClubNight" aria-label="Vezi detalii: Club Night">
+                        <img src="img/club.webp" alt="Club Night – evenimente private" loading="lazy" decoding="async">
+                        <span class="card-media-cta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg> Vezi detalii</span>
+                    </button>
+                    <div class="card-body">
+                        <div class="card-meta"><span>Party</span><span>Evenimente</span></div>
+                        <h3 class="card-title"><button type="button" data-preview="privateClubNight">Club Night</button></h3>
+                        <p class="card-text">Urban și neon, pentru party, lansări sau majorate.</p>
+                        <div class="card-foot">
+                            <span class="card-price">100 lei</span>
+                            <button type="button" class="link-arrow" data-preview="privateClubNight">Vezi detalii <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <button type="button" class="card-media" data-preview="privateSignatureSoiree" aria-label="Vezi detalii: Signature Soirée">
+                        <img src="img/18.webp" alt="Signature Soirée – evenimente private" loading="lazy" decoding="async">
+                        <span class="card-media-cta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg> Vezi detalii</span>
+                    </button>
+                    <div class="card-body">
+                        <div class="card-meta"><span>Aniversare</span><span>Evenimente</span></div>
+                        <h3 class="card-title"><button type="button" data-preview="privateSignatureSoiree">Signature Soirée</button></h3>
+                        <p class="card-text">Pentru aniversări elegante și cine private.</p>
+                        <div class="card-foot">
+                            <span class="card-price">100 lei</span>
+                            <button type="button" class="link-arrow" data-preview="privateSignatureSoiree">Vezi detalii <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section><section class="catalog-section" id="qr" data-cat="qr" data-extra aria-labelledby="t-qr">
+            <div class="catalog-head">
+                <div>
+                    <p class="eyebrow">3 modele</p>
+                    <h2 id="t-qr">QR pentru poze și video</h2>
+                </div>
+                <p>Invitații încarcă fotografiile și videoclipurile de la eveniment scanând un cod QR tipărit, asortat decorului.</p>
+            </div>
+            <div class="product-grid">
+                <article class="product-card">
+                    <button type="button" class="card-media" data-preview="qrBlackGold" aria-label="Vezi detalii: QR pentru mese">
+                        <img src="img/qr-previews/qr-black-gold-preview.webp" alt="QR pentru mese – qr pentru poze și video" loading="lazy" decoding="async">
+                        <span class="card-media-cta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg> Vezi detalii</span>
+                    </button>
+                    <div class="card-body">
+                        <div class="card-meta"><span>Black Gold</span><span>QR amintiri</span></div>
+                        <h3 class="card-title"><button type="button" data-preview="qrBlackGold">QR pentru mese</button></h3>
+                        <p class="card-text">Pe fiecare masă, ca invitații să încarce pozele pe loc.</p>
+                        <div class="card-foot">
+                            <span class="card-price">20 lei / buc.</span>
+                            <button type="button" class="link-arrow" data-preview="qrBlackGold">Vezi detalii <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <button type="button" class="card-media" data-preview="qrBlueArch" aria-label="Vezi detalii: QR pentru intrare">
+                        <img src="img/qr-previews/qr-blue-arch-preview.webp" alt="QR pentru intrare – qr pentru poze și video" loading="lazy" decoding="async">
+                        <span class="card-media-cta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg> Vezi detalii</span>
+                    </button>
+                    <div class="card-body">
+                        <div class="card-meta"><span>Blue Arch</span><span>QR amintiri</span></div>
+                        <h3 class="card-title"><button type="button" data-preview="qrBlueArch">QR pentru intrare</button></h3>
+                        <p class="card-text">Pentru welcome sign sau colțul foto.</p>
+                        <div class="card-foot">
+                            <span class="card-price">20 lei / buc.</span>
+                            <button type="button" class="link-arrow" data-preview="qrBlueArch">Vezi detalii <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <button type="button" class="card-media" data-preview="qrFloralIvory" aria-label="Vezi detalii: Invitație + QR">
+                        <img src="img/qr-previews/qr-floral-ivory-preview.webp" alt="Invitație + QR – qr pentru poze și video" loading="lazy" decoding="async">
+                        <span class="card-media-cta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg> Vezi detalii</span>
+                    </button>
+                    <div class="card-body">
+                        <div class="card-meta"><span>Floral Ivory</span><span>QR amintiri</span></div>
+                        <h3 class="card-title"><button type="button" data-preview="qrFloralIvory">Invitație + QR</button></h3>
+                        <p class="card-text">Asortat cu invitația, totul într-un singur pachet.</p>
+                        <div class="card-foot">
+                            <span class="card-price">20 lei / buc.</span>
+                            <button type="button" class="link-arrow" data-preview="qrFloralIvory">Vezi detalii <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section><section class="catalog-section" id="save-the-date" data-cat="save-the-date" data-extra aria-labelledby="t-save-the-date">
+            <div class="catalog-head">
+                <div>
+                    <p class="eyebrow">3 modele</p>
+                    <h2 id="t-save-the-date">Save the Date</h2>
+                </div>
+                <p>Un teaser digital elegant, trimis înaintea invitației, ca invitații să își păstreze data liberă.</p>
+            </div>
+            <div class="product-grid">
+                <article class="product-card">
+                    <button type="button" class="card-media" data-preview="saveCastleRomance" aria-label="Vezi detalii: Castle Romance">
+                        <img src="img/save-the-date/save-the-date-editorial-1.webp" alt="Castle Romance – save the date" loading="lazy" decoding="async">
+                        <span class="card-media-cta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg> Vezi detalii</span>
+                    </button>
+                    <div class="card-body">
+                        <div class="card-meta"><span>Cinematic</span><span>Save the Date</span></div>
+                        <h3 class="card-title"><button type="button" data-preview="saveCastleRomance">Castle Romance</button></h3>
+                        <p class="card-text">Cinematic și regal, pentru un teaser memorabil.</p>
+                        <div class="card-foot">
+                            <span class="card-price">100 lei</span>
+                            <button type="button" class="link-arrow" data-preview="saveCastleRomance">Vezi detalii <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <button type="button" class="card-media" data-preview="saveReflectionEditorial" aria-label="Vezi detalii: Reflection Editorial">
+                        <img src="img/save-the-date/save-the-date-editorial-2.webp" alt="Reflection Editorial – save the date" loading="lazy" decoding="async">
+                        <span class="card-media-cta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg> Vezi detalii</span>
+                    </button>
+                    <div class="card-body">
+                        <div class="card-meta"><span>Editorial</span><span>Save the Date</span></div>
+                        <h3 class="card-title"><button type="button" data-preview="saveReflectionEditorial">Reflection Editorial</button></h3>
+                        <p class="card-text">Cald și rafinat, cu aer de revistă de modă.</p>
+                        <div class="card-foot">
+                            <span class="card-price">100 lei</span>
+                            <button type="button" class="link-arrow" data-preview="saveReflectionEditorial">Vezi detalii <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <button type="button" class="card-media" data-preview="saveNoirMonogram" aria-label="Vezi detalii: Noir Monogram">
+                        <img src="img/save-the-date/save-the-date-editorial-3.webp" alt="Noir Monogram – save the date" loading="lazy" decoding="async">
+                        <span class="card-media-cta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg> Vezi detalii</span>
+                    </button>
+                    <div class="card-body">
+                        <div class="card-meta"><span>Alb-negru</span><span>Save the Date</span></div>
+                        <h3 class="card-title"><button type="button" data-preview="saveNoirMonogram">Noir Monogram</button></h3>
+                        <p class="card-text">Alb-negru elegant, cu monogramă.</p>
+                        <div class="card-foot">
+                            <span class="card-price">100 lei</span>
+                            <button type="button" class="link-arrow" data-preview="saveNoirMonogram">Vezi detalii <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section><section class="catalog-section" id="planner" data-cat="planner" data-extra aria-labelledby="t-planner">
+            <div class="catalog-head">
+                <div>
+                    <p class="eyebrow">3 modele</p>
+                    <h2 id="t-planner">Wedding Planner</h2>
+                </div>
+                <p>Instrumente digitale pentru o organizare mai clară și mai liniștită a marii zile.</p>
+            </div>
+            <div class="plan-grid">
+                <article class="plan-card">
+                    <div class="plan-card-top">
+                        <span class="chip">Starter</span>
+                        <h3 class="card-title">Starter Kit</h3>
+                        <p>Checklist de bază, calendar și un plan minim pentru un început clar al organizării.</p>
+                    </div>
+                    <ul class="check-list"><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Checklist de bază</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Calendar de organizare</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Listă scurtă de priorități</li></ul>
+                    <div class="plan-card-foot">
+                        <span class="card-price">80 lei</span>
+                        <button type="button" class="btn btn-dark btn-sm" data-preview="plannerStarter">Comandă <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                    </div>
+                </article>
+                <article class="plan-card">
+                    <div class="plan-card-top">
+                        <span class="chip">Timeline</span>
+                        <h3 class="card-title">Wedding Day Timeline</h3>
+                        <p>Un pachet util pentru ordonarea momentelor din ziua nunții și o desfășurare mai clară.</p>
+                    </div>
+                    <ul class="check-list"><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Timeline pentru ziua evenimentului</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Materiale utile pentru coordonare</li></ul>
+                    <div class="plan-card-foot">
+                        <span class="card-price">100 lei</span>
+                        <button type="button" class="btn btn-dark btn-sm" data-preview="plannerTimeline">Comandă <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                    </div>
+                </article>
+                <article class="plan-card is-featured">
+                    <div class="plan-card-top">
+                        <span class="chip">Totul inclus</span>
+                        <h3 class="card-title">Premium Planner Bundle</h3>
+                        <p>Pentru cei care vor mai mult decât invitația: tot ce aveți nevoie pentru organizare, într-un singur pachet.</p>
+                    </div>
+                    <ul class="check-list"><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Invitația digitală</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Excel pentru planificare și organizarea cheltuielilor</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>20 de coduri QR pentru poze și videoclipuri</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Save the Date</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Personalizare după bunul plac</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Transport gratuit pentru planșele cu coduri QR</li></ul>
+                    <div class="plan-card-foot">
+                        <span class="card-price">350 lei</span>
+                        <button type="button" class="btn btn-dark btn-sm" data-preview="plannerPremium">Comandă <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </div>
+</main>
 
-        const galleryProducts = {
-            minimalist: "minimalist-premium",
-            elegant: "elegant",
-            vintage: "wedding-times",
-            bohoChic: "boho-chic",
-            destinationTravel: "destination-travel",
-            modernBold: "modern-bold",
-            privateBoboci: "private-boboci",
-            privateClubNight: "private-club",
-            privateSignatureSoiree: "private-signature",
-            qrBlackGold: "qr-table",
-            qrBlueArch: "qr-welcome",
-            qrFloralIvory: "qr-bundle",
-            saveCastleRomance: "save-castle-romance",
-            saveReflectionEditorial: "save-reflection-editorial",
-            saveNoirMonogram: "save-noir-monogram",
-            babyPastel: "baby-pastel",
-            sweetLittleStory: "sweet-little-story",
-            littlePrincePrincess: "little-prince-princess"
-        };
+<footer class="site-footer">
+    <div class="wrap footer-cta">
+        <div>
+            <p class="eyebrow">Invitația voastră, creată de la zero</p>
+            <h2>Nu găsiți exact ce vă doriți?<br><em>Îl creăm împreună.</em></h2>
+        </div>
+        <a href="contact.html" class="btn btn-light">Cere o ofertă personalizată <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="wrap footer-main">
+        <div class="footer-about">
+            <a href="index.html" class="brand brand-light" aria-label="DigitalByD Studio">
+                <span class="brand-word">digital<em>by</em>d</span>
+                <span class="brand-sub">Invitation Studio</span>
+            </a>
+            <p>Invitații digitale pentru nuntă, botez și evenimente speciale, create cu grijă pentru momentele pe care vrei să le ții minte.</p>
+        </div>
+        <nav class="footer-col" aria-label="Colecție">
+            <span class="footer-title">Colecție</span>
+                <a href="shop.html#nunta">Invitații de nuntă</a>
+                <a href="shop.html#botez">Invitații de botez</a>
+                <a href="shop.html#evenimente">Evenimente private</a>
+                <a href="shop.html#qr">QR pentru poze și video</a>
+                <a href="shop.html#save-the-date">Save the Date</a>
+                <a href="shop.html#planner">Wedding Planner</a>
+        </nav>
+        <nav class="footer-col" aria-label="Informații">
+            <span class="footer-title">Informații</span>
+            <a href="index.html#cum-functioneaza">Cum funcționează</a>
+            <a href="index.html#preturi">Pachete și prețuri</a>
+            <a href="index.html#intrebari">Întrebări frecvente</a>
+            <a href="contact.html">Comandă personalizată</a>
+            <a href="cosul-meu.html">Coșul meu</a>
+        </nav>
+    </div>
+    <div class="wrap footer-bottom">
+        <span>© 2026 DigitalByD Studio. Toate drepturile rezervate.</span>
+        <a href="#main" class="back-top">Înapoi sus <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    </div>
+</footer>
 
-        const galleryModal = document.getElementById("galleryModal");
-        const galleryContent = galleryModal.querySelector(".dd-preview-dialog");
-        const galleryTitle = document.getElementById("galleryTitle");
-        const galleryDescription = document.getElementById("galleryDescription");
-        const galleryDetails = document.getElementById("galleryDetails");
-        const galleryDetailsContent = document.getElementById("galleryDetailsContent");
-        const galleryTip = document.getElementById("galleryTip");
-        const galleryImage = document.getElementById("galleryImage");
-        const galleryFrame = document.getElementById("galleryFrame");
-        const galleryScroll = document.getElementById("galleryScroll");
-        const galleryPurchase = document.getElementById("galleryPurchase");
-        const galleryPackageField = document.getElementById("galleryPackageField");
-        const galleryPackageSelect = document.getElementById("galleryPackageSelect");
-        const galleryPrice = document.getElementById("galleryPrice");
-        const galleryAddButton = document.getElementById("galleryAddButton");
-        let previousGalleryFocus = null;
-
-        document.querySelectorAll(".package-chooser").forEach(function(chooser) {
-            const select = chooser.querySelector(".package-select");
-            const price = chooser.querySelector(".package-current-price strong");
-            if (!select || !price) return;
-
-            function updatePackagePrice() {
-                const selectedOption = select.options[select.selectedIndex];
-                price.textContent = selectedOption.value + " lei";
-            }
-
-            select.addEventListener("change", updatePackagePrice);
-            updatePackagePrice();
-        });
-
-        function openGallery(key) {
-            const gallery = galleries[key];
-            if (!gallery) {
-                return;
-            }
-
-            previousGalleryFocus = document.activeElement;
-            galleryTitle.textContent = gallery.title;
-            galleryDescription.textContent = gallery.description;
-            galleryDetailsContent.innerHTML = gallery.details || "";
-            galleryDetails.hidden = !gallery.details;
-            galleryDetails.open = false;
-            galleryTip.textContent = gallery.tip || "Derulează în telefon pentru a explora modelul. Poți selecta pachetul și comanda direct de aici.";
-            galleryScroll.classList.toggle("is-image-preview", !gallery.page);
-            galleryModal.classList.toggle("has-photo-preview", !gallery.page);
-
-            const productId = galleryProducts[key];
-            const packageChooser = productId
-                ? document.querySelector('.package-chooser[data-id="' + productId + '"]')
-                : null;
-            const productCard = packageChooser
-                ? packageChooser.closest(".product-card-premium")
-                : (productId ? document.querySelector('[data-product-id="' + productId + '"]') : null);
-            const sourcePackageSelect = packageChooser
-                ? packageChooser.querySelector(".package-select")
-                : null;
-
-            galleryPurchase.hidden = !productCard;
-            galleryPackageField.hidden = !sourcePackageSelect;
-            galleryPackageSelect.innerHTML = "";
-
-            if (sourcePackageSelect) {
-                Array.from(sourcePackageSelect.options).forEach(function(option) {
-                    galleryPackageSelect.appendChild(option.cloneNode(true));
-                });
-                galleryPackageSelect.value = sourcePackageSelect.value;
-
-                function updateGalleryPackagePrice() {
-                    const selectedOption = galleryPackageSelect.options[galleryPackageSelect.selectedIndex];
-                    if (!selectedOption) return;
-                    sourcePackageSelect.value = selectedOption.value;
-                    sourcePackageSelect.dispatchEvent(new Event("change", { bubbles: true }));
-                    galleryPrice.textContent = selectedOption.value + " lei";
-                }
-
-                galleryPackageSelect.onchange = updateGalleryPackagePrice;
-                updateGalleryPackagePrice();
-            } else if (productCard) {
-                const productPrice = productCard.querySelector(".product-card-price");
-                galleryPrice.textContent = productPrice
-                    ? productPrice.textContent.trim()
-                    : (productCard.dataset.productPrice || "") + " lei";
-                galleryPackageSelect.onchange = null;
-            }
-
-            galleryAddButton.onclick = function() {
-                if (!productCard || !window.DigitalByDStore) return;
-                if (sourcePackageSelect) {
-                    sourcePackageSelect.value = galleryPackageSelect.value;
-                    sourcePackageSelect.dispatchEvent(new Event("change", { bubbles: true }));
-                    const addButton = packageChooser.querySelector(".btn-primary");
-                    if (addButton) DigitalByDStore.addConfiguredProduct(addButton);
-                } else {
-                    const addButton = productCard.querySelector(".btn-primary");
-                    if (addButton) DigitalByDStore.addSimpleProduct(addButton);
-                }
-            };
-
-            if (gallery.page) {
-                galleryFrame.hidden = false;
-                galleryImage.hidden = true;
-                galleryFrame.title = gallery.title + " — invitație completă";
-                galleryFrame.src = gallery.page;
-            } else {
-                galleryFrame.src = "about:blank";
-                galleryFrame.hidden = true;
-                galleryImage.hidden = false;
-                galleryImage.src = gallery.image;
-                galleryImage.alt = gallery.title + " - preview complet";
-            }
-            galleryContent.scrollTop = 0;
-            galleryScroll.scrollTop = 0;
-            galleryModal.classList.add("is-open");
-            galleryModal.setAttribute("aria-hidden", "false");
-            document.body.classList.add("dd-modal-open");
-            galleryModal.querySelector(".dd-modal-close").focus();
-        }
-
-        function closeGallery() {
-            galleryModal.classList.remove("is-open");
-            galleryModal.setAttribute("aria-hidden", "true");
-            galleryDetails.hidden = true;
-            galleryDetails.open = false;
-            galleryFrame.src = "about:blank";
-            galleryFrame.hidden = true;
-            galleryImage.src = "";
-            galleryImage.alt = "Preview complet produs";
-            galleryPurchase.hidden = true;
-            galleryDetailsContent.innerHTML = "";
-            galleryModal.classList.remove("has-photo-preview");
-            document.body.classList.remove("dd-modal-open");
-            if (previousGalleryFocus && typeof previousGalleryFocus.focus === "function") {
-                previousGalleryFocus.focus();
-            }
-        }
-
-        function choosePackage(packageName) {
-            document.querySelectorAll(".package-chooser .package-select").forEach(function(select) {
-                const matchingOption = Array.from(select.options).find(function(option) {
-                    return option.dataset.package === packageName;
-                });
-                if (matchingOption) {
-                    select.value = matchingOption.value;
-                    select.dispatchEvent(new Event("change", { bubbles: true }));
-                }
-            });
-
-            const invitationSection = document.getElementById("invitatii-nunta");
-            if (invitationSection) {
-                invitationSection.scrollIntoView({ behavior: "smooth", block: "start" });
-            }
-        }
-
-        function openContact(productName) {
-            const section = document.getElementById("cerere-personalizata");
-            const messageField = document.getElementById("messageField");
-            const subjectField = document.getElementById("subjectField");
-
-            if (productName) {
-                messageField.value = "Buna! Ma intereseaza produsul: " + productName + ".\nEvenimentul meu este...";
-
-                if (productName.toLowerCase().includes("qr")) {
-                    subjectField.value = "QR pentru poze si videoclipuri";
-                } else if (productName.toLowerCase().includes("save")) {
-                    subjectField.value = "Save the Date";
-                } else if (productName.toLowerCase().includes("planner")) {
-                    subjectField.value = "Wedding Planner";
-                } else if (productName.toLowerCase().includes("pachet")) {
-                    subjectField.value = "Pachet personalizat";
-                } else {
-                    subjectField.value = "Invitatie digitala";
-                }
-            } else {
-                messageField.value = "";
-                subjectField.value = "Invitatie digitala";
-            }
-
-            section.scrollIntoView({ behavior: "smooth", block: "start" });
-            messageField.focus({ preventScroll: true });
-        }
-
-        document.querySelectorAll("[data-close-gallery]").forEach(function(element) {
-            element.addEventListener("click", closeGallery);
-        });
-
-        const menuToggle = document.getElementById("menuToggle");
-        const mainNav = document.getElementById("mainNav");
-
-        function closeMenu() {
-            mainNav.classList.remove("is-open");
-            menuToggle.setAttribute("aria-expanded", "false");
-            menuToggle.setAttribute("aria-label", "Deschide meniul");
-        }
-
-        menuToggle.addEventListener("click", function() {
-            const isOpen = mainNav.classList.toggle("is-open");
-            menuToggle.setAttribute("aria-expanded", String(isOpen));
-            menuToggle.setAttribute("aria-label", isOpen ? "Închide meniul" : "Deschide meniul");
-        });
-
-        mainNav.querySelectorAll("a").forEach(function(link) {
-            link.addEventListener("click", closeMenu);
-        });
-
-        window.addEventListener("keydown", function(event) {
-            if (event.key === "Escape") {
-                closeGallery();
-                closeMenu();
-            }
-        });
-    </script>
-    <script src="storefront.js"></script>
+<div class="preview" id="preview" role="dialog" aria-modal="true" aria-labelledby="previewTitle" hidden>
+    <div class="preview-backdrop" data-preview-close></div>
+    <div class="preview-dialog" tabindex="-1">
+        <button class="preview-close" type="button" data-preview-close aria-label="Închide"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+        <div class="preview-media" data-preview-media>
+            <div class="device">
+                <span class="device-notch" aria-hidden="true"></span>
+                <div class="device-screen" data-preview-screen>
+                    <iframe data-preview-frame title="Previzualizare" src="about:blank" sandbox="allow-same-origin" loading="lazy" hidden></iframe>
+                    <img data-preview-image alt="" hidden>
+                </div>
+            </div>
+            <p class="preview-hint" data-preview-hint><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg> Derulează în telefon pentru a vedea tot modelul</p>
+        </div>
+        <div class="preview-info">
+            <p class="eyebrow" data-preview-category></p>
+            <h2 id="previewTitle" data-preview-title></h2>
+            <p class="preview-desc" data-preview-desc></p>
+            <fieldset class="package-picker" data-preview-packages hidden>
+                <legend>Alege pachetul</legend>
+                <div class="package-options" data-preview-options></div>
+            </fieldset>
+            <ul class="preview-includes" data-preview-includes hidden></ul>
+            <div class="preview-buy">
+                <div class="preview-price">
+                    <span>Total</span>
+                    <strong data-preview-price></strong>
+                </div>
+                <button type="button" class="btn btn-dark btn-block" data-preview-add>Adaugă în coș <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></button>
+                <div class="preview-added" data-preview-added hidden>
+                    <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Adăugat în coș</span>
+                    <a href="cosul-meu.html" class="link-arrow">Finalizează comanda <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                </div>
+                <p class="preview-note">Nu plătești nimic online. Te contactăm în 1–2 zile pentru confirmare și personalizare.</p>
+            </div>
+            <details class="preview-details" data-preview-details-wrap>
+                <summary>Ce include și cum se personalizează</summary>
+                <div data-preview-details></div>
+            </details>
+        </div>
+    </div>
+</div>
+<script src="js/catalog.js?v=20261218"></script>
+<script src="storefront.js?v=20261218"></script>
 </body>
 </html>
