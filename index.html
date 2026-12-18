@@ -28,6 +28,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="./homepage.css">
+    <link rel="stylesheet" href="./premium.css">
+    <script src="./premium.js"></script>
 </head>
 
 <body class="dd-home">
@@ -124,7 +126,7 @@
 
     <!-- COLECȚIE -->
     <section class="dd-collection" id="colectie">
-        <div class="dd-section-top">
+        <div class="dd-section-top" data-reveal>
             <div>
                 <p class="dd-eyebrow">01 / COLECȚIE</p>
                 <h2>Găsește stilul<br><em>care vi se potrivește.</em></h2>
@@ -143,7 +145,7 @@
 
         <div class="dd-product-grid">
 
-            <button class="dd-product-card" type="button"
+            <button class="dd-product-card" type="button" data-reveal
                     onclick="openGallery('elegant')">
                 <span class="dd-product-image dd-product-image-large">
                     <img src="img/invitatii/elegant-preview.webp"
@@ -156,7 +158,7 @@
                 </span>
             </button>
 
-            <button class="dd-product-card" type="button"
+            <button class="dd-product-card" type="button" data-reveal
                     onclick="openGallery('minimalist')">
                 <span class="dd-product-image dd-image-lilac">
                     <img src="img/invitatii/minimalist-premium-preview.webp"
@@ -169,7 +171,7 @@
                 </span>
             </button>
 
-            <button class="dd-product-card" type="button"
+            <button class="dd-product-card" type="button" data-reveal
                     onclick="openGallery('vintage')">
                 <span class="dd-product-image dd-image-sand">
                     <img src="img/invitatii/vintage-premium-preview.webp"
@@ -182,7 +184,7 @@
                 </span>
             </button>
 
-            <button class="dd-product-card" type="button"
+            <button class="dd-product-card" type="button" data-reveal
                     onclick="openGallery('babyPastel')">
                 <span class="dd-product-image dd-image-rose">
                     <img src="img/invitatii/baby-pastel-preview.webp"
@@ -205,9 +207,164 @@
         </div>
     </section>
 
+    <!-- DE CE DIGITALBYD -->
+    <section class="dd-collection dd-features" aria-labelledby="featuresTitle">
+        <div class="dd-section-top" data-reveal>
+            <div>
+                <p class="dd-eyebrow">02 / DE CE DIGITALBYD</p>
+                <h2 id="featuresTitle">Mai mult decât<br><em>o invitație.</em></h2>
+            </div>
+            <div class="dd-section-description">
+                <p>Fiecare invitație este o mică experiență: elegantă, ușor de deschis și gândită până la ultimul detaliu.</p>
+            </div>
+        </div>
+        <div class="dd-feature-grid">
+                <article class="dd-feature" data-reveal>
+                    <span class="dd-feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span>
+                    <h3>Gândite pentru telefon</h3>
+                    <p>Invitații interactive, care se deschid frumos pe orice telefon, exact acolo unde invitații le citesc.</p>
+                </article>
+                <article class="dd-feature" data-reveal>
+                    <span class="dd-feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5 9 17.5 20 6.5"/></svg></span>
+                    <h3>Confirmări online</h3>
+                    <p>Pachetele Standard și Premium includ formular RSVP, ca să ai toate răspunsurile într-un singur loc.</p>
+                </article>
+                <article class="dd-feature" data-reveal>
+                    <span class="dd-feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg></span>
+                    <h3>Muzică și animații</h3>
+                    <p>Varianta Premium aduce muzică, animații și efecte vizuale pentru o primă impresie de neuitat.</p>
+                </article>
+                <article class="dd-feature" data-reveal>
+                    <span class="dd-feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5 14.4 9l5.6.5-4.3 3.7 1.3 5.6L12 15.9 7 18.8l1.3-5.6L4 9.5 9.6 9z"/></svg></span>
+                    <h3>Personalizare la cerere</h3>
+                    <p>Pornești de la un model din colecție sau ne spui ideea ta, iar noi o transformăm într-un design unic.</p>
+                </article>
+        </div>
+    </section>
+
+    <!-- PACHETE -->
+    <section class="dd-pricing-band" aria-labelledby="pricingTitle">
+        <div class="dd-collection">
+            <div class="dd-section-top" data-reveal>
+                <div>
+                    <p class="dd-eyebrow">03 / PACHETE</p>
+                    <h2 id="pricingTitle">Alege nivelul<br><em>potrivit pentru voi.</em></h2>
+                </div>
+                <div class="dd-section-description">
+                    <p>Prețuri clare, fără surprize. Alegi pachetul, apoi modelul preferat din colecție.</p>
+                    <a href="shop.html#pachete" class="dd-underlined-link">Compară în magazin <span><svg class="dd-arrow-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>
+                </div>
+            </div>
+            <div class="dd-tier-grid">
+                <article class="dd-tier" data-reveal>
+                    <div class="dd-tier-head">
+                        <span class="dd-tier-name">Basic</span>
+                        <span class="dd-tier-badge">Esențial</span>
+                    </div>
+                    <p class="dd-tier-price"><span>100 – 150</span> lei</p>
+                    <ul><li>Detaliile esențiale ale evenimentului</li><li>Confirmări prin contact</li><li>Design din colecția DigitalByD</li></ul>
+                    <a href="shop.html#pachete" class="dd-button dd-button-outline">Alege Basic <span><svg class="dd-arrow-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>
+                </article>
+                <article class="dd-tier is-featured" data-reveal>
+                    <div class="dd-tier-head">
+                        <span class="dd-tier-name">Standard</span>
+                        <span class="dd-tier-badge">Cel mai ales</span>
+                    </div>
+                    <p class="dd-tier-price"><span>200</span> lei</p>
+                    <ul><li>Structură completă și interactivă</li><li>Formular RSVP pentru invitați</li><li>Potrivit pentru majoritatea evenimentelor</li></ul>
+                    <a href="shop.html#pachete" class="dd-button dd-button-dark">Alege Standard <span><svg class="dd-arrow-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>
+                </article>
+                <article class="dd-tier" data-reveal>
+                    <div class="dd-tier-head">
+                        <span class="dd-tier-name">Premium</span>
+                        <span class="dd-tier-badge">Experiența completă</span>
+                    </div>
+                    <p class="dd-tier-price"><span>250 – 400</span> lei</p>
+                    <ul><li>Personalizare avansată</li><li>RSVP, animații și muzică</li><li>Efecte vizuale extra</li></ul>
+                    <a href="shop.html#pachete" class="dd-button dd-button-outline">Alege Premium <span><svg class="dd-arrow-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5 4h7v7" /></svg></span></a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CUM FUNCȚIONEAZĂ -->
+    <section class="dd-collection dd-process" aria-labelledby="processTitle">
+        <div class="dd-section-top" data-reveal>
+            <div>
+                <p class="dd-eyebrow">04 / CUM FUNCȚIONEAZĂ</p>
+                <h2 id="processTitle">De la idee<br><em>la invitație.</em></h2>
+            </div>
+            <div class="dd-section-description">
+                <p>Patru pași simpli. Noi ne ocupăm de design, voi vă bucurați de pregătiri.</p>
+            </div>
+        </div>
+        <ol class="dd-steps">
+                <li class="dd-step" data-reveal>
+                    <span class="dd-step-number">01</span>
+                    <h3>Alegi modelul</h3>
+                    <p>Răsfoiești colecția și deschizi orice invitație în previzualizare, exact cum o vor vedea invitații.</p>
+                </li>
+                <li class="dd-step" data-reveal>
+                    <span class="dd-step-number">02</span>
+                    <h3>Trimiți comanda</h3>
+                    <p>Adaugi modelul și pachetul în coș și ne lași datele de contact. Nu plătești nimic online.</p>
+                </li>
+                <li class="dd-step" data-reveal>
+                    <span class="dd-step-number">03</span>
+                    <h3>Stabilim detaliile</h3>
+                    <p>Te contactăm în 1–2 zile pentru confirmare, plată și toate detaliile personalizării.</p>
+                </li>
+                <li class="dd-step" data-reveal>
+                    <span class="dd-step-number">04</span>
+                    <h3>Pregătim designul</h3>
+                    <p>Începem realizarea invitației după ce confirmăm împreună toate informațiile.</p>
+                </li>
+        </ol>
+    </section>
+
+    <!-- ÎNTREBĂRI FRECVENTE -->
+    <section class="dd-collection dd-faq" aria-labelledby="faqTitle">
+        <div class="dd-faq-layout">
+            <div class="dd-faq-intro" data-reveal>
+                <p class="dd-eyebrow">05 / ÎNTREBĂRI FRECVENTE</p>
+                <h2 id="faqTitle">Tot ce vrei<br><em>să știi.</em></h2>
+                <p>Nu găsești răspunsul? Scrie-ne și revenim cât mai repede.</p>
+                <button type="button" class="dd-underlined-link dd-link-button" onclick="openContact()">
+                    Trimite o întrebare <span><svg class="dd-arrow-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5 4h7v7" /></svg></span>
+                </button>
+            </div>
+            <div class="dd-faq-list">
+                <details class="dd-faq-item" data-reveal open>
+                    <summary>Ce este o invitație digitală?<span class="dd-faq-toggle" aria-hidden="true"></span></summary>
+                    <div class="dd-faq-answer"><p>Este o invitație interactivă, gândită pentru telefon: invitații o deschid direct pe ecran și găsesc acolo toate detaliile evenimentului, iar la pachetele Standard și Premium pot confirma prezența online.</p></div>
+                </details>
+                <details class="dd-faq-item" data-reveal>
+                    <summary>Pot vedea modelul înainte să comand?<span class="dd-faq-toggle" aria-hidden="true"></span></summary>
+                    <div class="dd-faq-answer"><p>Da. Fiecare model din colecție are o previzualizare completă: o deschizi pe pagina principală sau în magazin și o derulezi exact ca pe un telefon.</p></div>
+                </details>
+                <details class="dd-faq-item" data-reveal>
+                    <summary>Care este diferența dintre pachete?<span class="dd-faq-toggle" aria-hidden="true"></span></summary>
+                    <div class="dd-faq-answer"><p>Basic (100–150 lei) conține detaliile esențiale, cu confirmări prin contact. Standard (200 lei) adaugă o structură completă, interactivă, și formular RSVP. Premium (250–400 lei) include personalizare avansată, RSVP, animații, muzică și efecte vizuale extra.</p></div>
+                </details>
+                <details class="dd-faq-item" data-reveal>
+                    <summary>Cum se face plata?<span class="dd-faq-toggle" aria-hidden="true"></span></summary>
+                    <div class="dd-faq-answer"><p>Pe site nu plătești nimic. După ce trimiți comanda din coș, te contactăm în 1–2 zile pe email sau telefon pentru confirmare, plată și detaliile personalizării.</p></div>
+                </details>
+                <details class="dd-faq-item" data-reveal>
+                    <summary>Pot cere un design complet personalizat?<span class="dd-faq-toggle" aria-hidden="true"></span></summary>
+                    <div class="dd-faq-answer"><p>Da. Folosește butonul „Cere o invitație personalizată”, spune-ne ce stil îți dorești și te ajutăm să găsim direcția potrivită.</p></div>
+                </details>
+                <details class="dd-faq-item" data-reveal>
+                    <summary>Ce sunt QR-urile pentru amintiri?<span class="dd-faq-toggle" aria-hidden="true"></span></summary>
+                    <div class="dd-faq-answer"><p>Sunt coduri QR pentru mese, intrare sau colțul foto, prin care invitații îți pot trimite pozele și videoclipurile de la eveniment. Le găsești în magazin, la secțiunea QR.</p></div>
+                </details>
+            </div>
+        </div>
+    </section>
+
     <!-- MESAJ SCURT -->
     <section class="dd-bottom-cta">
-        <p class="dd-eyebrow">02 / MODELUL TĂU</p>
+        <p class="dd-eyebrow">06 / MODELUL TĂU</p>
         <h2>Ai o idee în minte?<br><em>Hai să-i dăm formă.</em></h2>
         <p>
             Povestește-ne ce îți dorești, iar noi te ajutăm
@@ -221,10 +378,34 @@
 
 </main>
 
-<footer class="dd-footer">
-    <a href="index.html" class="dd-footer-brand">digital<span>by</span>d</a>
-    <span>Invitații digitale pentru momente speciale.</span>
-    <span>© 2026 DigitalByD Studio</span>
+<footer class="dd-footer dd-footer-rich">
+    <div class="dd-footer-top">
+        <div class="dd-footer-about">
+            <a href="index.html" class="dd-footer-brand">digital<span>by</span>d</a>
+            <p>Invitații digitale pentru nuntă, botez și evenimente speciale, create cu grijă pentru momentele pe care vrei să le ții minte.</p>
+            <a href="shop.html#cerere-personalizata" class="dd-underlined-link">Cere o invitație personalizată <span>→</span></a>
+        </div>
+        <nav class="dd-footer-col" aria-label="Colecție">
+            <span class="dd-footer-title">COLECȚIE</span>
+            <a href="shop.html#invitatii-nunta">Invitații de nuntă</a>
+            <a href="shop.html#invitatii-botez">Invitații de botez</a>
+            <a href="shop.html#evenimente-private">Evenimente private</a>
+            <a href="shop.html#qr-uri">QR pentru amintiri</a>
+            <a href="shop.html#save-the-date">Save the Date</a>
+            <a href="shop.html#wedding-planner">Wedding Planner</a>
+        </nav>
+        <nav class="dd-footer-col" aria-label="Studio">
+            <span class="dd-footer-title">STUDIO</span>
+            <a href="index.html">Acasă</a>
+            <a href="shop.html">Magazin</a>
+            <a href="shop.html#pachete">Pachete și prețuri</a>
+            <a href="cosul-meu.html">Coșul meu</a>
+        </nav>
+    </div>
+    <div class="dd-footer-bottom">
+        <span>© 2026 DigitalByD Studio. Toate drepturile rezervate.</span>
+        <span>Invitații digitale pentru momente speciale.</span>
+    </div>
 </footer>
 
 
