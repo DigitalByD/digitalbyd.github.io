@@ -30,7 +30,7 @@ if (countdownSection) {
       countdownFields.seconds.textContent = "00";
 
       if (countdownNote) {
-        countdownNote.textContent = "Ziua evenimentului a sosit. Ne vedem foarte curand.";
+        countdownNote.textContent = "Ziua evenimentului a sosit. Ne vedem foarte curând.";
       }
 
       return;
@@ -48,7 +48,7 @@ if (countdownSection) {
     countdownFields.seconds.textContent = formatValue(seconds);
 
     if (countdownNote) {
-      countdownNote.textContent = "Ne apropiem de una dintre cele mai frumoase seri din viata noastra.";
+      countdownNote.textContent = "Ne apropiem de una dintre cele mai frumoase seri din viața noastră.";
     }
   };
 
@@ -61,7 +61,7 @@ if (rsvpForm && formStatus) {
     event.preventDefault();
 
     formStatus.textContent =
-      "Multumim! Confirmarea a fost inregistrata. Abia asteptam sa sarbatorim impreuna.";
+      "Mulțumim! Confirmarea a fost înregistrată. Abia așteptăm să sărbătorim împreună.";
     formStatus.classList.add("is-success");
 
     rsvpForm.reset();

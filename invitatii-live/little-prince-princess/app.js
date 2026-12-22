@@ -6,7 +6,7 @@ if (rsvpForm && formStatus) {
     event.preventDefault();
 
     formStatus.textContent =
-      "Multumim! Confirmarea a fost inregistrata. Abia asteptam sa sarbatorim impreuna.";
+      "Mulțumim! Confirmarea a fost înregistrată. Abia așteptăm să sărbătorim împreună.";
     formStatus.classList.add("is-success");
 
     rsvpForm.reset();

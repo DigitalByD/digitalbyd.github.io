@@ -172,9 +172,11 @@ textarea {
 
 .monogram {
   font-family: var(--font-accent);
-  font-size: 2rem;
+  font-size: 1.7rem;
   color: var(--accent-deep);
-  letter-spacing: 0.18em;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  line-height: 1;
 }
 
 .monogram span {

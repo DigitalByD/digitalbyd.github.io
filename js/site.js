@@ -233,6 +233,15 @@
             }
         }
 
+        // The invitation is laid out at a real phone width (390px) and scaled to the mock-up.
+        function fitFrame() {
+            if (frame.hidden || !screen.clientWidth) return;
+            var scale = screen.clientWidth / 390;
+            frame.style.transform = "scale(" + scale + ")";
+            frame.style.height = Math.ceil(screen.clientHeight / scale) + "px";
+        }
+        window.addEventListener("resize", fitFrame);
+
         function textEl(tag, text) {
             var el = document.createElement(tag);
             el.textContent = text;
@@ -262,6 +271,7 @@
             if (hasPage) {
                 frame.title = item.name + " — previzualizare completă";
                 frame.src = item.page;
+                requestAnimationFrame(fitFrame);
             } else {
                 frame.src = "about:blank";
             }
@@ -321,6 +331,7 @@
             document.body.classList.add("modal-open");
             requestAnimationFrame(function () {
                 modal.classList.add("is-open");
+                fitFrame();
                 dialog.scrollTop = 0;
                 q(".preview-close").focus();
             });

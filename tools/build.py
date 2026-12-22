@@ -216,11 +216,11 @@ def preview_modal():
             <div class="device">
                 <span class="device-notch" aria-hidden="true"></span>
                 <div class="device-screen" data-preview-screen>
-                    <iframe data-preview-frame title="Previzualizare" src="about:blank" sandbox="allow-same-origin" loading="lazy" hidden></iframe>
+                    <iframe data-preview-frame title="Previzualizare" src="about:blank" sandbox="allow-same-origin allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox" loading="lazy" hidden></iframe>
                     <img data-preview-image alt="" hidden>
                 </div>
             </div>
-            <p class="preview-hint" data-preview-hint>{icon("phone")} Derulează în telefon pentru a vedea tot modelul</p>
+            <p class="preview-hint" data-preview-hint>{icon("phone")} Derulează și încearcă: e invitația reală, cu confirmare</p>
         </div>
         <div class="preview-info">
             <p class="eyebrow" data-preview-category></p>

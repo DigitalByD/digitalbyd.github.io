@@ -71,13 +71,13 @@ if (form) {
     const presence = formData.get("prezenta");
 
     if (!presence) {
-      formStatus.textContent = "Te rugam sa alegi daca vei participa.";
+      formStatus.textContent = "Te rugăm să alegi dacă vei participa.";
       return;
     }
 
     submitButton.disabled = true;
     submitButton.textContent = "Se trimite...";
-    formStatus.textContent = "Am salvat raspunsul.";
+    formStatus.textContent = "Am salvat răspunsul.";
 
     savePreviewSubmission(formData);
     window.setTimeout(() => redirectByPresence(presence), 350);

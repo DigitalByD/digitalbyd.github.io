@@ -75,7 +75,7 @@ PRODUCTS = [
             "Se personalizează cu paleta voastră de culori, fonturi mai fine sau mai moderne și ordinea informațiilor.",
         ],
         "image": "img/invitatii/minimalist-premium-preview.webp",
-        "page": "invitatii-live/minimalist/preview.html",
+        "page": "invitatii-live/minimalist/minimalist.html",
         "cart_category": "Invitație de nuntă",
         "packages": [
             ("Basic", 120, "Fără formular, doar detaliile evenimentului și date de contact pentru confirmări."),
@@ -94,7 +94,7 @@ PRODUCTS = [
             "Culorile, accentele decorative și textele se ajustează după tema nunții, ca invitația să pară făcută special pentru voi.",
         ],
         "image": "img/invitatii/elegant-preview.webp",
-        "page": "invitatii-live/elegant/preview.html",
+        "page": "invitatii-live/elegant/index.html",
         "cart_category": "Invitație de nuntă",
         "packages": [
             ("Basic", 150, "Variantă simplă, cu detalii clare și contact pentru confirmări."),
@@ -113,7 +113,7 @@ PRODUCTS = [
             "Se personalizează cu numele voastre, data, fotografii, tonul textului și orice element care face invitația mai personală.",
         ],
         "image": "img/invitatii/vintage-premium-preview.webp",
-        "page": "invitatii-live/vintage/preview.html",
+        "page": "invitatii-live/vintage/index.html",
         "cart_category": "Invitație de nuntă",
         "packages": [
             ("Basic", 150, "Structură simplificată, fără formular, cu detaliile de bază."),
@@ -132,7 +132,7 @@ PRODUCTS = [
             "Paleta, florile și textele se adaptează pentru boho, rustic elegant, nude, ivory sau alte direcții apropiate.",
         ],
         "image": "img/invitatii/boho-chic-preview.webp",
-        "page": "invitatii-live/boho-chic/preview.html",
+        "page": "invitatii-live/boho-chic/index.html",
         "cart_category": "Invitație de nuntă",
         "packages": [
             ("Basic", 150, "Invitație simplă, fără formular, cu datele evenimentului și contact pentru confirmări."),
@@ -151,7 +151,7 @@ PRODUCTS = [
             "Se personalizează în stil pașaport, boarding pass sau travel journal, cu textele, destinația și culorile voastre.",
         ],
         "image": "img/invitatii/destination-travel-preview.webp",
-        "page": "invitatii-live/destination-travel/preview.html",
+        "page": "invitatii-live/destination-travel/index.html",
         "cart_category": "Invitație de nuntă",
         "packages": [
             ("Basic", 150, "Structură clară, fără formular, cu detaliile esențiale și contact pentru confirmări."),
@@ -170,7 +170,7 @@ PRODUCTS = [
             "Se adaptează pe negru-auriu, alb-negru, burgundy, emerald sau altă paletă statement.",
         ],
         "image": "img/invitatii/modern-bold-preview.webp",
-        "page": "invitatii-live/modern-bold/preview.html",
+        "page": "invitatii-live/modern-bold/index.html",
         "cart_category": "Invitație de nuntă",
         "packages": [
             ("Basic", 150, "Variantă simplă, fără formular, cu detaliile principale și date de contact pentru confirmări."),
@@ -190,7 +190,7 @@ PRODUCTS = [
             "Se personalizează cu roz pudrat, bleu, ivory, bej, accente florale sau elemente din decorul botezului.",
         ],
         "image": "img/invitatii/baby-pastel-preview.webp",
-        "page": "invitatii-live/baby-pastel/preview.html",
+        "page": "invitatii-live/baby-pastel/index.html",
         "cart_category": "Invitație de botez",
         "packages": [
             ("Basic", 120, "Detalii esențiale și confirmări prin contact direct."),
@@ -209,7 +209,7 @@ PRODUCTS = [
             "Textul, culorile și micile detalii vizuale se ajustează după tema voastră: elegantă, jucăușă, delicată sau clasică.",
         ],
         "image": "img/invitatii/sweet-little-story-preview.webp",
-        "page": "invitatii-live/sweet-little-story/preview.html",
+        "page": "invitatii-live/sweet-little-story/index.html",
         "cart_category": "Invitație de botez",
         "packages": [
             ("Basic", 130, "Invitație simplificată, fără formular, cu contact pentru confirmări."),
@@ -228,7 +228,7 @@ PRODUCTS = [
             "Se personalizează pentru fetiță sau băiețel, cu auriu, ivory, bleu, roz pudrat sau alte culori din tema evenimentului.",
         ],
         "image": "img/invitatii/little-prince-princess-preview.webp",
-        "page": "invitatii-live/little-prince-princess/preview.html",
+        "page": "invitatii-live/little-prince-princess/index.html",
         "cart_category": "Invitație de botez",
         "packages": [
             ("Basic", 150, "Detalii de bază și confirmări prin datele de contact."),

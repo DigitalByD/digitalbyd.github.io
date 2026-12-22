@@ -86,7 +86,7 @@ if (form) {
     const presence = formData.get("prezenta");
 
     if (!presence) {
-      formStatus.textContent = "Te rugam sa alegi daca vei participa.";
+      formStatus.textContent = "Te rugăm să alegi dacă vei participa.";
       return;
     }
 
@@ -117,7 +117,7 @@ if (form) {
     } catch (error) {
       submitButton.disabled = false;
       submitButton.textContent = defaultButtonText;
-      formStatus.textContent = "A aparut o problema la trimitere. Te rugam sa incerci din nou.";
+      formStatus.textContent = "A apărut o problemă la trimitere. Te rugăm să încerci din nou.";
     }
   });
 }

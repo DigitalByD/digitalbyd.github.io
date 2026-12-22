@@ -1275,10 +1275,10 @@ h2 { font-size: clamp(36px, 4.2vw, 58px); line-height: 1.04; }
 .preview-media .device { width: 290px; }
 .preview-media .device-screen {
     height: min(590px, calc(100dvh - 170px));
-    overflow-y: auto;
+    overflow: hidden;
     overscroll-behavior: contain;
 }
-.preview-media iframe { display: block; width: 100%; height: 100%; border: 0; }
+.preview-media iframe { position: absolute; top: 0; left: 0; display: block; width: 390px; height: 100%; border: 0; transform-origin: 0 0; }
 .preview-media img { width: 100%; }
 
 .preview.is-image .device { width: min(380px, 100%); padding: 0; border-radius: 14px; background: none; box-shadow: var(--shadow); }

@@ -789,11 +789,12 @@ textarea {
   .cover-spread,
   .keepsake-panel,
   .rsvp-stage {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .cover-portrait {
     min-height: 0;
+    flex-direction: column;
   }
 
   .keepsake-copy p {

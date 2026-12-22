@@ -6,7 +6,7 @@ if (rsvpForm && formStatus) {
     event.preventDefault();
 
     formStatus.textContent =
-      "Multumim! Raspunsul tau a fost inregistrat. Revenim cu toate detaliile pentru aceasta calatorie frumoasa.";
+      "Mulțumim! Răspunsul tău a fost înregistrat. Revenim cu toate detaliile pentru această călătorie frumoasă.";
     formStatus.classList.add("is-success");
 
     rsvpForm.reset();
