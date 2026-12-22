@@ -143,12 +143,12 @@ PRODUCTS = [
     {
         "key": "destinationTravel", "id": "destination-travel", "cat": "nunta",
         "name": "Destination / Travel", "style": "Travel",
-        "short": "Pașaport, itinerariu și aer de vacanță elegantă.",
-        "description": "Model pentru destination wedding, inspirat de pașaport, bilete de călătorie și plecări elegante.",
+        "short": "Bilet de avion, pașaport cu vize și itinerariu pe zile.",
+        "description": "Pentru nunți în altă țară sau într-o destinație de vacanță: se deschide cu un boarding pass care se rupe, apoi tabela de plecări afișează destinația.",
         "details": [
-            "Pentru nunți în altă țară, la mare, la munte sau oriunde călătoria face parte din poveste.",
-            "Poate include program pe zile, locație, hartă, recomandări de cazare, dress code și informații utile pentru invitați.",
-            "Se personalizează în stil pașaport, boarding pass sau travel journal, cu textele, destinația și culorile voastre.",
+            "Invitatul primește un bilet de avion pe numele lui. Când apasă „Îmbarcarea”, biletul se rupe, iar tabela de plecări întoarce literele până la destinația voastră.",
+            "Include carte poștală cu fotografia voastră, pașaport cu vize care se ștampilează la derulare, numărătoare inversă, „Adaugă în calendar”, harta cu avionul pe traseu, itinerariu pe trei zile cu Google Maps și Waze și informații de călătorie (vreme, zboruri, cazare, transfer, ținută).",
+            "Confirmarea e un check-in online: număr de pasageri, ziua sosirii, transfer de la aeroport, cazare și meniu. Destinația, culorile și textele se schimbă pentru voi.",
         ],
         "image": "img/invitatii/destination-travel-preview.webp",
         "page": "invitatii-live/destination-travel/index.html",
