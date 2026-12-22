@@ -196,8 +196,25 @@
         var detailsWrap = q("[data-preview-details-wrap]");
         var details = q("[data-preview-details]");
 
+        var shareWa = q("[data-share-wa]");
+        var shareCopy = q("[data-share-copy]");
+        var shareCopyLabel = q("[data-share-copy-label]");
+
         var current = null;
+        var currentKey = null;
         var lastFocus = null;
+
+        function shareUrl() {
+            return "https://digitalbyd.com/shop.html?model=" + encodeURIComponent(currentKey);
+        }
+
+        function updateShare() {
+            if (!shareWa) return;
+            var text = "Uite ce invitație digitală am găsit: " + current.name + " ✨ " + shareUrl();
+            if (!/^Invita/.test(current.category || "")) text = "Uite ce am găsit pe DigitalByD: " + current.name + " ✨ " + shareUrl();
+            shareWa.href = "https://wa.me/?text=" + encodeURIComponent(text);
+            shareCopyLabel.textContent = "Copiază linkul";
+        }
 
         function selectedPackage() {
             var checked = options.querySelector("input:checked");
@@ -226,6 +243,7 @@
             var item = catalog[key];
             if (!item) return;
             current = item;
+            currentKey = key;
             lastFocus = document.activeElement;
 
             cat.textContent = item.category;
@@ -297,6 +315,7 @@
             });
 
             updatePrice();
+            updateShare();
 
             modal.hidden = false;
             document.body.classList.add("modal-open");
@@ -354,6 +373,18 @@
             if (event.target.closest("[data-preview-close]")) close();
         });
 
+        if (shareCopy) {
+            shareCopy.addEventListener("click", function () {
+                var url = shareUrl();
+                var done = function () { shareCopyLabel.textContent = "Link copiat ✓"; };
+                if (navigator.clipboard && window.isSecureContext) {
+                    navigator.clipboard.writeText(url).then(done, function () { window.prompt("Copiază linkul:", url); });
+                } else {
+                    window.prompt("Copiază linkul:", url);
+                }
+            });
+        }
+
         document.addEventListener("keydown", function (event) {
             if (modal.hidden) return;
             if (event.key === "Escape") {
@@ -385,6 +416,10 @@
         });
 
         window.openPreview = open;
+
+        // Shared links: shop.html?model=elegant opens that model directly.
+        var model = new URLSearchParams(window.location.search).get("model");
+        if (model && catalog[model]) setTimeout(function () { open(model); }, 150);
     }
 
     /* ---------------------------------------------------------- contact */

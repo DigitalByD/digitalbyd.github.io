@@ -17,7 +17,7 @@ from catalog import CATEGORIES, FEATURED, PACKAGE_SUMMARY, PRODUCTS  # noqa: E40
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://digitalbyd.com"
 FORM_ENDPOINT = "https://formspree.io/f/mvkkqonk"
-VERSION = "20261218"
+VERSION = "20261222"
 
 BY_KEY = {p["key"]: p for p in PRODUCTS}
 CAT = {c["slug"]: c for c in CATEGORIES}
@@ -45,6 +45,8 @@ def icon(name, cls="icon"):
         "chev": '<path d="m9 6 6 6-6 6"/>',
         "clock": '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
         "card": '<rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3 10h18"/>',
+        "chat": '<path d="M4.5 19.5 6 15.6A7.5 7.5 0 1 1 9 18.6z"/><path d="M9.5 9.5c0 2.5 2.5 5 5 5"/>',
+        "link": '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
     }
     return (f'<svg class="{cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
             f'{paths[name]}</svg>')
@@ -240,6 +242,11 @@ def preview_modal():
                     <a href="cosul-meu.html" class="link-arrow">Finalizează comanda {icon("arrow")}</a>
                 </div>
                 <p class="preview-note">Nu plătești nimic online. Te contactăm în 1–2 zile pentru confirmare și personalizare.</p>
+            </div>
+            <div class="preview-share">
+                <span>Arată modelul cuiva</span>
+                <a class="share-btn share-wa" href="#" target="_blank" rel="noopener" data-share-wa>{icon("chat")} WhatsApp</a>
+                <button type="button" class="share-btn" data-share-copy>{icon("link")} <span data-share-copy-label>Copiază linkul</span></button>
             </div>
             <details class="preview-details" data-preview-details-wrap>
                 <summary>Ce include și cum se personalizează</summary>

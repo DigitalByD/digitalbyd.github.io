@@ -1444,6 +1444,21 @@ h2 { font-size: clamp(36px, 4.2vw, 58px); line-height: 1.04; }
 
 .preview-note { margin: 14px 0 0; color: var(--muted); font-size: 12.5px; line-height: 1.6; }
 
+.preview-share {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+    margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line, rgba(31,26,23,.1));
+}
+.preview-share > span { flex: 1 1 100%; color: var(--muted); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; }
+.share-btn {
+    display: inline-flex; align-items: center; gap: 7px; padding: 9px 14px;
+    border: 1px solid rgba(31,26,23,.16); border-radius: 999px; background: transparent;
+    color: var(--ink); font: inherit; font-size: 13px; font-weight: 600; text-decoration: none; cursor: pointer;
+    transition: border-color .2s, background .2s;
+}
+.share-btn:hover { border-color: var(--ink); background: rgba(31,26,23,.04); }
+.share-btn .icon { width: 16px; height: 16px; }
+.share-wa .icon { color: #1F8F4E; }
+
 .preview-details {
     margin-top: 26px;
     border-top: 1px solid var(--line);
