@@ -515,7 +515,7 @@
         revealVisible();
       }
       openBtn.addEventListener("click", openInvite);
-      if (location.hash) openInvite();
+      if (location.hash) setTimeout(openInvite, 0);
 
       /* Reveal on scroll */
       var items = document.querySelectorAll(".reveal");

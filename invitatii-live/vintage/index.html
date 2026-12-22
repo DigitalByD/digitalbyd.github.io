@@ -441,7 +441,7 @@
         revealVisible();
       }
       document.getElementById("read").addEventListener("click", open);
-      if (location.hash) open();
+      if (location.hash) setTimeout(open, 0);
 
       var items = document.querySelectorAll(".rv");
       var io = "IntersectionObserver" in window ? new IntersectionObserver(function (es) {

@@ -6,8 +6,8 @@ window.DD_CATALOG = {
     "category": "Invitații de nuntă",
     "description": "Invitație de nuntă rafinată, în nuanțe pudră: se deschide de pe o copertă cu sigiliu și are numărătoare inversă, hărți și confirmare online.",
     "cartCategory": "Invitație de nuntă",
-    "image": "img/invitatii/minimalist-premium-preview.webp?v=28ffa4f1b3",
-    "page": "invitatii-live/minimalist/minimalist.html?v=eac98d916d",
+    "image": "img/invitatii/minimalist-premium-preview.webp?v=9a043e8b18",
+    "page": "invitatii-live/minimalist/minimalist.html?v=8268a53ecd",
     "details": [
       "Se deschide ca un plic, de pe o copertă cu sigiliul vostru, apoi dezvăluie ilustrația, numele și povestea.",
       "Include părinți și nași, numărătoare inversă până la ceremonie, buton „Adaugă în calendar”, locații cu Google Maps și Waze, programul zilei și detalii utile (ținută, parcare).",
@@ -38,8 +38,8 @@ window.DD_CATALOG = {
     "category": "Invitații de nuntă",
     "description": "Invitație clasică de bal: se deschide ca două uși de salon, cu fotografia voastră pe tot ecranul și accente aurii.",
     "cartCategory": "Invitație de nuntă",
-    "image": "img/invitatii/elegant-preview.webp?v=e661f79e67",
-    "page": "invitatii-live/elegant/index.html?v=e15304db1f",
+    "image": "img/invitatii/elegant-preview.webp?v=37999e2fde",
+    "page": "invitatii-live/elegant/index.html?v=c5e1a56fdc",
     "details": [
       "Se deschide cu două uși care se dau în lături și dezvăluie fotografia voastră pe tot ecranul, cu numele și data.",
       "Include scrisoarea de invitație cu părinți și nași, numărătoare inversă, „Adaugă în calendar”, povestea voastră pe ani, locații cu Google Maps și Waze, programul serii și dress code cu paleta de culori.",
@@ -70,8 +70,8 @@ window.DD_CATALOG = {
     "category": "Invitații de nuntă",
     "description": "Un ziar de nuntă cu umor și stil: apare rotindu-se ca în filmele vechi, cu titlul „Ei spun «da»!” pe prima pagină.",
     "cartCategory": "Invitație de nuntă",
-    "image": "img/invitatii/vintage-premium-preview.webp?v=2c6b35bc86",
-    "page": "invitatii-live/vintage/index.html?v=77826aecc5",
+    "image": "img/invitatii/vintage-premium-preview.webp?v=a7d5350119",
+    "page": "invitatii-live/vintage/index.html?v=413f4d3173",
     "details": [
       "Se deschide cu ziarul care vine rotindu-se spre ecran, apoi prima pagină: titlu de senzație, fotografia voastră cu efect de tipar și articolul despre voi.",
       "Are bandă „Ultima oră”, numărătoare inversă, „Notează în calendar”, interviu cu mirii, programul zilei, locațiile ca anunțuri de mica publicitate cu Google Maps și Waze, plus „prognoza meteo” și ținuta.",
@@ -166,8 +166,8 @@ window.DD_CATALOG = {
     "category": "Invitații de nuntă",
     "description": "Pentru cupluri urbane care vor ceva îndrăzneț: intro animat „Save the Date”, nume pe tot ecranul și fotografia în duoton lime.",
     "cartCategory": "Invitație de nuntă",
-    "image": "img/invitatii/modern-bold-preview.webp?v=ab3d242584",
-    "page": "invitatii-live/modern-bold/index.html?v=3524bf38af",
+    "image": "img/invitatii/modern-bold-preview.webp?v=d668326f05",
+    "page": "invitatii-live/modern-bold/index.html?v=61381e5f79",
     "details": [
       "Se deschide cu un intro cinetic: cuvintele „Save the Date” apar pe rând, apoi data. La „Intră”, un panou lime trece peste ecran și dezvăluie numele voastre uriașe.",
       "Include fotografia în duoton cu autocolant rotativ, bandă care rulează, manifest care se aprinde cuvânt cu cuvânt la derulare, numărătoare inversă, „Salvează în calendar”, programul ca un line-up de festival, locații cu Google Maps și Waze, dress code, părinți și nași.",
