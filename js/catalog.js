@@ -164,14 +164,14 @@ window.DD_CATALOG = {
     "id": "modern-bold",
     "name": "Modern Bold",
     "category": "Invitații de nuntă",
-    "description": "Invitație statement în negru și auriu, cu direcție editorială puternică.",
+    "description": "Pentru cupluri urbane care vor ceva îndrăzneț: intro animat „Save the Date”, nume pe tot ecranul și fotografia în duoton lime.",
     "cartCategory": "Invitație de nuntă",
     "image": "img/invitatii/modern-bold-preview.webp",
-    "page": "invitatii-live/modern-bold/index.html?v=2ebbd24288",
+    "page": "invitatii-live/modern-bold/index.html?v=1da8415405",
     "details": [
-      "Impact vizual puternic, pentru cupluri care vor o invitație modernă, curajoasă și premium.",
-      "Structura poate include numele mirilor, data, locația, programul, galerie foto, RSVP și detalii speciale.",
-      "Se adaptează pe negru-auriu, alb-negru, burgundy, emerald sau altă paletă statement."
+      "Se deschide cu un intro cinetic: cuvintele „Save the Date” apar pe rând, apoi data. La „Intră”, un panou lime trece peste ecran și dezvăluie numele voastre uriașe.",
+      "Include fotografia în duoton cu autocolant rotativ, bandă care rulează, manifest care se aprinde cuvânt cu cuvânt la derulare, numărătoare inversă, „Salvează în calendar”, programul ca un line-up de festival, locații cu Google Maps și Waze, dress code, părinți și nași.",
+      "Confirmarea are butoane mari, selector pentru numărul de persoane, meniu și piesa preferată pentru ring. Culoarea de accent se poate schimba (roșu, portocaliu, roz etc.)."
     ],
     "packages": [
       {

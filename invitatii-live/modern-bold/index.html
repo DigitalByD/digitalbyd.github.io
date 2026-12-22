@@ -1,318 +1,471 @@
 <!DOCTYPE html>
 <html lang="ro">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#120e0d" />
-  <title>Bianca &amp; Ștefan | Modern Bold</title>
-  <meta
-    name="description"
-    content="Invitație digitală de nuntă Modern Bold, premium, în format de telefon, cu direcție editorial black-gold."
-  />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600;6..96,700&family=Manrope:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Ilinca + Tudor | 02.10.2027</title>
+  <meta name="description" content="Ilinca și Tudor se căsătoresc sâmbătă, 2 octombrie 2027, în București. Ne vedem acolo.">
+  <meta name="theme-color" content="#0B0B0B">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --black: #0B0B0B;
+      --char: #161616;
+      --line: #2A2A2A;
+      --white: #F2F0EA;
+      --grey: #8A8884;
+      --lime: #D4FF3A;
+      --display: "Anton", "Impact", sans-serif;
+      --serif: "Instrument Serif", Georgia, serif;
+      --sans: "Space Grotesk", system-ui, sans-serif;
+      --ease: cubic-bezier(.7, 0, .2, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body { min-height: 100vh; background: var(--black); color: var(--white); font-family: var(--sans); font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+    body.is-locked { overflow: hidden; }
+    img, svg { display: block; }
+    a { color: inherit; }
+    button, input, select, textarea { font: inherit; color: inherit; }
+    [hidden] { display: none !important; }
+    ::selection { background: var(--lime); color: var(--black); }
+
+    /* ---------- kinetic intro ---------- */
+    .intro { position: fixed; inset: 0; z-index: 60; background: var(--black); display: flex; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; }
+    .intro.is-done { visibility: hidden; transition: visibility 0s 1.1s; }
+    .intro .stage { position: relative; height: 150px; width: 100%; text-align: center; }
+    .word { position: absolute; left: 0; right: 0; top: 0; font-family: var(--display); font-size: 132px; line-height: 1.1; text-transform: uppercase; opacity: 0; animation: word .5s steps(1) both; }
+    .word:nth-child(1) { animation-delay: .3s; }
+    .word:nth-child(2) { animation-delay: .8s; color: var(--lime); }
+    .word:nth-child(3) { animation-delay: 1.3s; }
+    .word:nth-child(4) { animation: word-stay .6s var(--ease) both 1.8s; font-size: 84px; padding-top: 22px; }
+    @keyframes word { 0% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes word-stay { from { opacity: 0; transform: scale(1.6); letter-spacing: .2em; } to { opacity: 1; transform: none; letter-spacing: 0; } }
+    .intro .sub { margin-top: 10px; font-family: var(--serif); font-style: italic; font-size: 26px; color: var(--grey); opacity: 0; animation: fade .6s ease both 2.3s; }
+    .enter {
+      margin-top: 36px; display: inline-flex; align-items: center; gap: 14px; padding: 0 6px 0 26px; height: 58px;
+      border: 0; border-radius: 999px; background: var(--lime); color: var(--black);
+      font-family: var(--sans); font-weight: 700; font-size: 15px; letter-spacing: .14em; text-transform: uppercase;
+      cursor: pointer; opacity: 0; animation: fade .6s ease both 2.6s; transition: transform .2s;
+    }
+    .enter:hover { transform: scale(1.04); }
+    .enter span { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: var(--black); color: var(--lime); }
+    .enter svg { width: 20px; height: 20px; }
+    @keyframes fade { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    .wipe { position: fixed; inset: 0; z-index: 70; background: var(--lime); transform: translateY(100%); pointer-events: none; }
+    .wipe.go { animation: wipe 1.1s var(--ease) both; }
+    @keyframes wipe { 0% { transform: translateY(100%); } 45%, 55% { transform: translateY(0); } 100% { transform: translateY(-100%); } }
+
+    /* ---------- page ---------- */
+    .page { width: 100%; max-width: 480px; margin: 0 auto; overflow: hidden; background: var(--black); }
+    @media (min-width: 560px) { .page { margin: 40px auto; border-radius: 28px; border: 1px solid var(--line); } }
+    section { padding: 70px 20px; position: relative; }
+    .label { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--grey); }
+    .label::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--lime); }
+    .big { font-family: var(--display); font-weight: 400; text-transform: uppercase; line-height: .9; letter-spacing: .005em; }
+    .it { font-family: var(--serif); font-style: italic; text-transform: none; letter-spacing: 0; }
+    .lime { color: var(--lime); }
+
+    /* nav */
+    .top { position: sticky; top: 0; z-index: 20; display: flex; justify-content: space-between; align-items: center; padding: 14px 20px; background: rgba(11, 11, 11, .82); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
+    .top a { text-decoration: none; padding: 7px 14px; border-radius: 999px; background: var(--lime); color: var(--black); }
+
+    /* hero */
+    .hero { padding: 26px 20px 0; }
+    .names { font-size: 33vw; }
+    @media (min-width: 480px) { .names { font-size: 158px; } }
+    .names .row { display: block; overflow: hidden; }
+    .names .row span { display: block; transform: translateY(105%); transition: transform 1s var(--ease); }
+    .is-in .names .row span { transform: none; }
+    .names .row:nth-child(2) span { transition-delay: .1s; }
+    .names .row:nth-child(3) span { transition-delay: .2s; }
+    .names .row .plus { display: flex; align-items: center; gap: 14px; font-size: .38em; }
+    .names .plus::after { content: ""; flex: 1; height: .09em; background: var(--white); }
+    .photo { position: relative; margin-top: 18px; aspect-ratio: 4 / 5; border-radius: 22px; overflow: hidden; background: var(--lime); }
+    .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; filter: grayscale(1) contrast(1.25) brightness(1.05); mix-blend-mode: multiply; transform: scale(1.12); transition: transform 1.6s var(--ease); }
+    .is-in .photo img { transform: scale(1); }
+    .sticker { position: absolute; right: 14px; bottom: 14px; width: 120px; height: 120px; border-radius: 50%; background: var(--black); color: var(--lime); display: grid; place-items: center; }
+    .sticker svg.ring { position: absolute; inset: 0; width: 100%; height: 100%; animation: spin 14s linear infinite; }
+    .sticker b { font-family: var(--display); font-size: 30px; font-weight: 400; line-height: 1; color: var(--white); }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .meta { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; margin-top: 18px; background: var(--line); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+    .meta div { background: var(--black); padding: 14px 16px; }
+    .meta span { display: block; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--grey); }
+    .meta b { display: block; margin-top: 2px; font-size: 17px; font-weight: 600; }
+
+    /* marquee */
+    .marquee { margin-top: 50px; background: var(--lime); color: var(--black); overflow: hidden; transform: rotate(-3deg); margin-left: -20px; margin-right: -20px; }
+    .marquee .track { display: flex; width: max-content; animation: marquee 18s linear infinite; }
+    .marquee span { padding: 12px 0; font-family: var(--display); font-size: 30px; line-height: 1; text-transform: uppercase; white-space: nowrap; }
+    .marquee span i { font-style: normal; margin: 0 18px; }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+
+    /* statement */
+    .statement p { margin-top: 18px; font-family: var(--display); font-size: 46px; line-height: 1.02; text-transform: uppercase; }
+    .statement .w { color: #3A3A3A; transition: color .3s; }
+    .statement .w.on { color: var(--white); }
+    .statement .w.hl.on { color: var(--lime); }
+    .statement .sm { margin-top: 22px; font-family: var(--serif); font-style: italic; font-size: 24px; line-height: 1.3; color: var(--grey); text-transform: none; }
+
+    /* countdown bento */
+    .bento { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 22px; }
+    .tile { border-radius: 22px; background: var(--char); padding: 18px 16px; border: 1px solid var(--line); }
+    .tile span { display: block; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--grey); }
+    .tile b { display: block; margin-top: 6px; font-family: var(--display); font-weight: 400; font-size: 64px; line-height: .9; font-variant-numeric: tabular-nums; }
+    .tile.hero-t { grid-column: span 2; background: var(--lime); color: var(--black); border: 0; display: flex; align-items: flex-end; justify-content: space-between; }
+    .tile.hero-t span { color: rgba(0, 0, 0, .6); }
+    .tile.hero-t b { font-size: 120px; }
+    .tile.hero-t em { font-family: var(--serif); font-style: italic; font-size: 30px; line-height: 1; padding-bottom: 8px; }
+    .done { grid-column: span 2; font-family: var(--display); font-size: 48px; text-transform: uppercase; color: var(--lime); }
+    .pill-btn { display: flex; align-items: center; justify-content: space-between; width: 100%; margin-top: 10px; padding: 16px 20px; border-radius: 999px; border: 1px solid var(--white); background: transparent; font-size: 14px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; cursor: pointer; text-decoration: none; transition: background .25s, color .25s; }
+    .pill-btn:hover { background: var(--white); color: var(--black); }
+    .pill-btn svg { width: 20px; height: 20px; }
+
+    /* lineup */
+    .lineup { background: var(--white); color: var(--black); border-radius: 28px; margin: 0 10px; }
+    .lineup .label { color: #6A6863; }
+    .lineup h2 { margin-top: 12px; font-size: 72px; }
+    .lineup h2 .it { display: block; font-size: .46em; margin-top: 6px; }
+    .acts { margin-top: 22px; border-top: 2px solid var(--black); }
+    .act { display: grid; grid-template-columns: 92px 1fr; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid #CFCCC4; }
+    .act time { font-family: var(--display); font-size: 34px; line-height: 1; }
+    .act strong { display: block; font-family: var(--display); font-weight: 400; font-size: 26px; line-height: 1; text-transform: uppercase; }
+    .act em { display: block; margin-top: 4px; font-family: var(--serif); font-size: 19px; color: #5A5853; }
+    .act.head time, .act.head strong { color: var(--black); }
+    .act.head { background: var(--lime); margin: 0 -14px; padding: 14px; border-radius: 14px; border: 0; }
+
+    /* venues */
+    .venues { display: grid; gap: 10px; margin-top: 22px; }
+    .venue { border-radius: 22px; padding: 20px 18px 18px; background: var(--char); border: 1px solid var(--line); transition: background .3s, color .3s; }
+    .venue:hover { background: var(--white); color: var(--black); }
+    .venue .top-row { display: flex; justify-content: space-between; align-items: center; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--grey); }
+    .venue .top-row b { font-family: var(--display); font-weight: 400; font-size: 30px; letter-spacing: 0; color: var(--lime); }
+    .venue:hover .top-row b { color: var(--black); }
+    .venue h3 { margin-top: 8px; font-family: var(--display); font-weight: 400; font-size: 38px; line-height: .95; text-transform: uppercase; }
+    .venue p { margin-top: 6px; color: var(--grey); font-size: 15px; }
+    .venue .go { display: flex; gap: 8px; margin-top: 16px; }
+    .venue .go a { flex: 1; display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; border-radius: 999px; background: var(--black); color: var(--white); font-size: 13px; font-weight: 600; letter-spacing: .06em; text-decoration: none; }
+    .venue:hover .go a { background: var(--black); color: var(--lime); }
+    .venue .go svg { width: 16px; height: 16px; }
+
+    /* dress */
+    .dress h2 { margin-top: 12px; font-size: 92px; }
+    .dress h2 .it { display: block; font-size: .42em; color: var(--lime); margin-top: 6px; }
+    .dress p { margin-top: 14px; color: var(--grey); }
+    .swatches { display: flex; margin-top: 22px; }
+    .swatches i { flex: 1; height: 90px; border: 1px solid var(--line); }
+    .swatches i:first-child { border-radius: 18px 0 0 18px; }
+    .swatches i:last-child { border-radius: 0 18px 18px 0; flex: .5; }
+
+    /* people */
+    .people { margin-top: 22px; border-top: 1px solid var(--line); }
+    .people div { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+    .people span { font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--grey); flex: none; }
+    .people b { font-family: var(--serif); font-weight: 400; font-size: 23px; text-align: right; line-height: 1.15; }
+
+    /* rsvp */
+    .rsvp { background: var(--char); border-radius: 28px 28px 0 0; margin-top: 20px; }
+    .rsvp h2 { margin-top: 12px; font-size: 72px; }
+    .rsvp h2 .it { color: var(--lime); }
+    .rsvp .note { margin-top: 10px; color: var(--grey); }
+    .form { display: grid; gap: 16px; margin-top: 24px; }
+    .f label, .f legend { display: block; margin-bottom: 8px; font-size: 11px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--grey); }
+    .f input, .f select, .f textarea { width: 100%; padding: 15px 18px; border: 1px solid var(--line); border-radius: 16px; background: var(--black); font-size: 16px; appearance: none; -webkit-appearance: none; transition: border-color .2s; }
+    .f select { background: var(--black) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23D4FF3A' stroke-width='1.8'/%3E%3C/svg%3E") no-repeat right 18px center; padding-right: 40px; }
+    .f input::placeholder, .f textarea::placeholder { color: #5A5853; }
+    .f input:focus, .f select:focus, .f textarea:focus { outline: none; border-color: var(--lime); }
+    .f textarea { min-height: 90px; resize: vertical; }
+    fieldset.f { border: 0; }
+    .choice { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .f label.ch { margin: 0; cursor: pointer; color: var(--white); letter-spacing: 0; font-size: inherit; text-transform: none; }
+    .ch input { position: absolute; opacity: 0; pointer-events: none; }
+    .ch span { display: block; padding: 18px 10px; border-radius: 18px; border: 1px solid var(--line); background: var(--black); text-align: center; font-family: var(--display); font-size: 26px; line-height: 1; text-transform: uppercase; transition: all .2s; }
+    .ch input:checked + span { background: var(--lime); color: var(--black); border-color: var(--lime); }
+    .ch.no input:checked + span { background: var(--white); border-color: var(--white); }
+    .ch input:focus-visible + span { outline: 2px solid var(--lime); outline-offset: 3px; }
+    .stepper { display: flex; align-items: center; justify-content: space-between; padding: 6px; border: 1px solid var(--line); border-radius: 999px; background: var(--black); }
+    .stepper button { width: 46px; height: 46px; border-radius: 50%; border: 0; background: var(--char); font-size: 22px; cursor: pointer; transition: background .2s, color .2s; }
+    .stepper button:hover { background: var(--lime); color: var(--black); }
+    .stepper output { font-family: var(--display); font-size: 30px; }
+    .send { display: flex; align-items: center; justify-content: space-between; margin-top: 6px; padding: 0 8px 0 26px; height: 64px; border: 0; border-radius: 999px; background: var(--lime); color: var(--black); font-weight: 700; font-size: 15px; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; transition: transform .2s; }
+    .send:hover { transform: scale(1.02); }
+    .send span { display: grid; place-items: center; width: 50px; height: 50px; border-radius: 50%; background: var(--black); color: var(--lime); }
+    .send svg { width: 20px; height: 20px; }
+
+    /* footer */
+    .foot { background: var(--lime); color: var(--black); padding: 40px 0 26px; overflow: hidden; }
+    .foot .giant { display: flex; width: max-content; animation: marquee 14s linear infinite; }
+    .foot .giant span { font-family: var(--display); font-size: 120px; line-height: .9; text-transform: uppercase; white-space: nowrap; padding-right: 40px; }
+    .foot .info { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; padding: 26px 20px 0; font-size: 13px; font-weight: 500; }
+    .foot .info b { font-family: var(--display); font-weight: 400; font-size: 28px; line-height: 1; }
+    .foot .info a { text-decoration: none; border-bottom: 1.5px solid var(--black); }
+    .foot .credit { padding: 22px 20px 0; font-size: 10px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; opacity: .6; }
+
+    .rv { opacity: 0; transform: translateY(26px); transition: opacity .8s ease, transform .8s cubic-bezier(.2, .7, .2, 1); }
+    .rv.in { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .rv { opacity: 1; transform: none; transition: none; }
+      .word { animation: none !important; opacity: 0; }
+      .word:nth-child(4), .intro .sub, .enter { animation: none; opacity: 1; }
+      .marquee .track, .foot .giant, .sticker svg.ring { animation: none; }
+      .names .row span { transform: none; }
+      html { scroll-behavior: auto; }
+    }
+  </style>
 </head>
-<body>
-  <main class="invitation-stage">
-    <article class="editorial-invite">
-      <section class="flatlay-hero" aria-label="Coperta invitației">
-        <div class="envelope envelope-left" aria-hidden="true"></div>
-        <div class="envelope envelope-right" aria-hidden="true"></div>
+<body class="is-locked">
 
-        <svg class="botanical botanical-top" viewBox="0 0 250 250" aria-hidden="true">
-          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M114 246C116 215 123 178 139 144C152 116 171 92 196 68" />
-            <path d="M147 153C129 136 112 128 91 125" />
-            <path d="M160 126C185 120 204 107 219 84" />
-            <path d="M132 182C106 176 84 179 61 193" />
-            <path d="M175 104C170 84 161 68 147 52" />
-            <path d="M99 120C88 100 74 84 56 72" />
-          </g>
-          <g class="botanical-leaves">
-            <ellipse cx="88" cy="124" rx="20" ry="7" transform="rotate(-18 88 124)" />
-            <ellipse cx="155" cy="125" rx="22" ry="8" transform="rotate(24 155 125)" />
-            <ellipse cx="72" cy="188" rx="20" ry="7" transform="rotate(-12 72 188)" />
-            <ellipse cx="175" cy="101" rx="18" ry="7" transform="rotate(62 175 101)" />
-            <ellipse cx="149" cy="52" rx="18" ry="7" transform="rotate(48 149 52)" />
-            <ellipse cx="57" cy="72" rx="15" ry="6" transform="rotate(24 57 72)" />
-          </g>
-          <g class="botanical-blooms">
-            <circle cx="204" cy="68" r="11" />
-            <circle cx="222" cy="84" r="8" />
-            <circle cx="192" cy="86" r="7" />
-            <circle cx="58" cy="68" r="7" />
-            <circle cx="48" cy="78" r="5" />
-          </g>
-        </svg>
+  <!-- Intro cinetic -->
+  <div class="intro" id="intro" role="dialog" aria-label="Coperta invitației">
+    <div class="stage" aria-hidden="true">
+      <span class="word">Save</span>
+      <span class="word">The</span>
+      <span class="word">Date</span>
+      <span class="word">02.10.27</span>
+    </div>
+    <p class="sub">Ilinca &amp; Tudor se căsătoresc</p>
+    <button class="enter" type="button" id="enter">Intră <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+  </div>
+  <div class="wipe" id="wipe" aria-hidden="true"></div>
 
-        <svg class="botanical botanical-bottom" viewBox="0 0 250 250" aria-hidden="true">
-          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M132 6C130 38 122 76 104 113C88 145 67 172 36 198" />
-            <path d="M99 101C119 116 137 123 160 125" />
-            <path d="M87 129C63 134 42 148 27 170" />
-            <path d="M118 70C143 74 166 69 188 54" />
-            <path d="M71 155C78 176 89 193 104 206" />
-            <path d="M149 130C163 146 180 157 202 163" />
-          </g>
-          <g class="botanical-leaves">
-            <ellipse cx="159" cy="124" rx="22" ry="8" transform="rotate(18 159 124)" />
-            <ellipse cx="80" cy="129" rx="22" ry="8" transform="rotate(-26 80 129)" />
-            <ellipse cx="177" cy="56" rx="18" ry="7" transform="rotate(-16 177 56)" />
-            <ellipse cx="96" cy="206" rx="18" ry="7" transform="rotate(32 96 206)" />
-            <ellipse cx="201" cy="163" rx="16" ry="6" transform="rotate(18 201 163)" />
-          </g>
-          <g class="botanical-blooms">
-            <circle cx="36" cy="198" r="10" />
-            <circle cx="24" cy="182" r="7" />
-            <circle cx="52" cy="180" r="6" />
-            <circle cx="186" cy="52" r="8" />
-          </g>
-        </svg>
+  <main class="page" id="top">
+    <nav class="top"><span>I + T · 02.10.27</span><a href="#rsvp">Confirmă</a></nav>
 
-        <svg class="shard-lines shard-lines-top" viewBox="0 0 430 280" aria-hidden="true">
-          <g fill="none" stroke="currentColor" stroke-width="2.2">
-            <path d="M194 0L238 56L326 36L376 92L430 82" />
-            <path d="M134 0L162 70L238 56" />
-            <path d="M162 70L104 114L198 144L256 114L326 36" />
-            <path d="M104 114L68 176L154 210L198 144" />
-            <path d="M198 144L154 210L244 244L288 176L256 114" />
-            <path d="M288 176L244 244L354 280L430 248L376 92" />
-            <path d="M68 176L0 210L66 280L154 210" />
-          </g>
-        </svg>
+    <!-- Hero -->
+    <header class="hero" id="hero">
+      <h1 class="names big">
+        <span class="row"><span>Ilinca</span></span>
+        <span class="row"><span class="plus lime">+</span></span>
+        <span class="row"><span>Tudor</span></span>
+      </h1>
+      <div class="photo">
+        <img src="img/cuplu.jpg" alt="Ilinca și Tudor" width="736" height="1043">
+        <div class="sticker" aria-hidden="true">
+          <svg class="ring" viewBox="0 0 120 120">
+            <defs><path id="sc" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs>
+            <text fill="#D4FF3A" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="10.5" letter-spacing="2.6"><textPath href="#sc">NE CĂSĂTORIM ✦ NE CĂSĂTORIM ✦ </textPath></text>
+          </svg>
+          <b>DA!</b>
+        </div>
+      </div>
+      <div class="meta">
+        <div><span>Când</span><b>Sâmbătă, 2 octombrie 2027</b></div>
+        <div><span>Unde</span><b>București, Loft 9</b></div>
+      </div>
+      <div class="marquee" aria-hidden="true">
+        <div class="track">
+          <span>Ne căsătorim<i>✦</i>02.10.2027<i>✦</i>București<i>✦</i>Ilinca + Tudor<i>✦</i></span>
+          <span>Ne căsătorim<i>✦</i>02.10.2027<i>✦</i>București<i>✦</i>Ilinca + Tudor<i>✦</i></span>
+        </div>
+      </div>
+    </header>
 
-        <svg class="shard-lines shard-lines-bottom" viewBox="0 0 430 280" aria-hidden="true">
-          <g fill="none" stroke="currentColor" stroke-width="2.2">
-            <path d="M194 0L238 56L326 36L376 92L430 82" />
-            <path d="M134 0L162 70L238 56" />
-            <path d="M162 70L104 114L198 144L256 114L326 36" />
-            <path d="M104 114L68 176L154 210L198 144" />
-            <path d="M198 144L154 210L244 244L288 176L256 114" />
-            <path d="M288 176L244 244L354 280L430 248L376 92" />
-            <path d="M68 176L0 210L66 280L154 210" />
-          </g>
-        </svg>
+    <!-- Manifest -->
+    <section class="statement" id="statement">
+      <span class="label">Manifest</span>
+      <p id="words">Am ales să spunem <span class="hl">da</span>. Vrem să fiți <span class="hl">acolo</span> când se întâmplă, să dansăm până <span class="hl">dimineața</span>.</p>
+      <p class="sm rv">Fără reguli rigide, fără discursuri lungi. Doar oamenii noștri preferați, muzică bună și o seară de neuitat.</p>
+    </section>
 
-        <div class="hero-date">06 septembrie 2027</div>
+    <!-- Countdown -->
+    <section style="padding-top:20px">
+      <span class="label">Numărătoarea</span>
+      <div class="bento" id="countdown" data-date="2027-10-02T16:00:00+03:00" aria-live="polite">
+        <div class="tile hero-t rv"><div><span>Zile rămase</span><b data-cd="d">000</b></div><em>până la „da”</em></div>
+        <div class="tile rv"><span>Ore</span><b data-cd="h">00</b></div>
+        <div class="tile rv"><span>Minute</span><b data-cd="m">00</b></div>
+      </div>
+      <p class="done" id="cdDone" hidden>E azi!</p>
+      <button class="pill-btn rv" type="button" id="calendar">Salvează în calendar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+    </section>
 
-        <div class="invitation-sheet">
-          <p class="sheet-kicker">Seară black tie &middot; București</p>
-          <p class="sheet-intro">Avem bucuria să vă invităm la nunta noastră</p>
+    <!-- Lineup -->
+    <section class="lineup">
+      <span class="label">Programul</span>
+      <h2 class="big rv">Line-up<br><span class="it">pentru 2 octombrie</span></h2>
+      <div class="acts">
+        <div class="act rv"><time>16:00</time><div><strong>Cununia religioasă</strong><em>Biserica Amzei</em></div></div>
+        <div class="act rv"><time>19:00</time><div><strong>Welcome drinks</strong><em>Cocktailuri și DJ set</em></div></div>
+        <div class="act head rv"><time>20:30</time><div><strong>Intrarea mirilor</strong><em>Primul dans, apoi cina</em></div></div>
+        <div class="act rv"><time>23:00</time><div><strong>Party mode: on</strong><em>Ringul e al vostru</em></div></div>
+        <div class="act rv"><time>01:00</time><div><strong>Tortul + surpriza</strong><em>Nu plecați devreme</em></div></div>
+      </div>
+    </section>
 
-          <div class="sheet-orbit" aria-hidden="true">
-            <svg viewBox="0 0 340 340" role="presentation">
-              <defs>
-                <linearGradient id="orbitGold" x1="0" x2="1" y1="0" y2="1">
-                  <stop offset="0%" stop-color="#f4ddb0" />
-                  <stop offset="100%" stop-color="#be8843" />
-                </linearGradient>
-              </defs>
-              <path
-                d="M256 90c-25-39-62-60-113-60-76 0-142 47-154 124-9 56 18 116 82 145 31 14 78 18 113 10 69-17 122-71 122-141 0-22-5-43-15-60-5-9-11-14-20-14-10 0-18 9-18 20 0 8 3 14 6 20 5 12 8 25 8 39 0 47-40 91-95 104-25 6-61 3-85-8-48-21-72-66-64-112 10-57 58-95 112-95 34 0 67 13 91 39"
-                fill="none"
-                stroke="url(#orbitGold)"
-                stroke-width="18"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-            </svg>
-          </div>
-
-          <h1>Bianca <span>&amp;</span> Ștefan</h1>
-          <p class="sheet-lead">
-            O seară cu linii curate, accente aurii, flori sculpturale și o energie care începe elegant, apoi cucerește ringul de dans.
-          </p>
-
-          <div class="sheet-divider"></div>
-
-          <div class="sheet-core">
-            <p>Sâmbătă, 06 septembrie 2027</p>
-            <p>Ceremonia &middot; 17:30</p>
-            <p>Biserica Sfântul Spiridon Nou</p>
-            <p>Petrecerea &middot; 19:30</p>
-            <p>Le Chateau Ballroom</p>
+    <!-- Locații -->
+    <section>
+      <span class="label">Locații</span>
+      <div class="venues">
+        <div class="venue rv">
+          <div class="top-row"><span>01 · Cununia</span><b>16:00</b></div>
+          <h3>Biserica Amzei</h3>
+          <p>Strada Biserica Amzei 12, București</p>
+          <div class="go">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Biserica+Amzei+Bucure%C8%99ti" target="_blank" rel="noopener">Google Maps <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a href="https://waze.com/ul?q=Biserica%20Amzei%20Bucure%C8%99ti" target="_blank" rel="noopener">Waze <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
           </div>
         </div>
-
-        <div class="stamp-note">RSVP până la 10 august</div>
-      </section>
-
-      <section class="editorial-copy" aria-label="Mesaj introductiv">
-        <p class="section-kicker">Cu drag, vă invităm</p>
-        <h2>Să fiți alături de noi la începutul unui nou capitol, într-o seară cu emoție, eleganță și bucurie împărtășită.</h2>
-        <p>
-          Vom spune "da" înconjurați de oamenii care ne sunt dragi, iar prezența voastră va face acest moment cu adevărat complet și de neuitat.
-        </p>
-      </section>
-
-      <section
-        class="countdown-section"
-        aria-labelledby="countdown-title"
-        data-event-date="2027-09-06T17:30:00+03:00"
-      >
-        <div class="section-kicker-row">
-          <span></span>
-          <p id="countdown-title">Numărătoare inversă</p>
-          <span></span>
-        </div>
-
-        <h2>Până la momentul în care începe seara noastră.</h2>
-        <p class="countdown-copy">
-          Cronometrul merge până la ceremonia din 06 septembrie 2027, ora 17:30.
-        </p>
-
-        <div class="countdown-grid" aria-live="polite">
-          <article class="countdown-unit">
-            <span class="countdown-value" data-countdown="days">000</span>
-            <span class="countdown-label">zile</span>
-          </article>
-          <article class="countdown-unit">
-            <span class="countdown-value" data-countdown="hours">00</span>
-            <span class="countdown-label">ore</span>
-          </article>
-          <article class="countdown-unit">
-            <span class="countdown-value" data-countdown="minutes">00</span>
-            <span class="countdown-label">minute</span>
-          </article>
-          <article class="countdown-unit">
-            <span class="countdown-value" data-countdown="seconds">00</span>
-            <span class="countdown-label">secunde</span>
-          </article>
-        </div>
-
-        <p class="countdown-note" id="countdown-note">Ne apropiem de una dintre cele mai frumoase seri din viața noastră.</p>
-      </section>
-
-      <section class="key-details" aria-labelledby="details-title">
-        <div class="section-kicker-row">
-          <span></span>
-          <p id="details-title">Detaliile serii</p>
-          <span></span>
-        </div>
-
-        <div class="detail-row">
-          <p class="detail-label">Ceremonia</p>
-          <div class="detail-copy">
-            <strong>17:30 &middot; Biserica Sfântul Spiridon Nou</strong>
-            <p>Strada Bibescu Vodă 24, București</p>
+        <div class="venue rv">
+          <div class="top-row"><span>02 · Petrecerea</span><b>19:00</b></div>
+          <h3>Loft 9</h3>
+          <p>Strada Fabricii 9, București · spațiu industrial</p>
+          <div class="go">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Strada+Fabricii+9+Bucure%C8%99ti" target="_blank" rel="noopener">Google Maps <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a href="https://waze.com/ul?q=Strada%20Fabricii%209%20Bucure%C8%99ti" target="_blank" rel="noopener">Waze <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="detail-row">
-          <p class="detail-label">Recepția</p>
-          <div class="detail-copy">
-            <strong>19:30 &middot; Le Chateau Ballroom</strong>
-            <p>Șoseaua Kiseleff 32C, București</p>
+    <!-- Dress code -->
+    <section class="dress" style="padding-top:20px">
+      <span class="label">Dress code</span>
+      <h2 class="big rv">All black<span class="it">cu un detaliu lime</span></h2>
+      <p class="rv">Negru din cap până-n picioare. Dacă vreți să ieșiți în evidență, adăugați un singur accent verde-lime: o cravată, o geantă, o pereche de pantofi.</p>
+      <div class="swatches rv" aria-hidden="true"><i style="background:#0B0B0B"></i><i style="background:#1E1E1E"></i><i style="background:#3A3A3A"></i><i style="background:#D4FF3A;border-color:#D4FF3A"></i></div>
+      <div class="people rv">
+        <div><span>Părinții</span><b>Mihaela &amp; Bogdan Rusu</b></div>
+        <div><span>Părinții</span><b>Corina &amp; Andrei Stoica</b></div>
+        <div><span>Nașii</span><b>Alina &amp; Radu Enache</b></div>
+      </div>
+    </section>
+
+    <!-- RSVP -->
+    <section class="rsvp" id="rsvp">
+      <span class="label">RSVP</span>
+      <h2 class="big rv">Vii?<br><span class="it">Spune-ne.</span></h2>
+      <p class="note rv">Până pe 1 septembrie 2027.</p>
+      <form class="form" id="rsvpForm" novalidate>
+        <div class="f"><label for="nume">Nume</label><input id="nume" name="nume" type="text" autocomplete="name" placeholder="Numele tău" required></div>
+        <div class="f"><label for="telefon">Telefon</label><input id="telefon" name="telefon" type="tel" autocomplete="tel" placeholder="07xx xxx xxx" required></div>
+        <fieldset class="f">
+          <legend>Răspunsul tău</legend>
+          <div class="choice">
+            <label class="ch"><input type="radio" name="prezenta" value="Da" required><span>Sunt acolo</span></label>
+            <label class="ch no"><input type="radio" name="prezenta" value="Nu"><span>Nu pot</span></label>
           </div>
-        </div>
-
-        <div class="detail-row">
-          <p class="detail-label">Dress code</p>
-          <div class="detail-copy">
-            <strong>Black tie cu accente subtile aurii</strong>
-            <p>Croieli impecabile, satin, linii curate și un strop de dramatism.</p>
+        </fieldset>
+        <div class="f" id="guests" hidden>
+          <label id="pLabel">Câte persoane</label>
+          <div class="stepper" role="group" aria-labelledby="pLabel">
+            <button type="button" data-step="-1" aria-label="Mai puține persoane">−</button>
+            <output id="pOut" aria-live="polite">2</output>
+            <button type="button" data-step="1" aria-label="Mai multe persoane">+</button>
           </div>
+          <input type="hidden" name="persoane" id="persoane" value="2">
         </div>
-      </section>
+        <div class="f" id="menu" hidden><label for="meniu">Meniu</label><select id="meniu" name="meniu"><option>Clasic</option><option>Vegetarian</option><option>Vegan</option><option>Pentru copii</option></select></div>
+        <div class="f" id="song" hidden><label for="melodie">Piesa ta pentru ring</label><input id="melodie" name="melodie" type="text" placeholder="Artist – titlu"></div>
+        <div class="f"><label for="mesaj">Mesaj</label><textarea id="mesaj" name="mesaj" placeholder="Opțional"></textarea></div>
+        <button class="send" type="submit">Trimite <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+      </form>
+    </section>
 
-      <section class="night-flow" aria-labelledby="flow-title">
-        <div class="section-kicker-row">
-          <span></span>
-          <p id="flow-title">Ritmul serii</p>
-          <span></span>
-        </div>
-
-        <ol class="flow-list">
-          <li>
-            <span class="flow-time">17:00</span>
-            <div>
-              <h3>Sosirea invitaților</h3>
-              <p>Ne întâlnim într-o atmosferă sobră și atent luminată.</p>
-            </div>
-          </li>
-          <li>
-            <span class="flow-time">17:30</span>
-            <div>
-              <h3>Jurămintele</h3>
-              <p>Momentul central al serii, elegant și încărcat de emoție.</p>
-            </div>
-          </li>
-          <li>
-            <span class="flow-time">19:30</span>
-            <div>
-              <h3>Cina festivă</h3>
-              <p>Toasturi, cina festivă și primul ritm al petrecerii.</p>
-            </div>
-          </li>
-          <li>
-            <span class="flow-time">21:00</span>
-            <div>
-              <h3>Petrecerea de după miezul nopții</h3>
-              <p>Luminile coboară și seara capătă exact energia pe care ne-o dorim.</p>
-            </div>
-          </li>
-        </ol>
-      </section>
-
-      <section class="closing-note" aria-label="Mesaj final">
-        <p>Ne dorim o seară cu prezență, stil și multă emoție. Sperăm să fiți acolo pentru fiecare capitol al ei.</p>
-      </section>
-
-      <section class="rsvp-section" id="rsvp">
-        <div class="section-kicker-row">
-          <span></span>
-          <p>RSVP</p>
-          <span></span>
-        </div>
-
-        <h2>Confirmați prezența până la 10 august 2027</h2>
-        <p class="rsvp-copy">
-          Lăsați-ne răspunsul vostru, iar noi revenim cu toate detaliile finale despre organizare.
-        </p>
-
-        <form id="rsvp-form" class="rsvp-form">
-          <label class="field">
-            <span>Nume complet</span>
-            <input id="nume" name="nume" type="text" placeholder="Ex: Andreea Popescu" required />
-          </label>
-
-          <label class="field">
-            <span>Telefon</span>
-            <input id="telefon" name="telefon" type="tel" placeholder="Ex: 07xx xxx xxx" />
-          </label>
-
-          <label class="field">
-            <span>Participare</span>
-            <select id="prezenta" name="prezenta" required>
-              <option value="">Selectează răspunsul</option>
-              <option>Da, venim cu drag</option>
-              <option>Venim în doi</option>
-              <option>Din păcate, nu putem ajunge</option>
-            </select>
-          </label>
-
-          <label class="field field-message">
-            <span>Mesaj</span>
-            <textarea id="mesaj" name="mesaj" placeholder="Un mesaj pentru noi sau un detaliu important..."></textarea>
-          </label>
-
-          <button type="submit" class="submit-button">Trimite răspunsul</button>
-          <p class="form-status" id="form-status" aria-live="polite"></p>
-        </form>
-      </section>
-
-      <footer class="page-footer">
-        Bianca &amp; Ștefan &middot; București &middot; 06 septembrie 2027
-      </footer>
-    </article>
+    <footer class="foot">
+      <div class="giant" aria-hidden="true"><span>Ne vedem acolo ✦</span><span>Ne vedem acolo ✦</span></div>
+      <div class="info"><b>Ilinca<br>+ Tudor</b><span>Întrebări: <a href="tel:+40744567890">+40 744 567 890</a></span></div>
+      <p class="credit">Invitație realizată de DigitalByD</p>
+    </footer>
   </main>
 
-  <script src="app.js" defer></script>
+  <script>
+    (function () {
+      var intro = document.getElementById("intro");
+      var hero = document.getElementById("hero");
+      function show() {
+        intro.classList.add("is-done");
+        document.body.classList.remove("is-locked");
+        hero.classList.add("is-in");
+        revealVisible();
+      }
+      document.getElementById("enter").addEventListener("click", function () {
+        var w = document.getElementById("wipe");
+        w.classList.add("go");
+        setTimeout(show, 500);
+      });
+      if (location.hash) show();
+
+      /* reveal */
+      var items = document.querySelectorAll(".rv");
+      var io = "IntersectionObserver" in window ? new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+      }, { rootMargin: "0px 0px -8% 0px" }) : null;
+      items.forEach(function (el) { io ? io.observe(el) : el.classList.add("in"); });
+      function revealVisible() {
+        items.forEach(function (el) { if (el.getBoundingClientRect().top < innerHeight) el.classList.add("in"); });
+      }
+
+      /* scroll-lit manifesto */
+      var p = document.getElementById("words");
+      var html = "";
+      p.childNodes.forEach(function (n) {
+        if (n.nodeType === 3) {
+          n.textContent.split(/(\s+)/).forEach(function (t) { html += /^\s+$/.test(t) || !t ? t : '<span class="w">' + t + "</span>"; });
+        } else { html += '<span class="w hl">' + n.textContent + "</span>"; }
+      });
+      p.innerHTML = html;
+      var words = p.querySelectorAll(".w");
+      function light() {
+        var r = p.getBoundingClientRect();
+        var prog = (innerHeight * .85 - r.top) / (r.height + innerHeight * .35);
+        var n = Math.round(Math.max(0, Math.min(1, prog)) * words.length);
+        words.forEach(function (w, i) { w.classList.toggle("on", i < n); });
+      }
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) words.forEach(function (w) { w.classList.add("on"); });
+      else { addEventListener("scroll", light, { passive: true }); addEventListener("resize", light); light(); }
+
+      /* countdown */
+      var cd = document.getElementById("countdown");
+      var target = new Date(cd.getAttribute("data-date")).getTime();
+      var parts = {};
+      cd.querySelectorAll("[data-cd]").forEach(function (b) { parts[b.getAttribute("data-cd")] = b; });
+      function pad(n) { return (n < 10 ? "0" : "") + n; }
+      (function tick() {
+        var diff = target - Date.now();
+        if (diff <= 0) { cd.hidden = true; document.getElementById("cdDone").hidden = false; return; }
+        var s = Math.floor(diff / 1000);
+        parts.d.textContent = Math.floor(s / 86400);
+        parts.h.textContent = pad(Math.floor(s % 86400 / 3600));
+        parts.m.textContent = pad(Math.floor(s % 3600 / 60));
+        setTimeout(tick, 1000);
+      })();
+
+      document.getElementById("calendar").addEventListener("click", function () {
+        var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//DigitalByD//Invitatie//RO", "BEGIN:VEVENT",
+          "UID:ilinca-tudor-20271002@digitalbyd.com", "DTSTAMP:20261201T000000Z",
+          "DTSTART:20271002T130000Z", "DTEND:20271002T230000Z",
+          "SUMMARY:Nunta Ilinca + Tudor",
+          "LOCATION:Biserica Amzei\\, București",
+          "DESCRIPTION:Cununia la 16:00\\, petrecerea la 19:00 la Loft 9\\, Strada Fabricii 9.",
+          "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+        var a = document.createElement("a");
+        a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar;charset=utf-8" }));
+        a.download = "nunta-ilinca-tudor.ics";
+        document.body.appendChild(a); a.click();
+        setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+      });
+
+      /* rsvp */
+      var form = document.getElementById("rsvpForm");
+      var out = document.getElementById("pOut"), hidden = document.getElementById("persoane");
+      form.querySelectorAll("[data-step]").forEach(function (b) {
+        b.addEventListener("click", function () {
+          var v = Math.max(1, Math.min(6, (+hidden.value) + (+b.getAttribute("data-step"))));
+          hidden.value = v; out.textContent = v;
+        });
+      });
+      function sync() {
+        var c = form.querySelector('input[name="prezenta"]:checked');
+        var yes = !!c && c.value === "Da";
+        ["guests", "menu", "song"].forEach(function (id) { document.getElementById(id).hidden = !yes; });
+        if (!c) { hidden.value = 2; out.textContent = 2; }
+      }
+      form.addEventListener("change", sync);
+      sync();
+    })();
+  </script>
   <script src="../shared/demo.js"></script>
 </body>
 </html>
