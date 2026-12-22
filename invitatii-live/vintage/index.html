@@ -1,721 +1,497 @@
 <!DOCTYPE html>
 <html lang="ro">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#b49367" />
-  <title>The Wedding Times - Premium Edition</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>The Wedding Times | Sara & Matei</title>
+  <meta name="description" content="Ediție specială: Sara și Matei se căsătoresc sâmbătă, 25 septembrie 2027, la Cluj-Napoca.">
+  <meta name="theme-color" content="#EEE8DC">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --paper: #f5ead7;
-      --paper-soft: rgba(248, 239, 225, 0.86);
-      --paper-strong: rgba(244, 233, 215, 0.96);
-      --ink: #261c15;
-      --muted: #6f5a4b;
-      --rule: rgba(54, 40, 31, 0.22);
-      --gold: #a88458;
-      --gold-deep: #886645;
-      --shadow: 0 28px 80px rgba(33, 24, 18, 0.28);
-      --shadow-soft: 0 14px 34px rgba(33, 24, 18, 0.12);
+      --paper: #EEE8DC;
+      --paper-2: #E6DFCF;
+      --ink: #161412;
+      --ink-soft: #3B3631;
+      --muted: #6E665C;
+      --red: #B1271D;
+      --rule: #161412;
+      --news: "Old Standard TT", Georgia, serif;
+      --head: "Playfair Display", Georgia, serif;
+      --cond: "Oswald", "Arial Narrow", sans-serif;
+      --black: "UnifrakturMaguntia", "Old English Text MT", serif;
+      --noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .25 0 0 0 0 .18 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
     }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html,
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
     body {
-      margin: 0;
-      min-height: 100%;
-    }
-
-    body {
-      display: grid;
-      place-items: center;
-      padding: 18px;
+      min-height: 100vh;
+      background: #2A2622;
       color: var(--ink);
-      font-family: "Source Sans 3", "Segoe UI", sans-serif;
-      background:
-        linear-gradient(rgba(30, 21, 14, 0.22), rgba(30, 21, 14, 0.22)),
-        linear-gradient(rgba(238, 223, 197, 0.7), rgba(238, 223, 197, 0.82)),
-        url("bg.webp") center / cover fixed no-repeat;
+      font-family: var(--news);
+      font-size: 16px;
+      line-height: 1.5;
     }
+    body.is-locked { overflow: hidden; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    button, input, select, textarea { font: inherit; color: inherit; }
+    [hidden] { display: none !important; }
 
-    .front-page {
-      position: relative;
-      width: min(100%, 430px);
-      min-height: min(100svh - 24px, 920px);
+    /* ---------- spinning intro ---------- */
+    .intro {
+      position: fixed; inset: 0; z-index: 60;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      background: radial-gradient(70% 55% at 50% 45%, #3A342E 0%, #161412 100%);
+      transition: opacity .7s ease, visibility .7s;
+    }
+    .intro.is-done { opacity: 0; visibility: hidden; }
+    .spin {
+      width: 74%; max-width: 300px;
+      padding: 16px 14px 14px;
+      background: var(--paper) var(--noise);
+      box-shadow: 0 30px 60px -10px rgba(0, 0, 0, .7);
+      text-align: center;
+      animation: spin-in 1.9s cubic-bezier(.15, .6, .25, 1) both .25s;
+    }
+    @keyframes spin-in {
+      0% { transform: scale(.02) rotate(-1440deg); opacity: 0; }
+      15% { opacity: 1; }
+      100% { transform: scale(1) rotate(-3deg); }
+    }
+    .spin .mini-mast { font-family: var(--black); font-size: 30px; line-height: 1; border-bottom: 2px solid var(--ink); padding-bottom: 6px; }
+    .spin .mini-line { display: flex; justify-content: space-between; padding: 3px 0; border-bottom: 1px solid var(--ink); font-family: var(--cond); font-size: 7.5px; letter-spacing: .12em; text-transform: uppercase; }
+    .spin .mini-head { margin-top: 10px; font-family: var(--head); font-weight: 900; font-size: 34px; line-height: .95; text-transform: uppercase; }
+    .spin .mini-photo { margin-top: 10px; aspect-ratio: 4 / 3; background: url("miri.webp") 50% 40% / cover; filter: grayscale(1) contrast(1.15); }
+    .spin .mini-sub { margin-top: 8px; font-family: var(--news); font-style: italic; font-size: 12px; }
+    .read-btn {
+      margin-top: 34px;
+      padding: 14px 28px;
+      border: 0; background: var(--red); color: #FFF7EE;
+      font-family: var(--cond); font-size: 13px; font-weight: 500; letter-spacing: .24em; text-transform: uppercase;
+      cursor: pointer; box-shadow: 0 10px 24px -10px rgba(177, 39, 29, .8);
+      opacity: 0; animation: fade-up .6s ease both 2s;
+      transition: background .2s, transform .2s;
+    }
+    .read-btn:hover { background: #8F1F17; transform: translateY(-1px); }
+    .intro-hint { margin-top: 14px; color: rgba(238, 232, 220, .55); font-style: italic; font-size: 14px; opacity: 0; animation: fade-up .6s ease both 2.2s; }
+    @keyframes fade-up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+    /* ---------- paper ---------- */
+    .paper {
+      position: relative; width: 100%; max-width: 480px; margin: 0 auto;
+      background: var(--paper) var(--noise);
+      padding: 18px 16px 30px;
       overflow: hidden;
-      border-radius: 22px;
-      border: 1px solid rgba(45, 32, 23, 0.3);
-      background:
-        linear-gradient(180deg, rgba(255, 250, 241, 0.74), rgba(239, 226, 206, 0.96)),
-        var(--paper);
-      box-shadow: var(--shadow);
-      isolation: isolate;
+      container-type: inline-size;
     }
+    @media (min-width: 560px) { .paper { margin: 36px auto; box-shadow: 0 40px 80px -30px rgba(0, 0, 0, .8); } }
 
-    .front-page::before {
-      content: "";
-      position: absolute;
-      inset: 10px;
-      border: 1px solid rgba(47, 34, 25, 0.14);
-      border-radius: 14px;
-      pointer-events: none;
+    .rule { border: 0; border-top: 1px solid var(--rule); margin: 0; }
+    .rule-2 { border: 0; border-top: 3px double var(--rule); margin: 0; height: 0; }
+    .rule-thick { border: 0; border-top: 4px solid var(--rule); margin: 0; }
+
+    /* masthead */
+    .topline { display: flex; justify-content: space-between; align-items: flex-end; font-family: var(--cond); font-size: 9px; letter-spacing: .14em; text-transform: uppercase; padding-bottom: 6px; }
+    .topline .ear { max-width: 100px; line-height: 1.3; }
+    .topline .ear:last-child { text-align: right; }
+    .mast { padding: 6px 0 2px; text-align: center; font-family: var(--black); font-size: 38px; font-size: calc(100cqi / 9.4); line-height: 1.05; letter-spacing: .01em; white-space: nowrap; }
+    .dateline { display: flex; justify-content: space-between; gap: 6px; padding: 5px 0; font-family: var(--cond); font-size: 9.5px; letter-spacing: .1em; text-transform: uppercase; }
+    .dateline b { color: var(--red); font-weight: 500; }
+
+    /* ticker */
+    .ticker { margin: 10px -16px 0; background: var(--ink); color: var(--paper); overflow: hidden; display: flex; align-items: stretch; }
+    .ticker .tag { flex: none; padding: 7px 10px; background: var(--red); font-family: var(--cond); font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; position: relative; z-index: 1; }
+    .ticker .track { display: flex; white-space: nowrap; animation: ticker 26s linear infinite; }
+    .ticker .track span { padding: 7px 18px; font-family: var(--cond); font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase; }
+    .ticker .track span::before { content: "●"; margin-right: 12px; color: var(--red); font-size: 8px; vertical-align: 2px; }
+    @keyframes ticker { to { transform: translateX(-50%); } }
+
+    /* front page */
+    .kicker { margin-top: 18px; font-family: var(--cond); font-size: 11px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--red); text-align: center; }
+    .headline { margin-top: 6px; text-align: center; font-family: var(--head); font-weight: 900; font-size: 64px; line-height: .88; letter-spacing: -.02em; text-transform: uppercase; }
+    .headline span { display: block; font-size: .56em; letter-spacing: 0; text-transform: none; font-style: italic; margin-top: 6px; }
+    .deck { margin: 12px auto 0; max-width: 360px; text-align: center; font-family: var(--news); font-style: italic; font-size: 17px; line-height: 1.4; color: var(--ink-soft); }
+    .photo { position: relative; margin-top: 16px; border: 1px solid var(--ink); padding: 4px; background: var(--paper-2); }
+    .photo .img { position: relative; overflow: hidden; aspect-ratio: 4 / 5; }
+    .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; filter: grayscale(1) contrast(1.2) brightness(1.04) sepia(.12); }
+    .photo .img::after { content: ""; position: absolute; inset: 0; background: radial-gradient(rgba(20, 18, 16, .28) 30%, transparent 32%) 0 0 / 3px 3px; mix-blend-mode: multiply; opacity: .55; }
+    .photo .stamp {
+      position: absolute; top: 18px; right: 14px; z-index: 2;
+      width: 92px; height: 92px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center; text-align: center;
+      border: 2px solid var(--red); color: var(--red);
+      font-family: var(--cond); font-weight: 600; font-size: 12px; letter-spacing: .1em; line-height: 1.15; text-transform: uppercase;
+      transform: rotate(12deg); background: rgba(238, 232, 220, .85);
+      box-shadow: inset 0 0 0 4px rgba(238, 232, 220, .85), inset 0 0 0 5px var(--red);
     }
+    .caption { margin-top: 6px; font-family: var(--cond); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); display: flex; justify-content: space-between; gap: 10px; }
 
-    .front-page::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background:
-        radial-gradient(circle at top right, rgba(255, 255, 255, 0.34), transparent 28%),
-        linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(0, 0, 0, 0.06));
-      mix-blend-mode: soft-light;
-      pointer-events: none;
+    .article { margin-top: 16px; columns: 2; column-gap: 16px; column-rule: 1px solid rgba(22, 20, 18, .35); text-align: justify; hyphens: auto; -webkit-hyphens: auto; font-size: 14.5px; word-spacing: -.02em; line-height: 1.45; }
+    .article p + p { margin-top: 8px; text-indent: 1em; }
+    .article .dropcap { float: left; font-family: var(--head); font-weight: 900; font-size: 54px; line-height: .8; margin: 4px 6px 0 0; color: var(--red); }
+    .byline { margin-top: 14px; font-family: var(--cond); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+
+    /* section heads */
+    .sec { margin-top: 30px; }
+    .sec-head { display: flex; align-items: center; gap: 10px; padding: 6px 0; border-top: 3px solid var(--ink); border-bottom: 1px solid var(--ink); }
+    .sec-head h2 { font-family: var(--cond); font-weight: 600; font-size: 15px; letter-spacing: .2em; text-transform: uppercase; }
+    .sec-head .pg { margin-left: auto; font-family: var(--cond); font-size: 10px; letter-spacing: .14em; color: var(--muted); text-transform: uppercase; }
+    .sec-title { margin-top: 12px; font-family: var(--head); font-weight: 900; font-size: 32px; line-height: 1; letter-spacing: -.01em; }
+    .sec-title i { color: var(--red); }
+
+    /* countdown */
+    .counter { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 14px; border: 1px solid var(--ink); }
+    .counter div { padding: 12px 2px 10px; text-align: center; border-left: 1px solid var(--ink); }
+    .counter div:first-child { border-left: 0; }
+    .counter b { display: block; font-family: var(--head); font-weight: 900; font-size: 34px; line-height: 1; font-variant-numeric: tabular-nums; }
+    .counter small { display: block; margin-top: 4px; font-family: var(--cond); font-size: 9.5px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+    .counter-done { margin-top: 14px; font-family: var(--head); font-weight: 900; font-size: 26px; text-align: center; color: var(--red); }
+    .date-big { display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: center; margin-top: 14px; }
+    .date-big .d { font-family: var(--head); font-weight: 900; font-size: 92px; line-height: .8; color: var(--red); }
+    .date-big p { font-family: var(--cond); font-size: 13px; letter-spacing: .14em; text-transform: uppercase; line-height: 1.5; border-left: 1px solid var(--ink); padding-left: 14px; }
+    .ink-btn {
+      display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; margin-top: 12px; padding: 12px;
+      border: 1px solid var(--ink); background: transparent;
+      font-family: var(--cond); font-size: 11.5px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase;
+      cursor: pointer; text-decoration: none; transition: background .2s, color .2s;
     }
+    .ink-btn:hover { background: var(--ink); color: var(--paper); }
+    .ink-btn svg { width: 15px; height: 15px; }
 
-    .page-inner {
-      position: relative;
-      z-index: 1;
-      min-height: min(100svh - 24px, 920px);
-      padding: 22px 18px 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
+    /* interview */
+    .qa { margin-top: 12px; }
+    .qa dt { margin-top: 12px; font-family: var(--head); font-weight: 700; font-size: 17px; line-height: 1.3; }
+    .qa dt::before { content: "Î: "; color: var(--red); font-weight: 900; }
+    .qa dd { margin-top: 3px; font-size: 15px; line-height: 1.45; color: var(--ink-soft); }
+    .qa dd::before { content: "R: "; font-family: var(--head); font-weight: 900; color: var(--ink); }
+    .pull { margin: 18px 0 4px; padding: 12px 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); font-family: var(--head); font-style: italic; font-weight: 700; font-size: 22px; line-height: 1.25; text-align: center; }
+    .pull::before, .pull::after { color: var(--red); font-size: 1.3em; line-height: 0; vertical-align: -6px; }
+    .pull::before { content: "„"; margin-right: 2px; }
+    .pull::after { content: "”"; margin-left: 2px; }
+
+    /* listings */
+    .listing { margin-top: 12px; }
+    .row { display: flex; align-items: baseline; gap: 8px; padding: 9px 0; border-bottom: 1px dotted rgba(22, 20, 18, .5); }
+    .row time { font-family: var(--head); font-weight: 900; font-size: 20px; min-width: 58px; }
+    .row strong { font-family: var(--cond); font-weight: 500; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; }
+    .row em { display: block; font-size: 13.5px; color: var(--muted); font-style: italic; margin-top: 1px; }
+    .row .live { margin-left: auto; align-self: center; font-family: var(--cond); font-size: 9px; letter-spacing: .14em; text-transform: uppercase; color: var(--paper); background: var(--red); padding: 2px 6px; }
+
+    /* ads (venues) */
+    .ads { display: grid; gap: 12px; margin-top: 12px; }
+    .ad { position: relative; border: 2px solid var(--ink); padding: 14px 14px 12px; text-align: center; background: rgba(255, 255, 255, .18); }
+    .ad::before { content: ""; position: absolute; inset: 3px; border: 1px solid var(--ink); pointer-events: none; }
+    .ad .type { display: inline-block; padding: 2px 8px; background: var(--ink); color: var(--paper); font-family: var(--cond); font-size: 10px; letter-spacing: .2em; text-transform: uppercase; }
+    .ad .time { margin-top: 8px; font-family: var(--head); font-weight: 900; font-size: 40px; line-height: 1; }
+    .ad .name { margin-top: 4px; font-family: var(--head); font-weight: 700; font-size: 21px; line-height: 1.2; }
+    .ad .addr { font-style: italic; font-size: 14px; color: var(--muted); }
+    .ad .links { display: flex; gap: 8px; margin-top: 10px; position: relative; z-index: 1; }
+    .ad .links .ink-btn { margin-top: 0; padding: 9px 6px; font-size: 10.5px; }
+
+    /* weather + dress */
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin-top: 12px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+    .two > div { padding: 12px 10px 12px 0; }
+    .two > div + div { padding: 12px 0 12px 10px; border-left: 1px solid var(--ink); }
+    .mini-h { font-family: var(--cond); font-size: 11px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--red); }
+    .weather { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+    .weather svg { width: 40px; height: 40px; flex: none; }
+    .weather b { font-family: var(--head); font-weight: 900; font-size: 30px; line-height: 1; }
+    .two p { margin-top: 6px; font-size: 13.5px; line-height: 1.4; color: var(--ink-soft); }
+
+    /* coupon */
+    .coupon { position: relative; margin-top: 14px; padding: 18px 16px 18px; border: 2px dashed var(--ink); background: rgba(255, 255, 255, .22); }
+    .coupon .scissors { position: absolute; top: -13px; left: 18px; background: var(--paper); padding: 0 6px; width: 34px; height: 24px; }
+    .coupon h3 { text-align: center; font-family: var(--head); font-weight: 900; font-size: 26px; line-height: 1.05; text-transform: uppercase; }
+    .coupon .by { margin-top: 4px; text-align: center; font-style: italic; font-size: 14px; color: var(--muted); }
+    .form { display: grid; gap: 14px; margin-top: 14px; }
+    .f label, .f legend { display: block; font-family: var(--cond); font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase; margin-bottom: 4px; }
+    .f input, .f select, .f textarea {
+      width: 100%; padding: 8px 2px; border: 0; border-bottom: 1px solid var(--ink); border-radius: 0; background: transparent;
+      font-family: var(--news); font-size: 17px; appearance: none; -webkit-appearance: none;
     }
+    .f select { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23161412' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 4px center; padding-right: 24px; }
+    .f input:focus, .f select:focus, .f textarea:focus { outline: none; border-bottom-width: 2px; border-color: var(--red); }
+    .f textarea { min-height: 64px; resize: vertical; border: 1px solid var(--ink); padding: 8px; }
+    fieldset.f { border: 0; }
+    .ballot { display: grid; gap: 8px; }
+    .f label.box { display: flex; align-items: center; gap: 10px; margin: 0; font-family: var(--news); font-size: 17px; letter-spacing: 0; text-transform: none; cursor: pointer; }
+    .box input { position: absolute; opacity: 0; pointer-events: none; }
+    .box i { flex: none; position: relative; width: 22px; height: 22px; border: 2px solid var(--ink); background: var(--paper); }
+    .box input:checked + i::after { content: "✕"; position: absolute; inset: 0; display: grid; place-items: center; font-style: normal; font-weight: 700; font-size: 17px; line-height: 1; color: var(--red); }
+    .box input:focus-visible + i { outline: 2px solid var(--red); outline-offset: 2px; }
+    .send { margin-top: 4px; padding: 15px; border: 0; background: var(--ink); color: var(--paper); font-family: var(--cond); font-size: 13px; font-weight: 500; letter-spacing: .24em; text-transform: uppercase; cursor: pointer; transition: background .2s; }
+    .send:hover { background: var(--red); }
 
-    .edition-bar,
-    .hero,
-    .story-grid,
-    .program-panel,
-    .rsvp-slip {
-      animation: rise 900ms ease both;
-    }
+    /* imprint */
+    .imprint { margin-top: 30px; padding-top: 10px; border-top: 4px solid var(--ink); text-align: center; }
+    .imprint .mast-s { font-family: var(--black); font-size: 30px; line-height: 1.1; text-transform: none; letter-spacing: 0; color: var(--ink); }
+    .imprint p { margin-top: 6px; font-family: var(--cond); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); line-height: 1.6; }
+    .imprint a { text-decoration: none; border-bottom: 1px solid var(--muted); }
 
-    .edition-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid var(--rule);
-      font-size: 0.7rem;
-      color: var(--muted);
-      text-transform: uppercase;
-      letter-spacing: 0.18em;
-      animation-delay: 60ms;
-    }
-
-    .edition-bar strong {
-      color: var(--ink);
-      font-weight: 700;
-    }
-
-    .masthead {
-      text-align: center;
-      padding-bottom: 14px;
-      border-bottom: 3px double rgba(40, 28, 20, 0.8);
-    }
-
-    .masthead-kicker {
-      margin: 0 0 6px;
-      font-size: 0.72rem;
-      letter-spacing: 0.32em;
-      text-transform: uppercase;
-      color: var(--gold-deep);
-      font-weight: 700;
-    }
-
-    .masthead-title {
-      margin: 0;
-      font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: clamp(2.5rem, 10vw, 3.4rem);
-      line-height: 0.9;
-      letter-spacing: 0.04em;
-      font-weight: 700;
-      text-transform: uppercase;
-    }
-
-    .masthead-note {
-      margin: 7px 0 0;
-      font-size: 0.72rem;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-
-    .hero {
-      animation-delay: 140ms;
-    }
-
-    .headline {
-      display: grid;
-      gap: 12px;
-      margin-top: 2px;
-    }
-
-    .headline-tag {
-      display: inline-flex;
-      align-self: start;
-      padding: 6px 10px;
-      border: 1px solid rgba(38, 28, 21, 0.18);
-      background: rgba(168, 132, 88, 0.12);
-      color: var(--gold-deep);
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-    }
-
-    .headline-main {
-      margin: 0;
-      font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: clamp(3.1rem, 12vw, 4.6rem);
-      line-height: 0.88;
-      letter-spacing: 0.02em;
-      text-align: center;
-    }
-
-    .headline-main span {
-      display: block;
-      font-size: 2rem;
-      line-height: 1;
-      margin: 8px 0;
-      color: var(--gold);
-    }
-
-    .headline-deck {
-      margin: 0;
-      text-align: center;
-      font-size: 0.96rem;
-      line-height: 1.8;
-      color: var(--muted);
-    }
-
-    .feature-photo {
-      position: relative;
-      padding: 10px;
-      margin-top: 4px;
-      background: linear-gradient(180deg, rgba(255, 251, 246, 0.72), rgba(247, 236, 220, 0.72));
-      border: 1px solid rgba(38, 28, 21, 0.14);
-      box-shadow: var(--shadow-soft);
-    }
-
-    .feature-photo::after {
-      content: "Portret exclusiv";
-      position: absolute;
-      left: 14px;
-      bottom: 14px;
-      padding: 5px 8px;
-      font-size: 0.64rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      background: rgba(28, 21, 17, 0.74);
-      color: #f7f0e8;
-    }
-
-    .feature-photo img {
-      display: block;
-      width: 100%;
-      aspect-ratio: 4 / 5;
-      object-fit: cover;
-      filter: sepia(0.3) saturate(0.9) contrast(1.04);
-      border: 1px solid rgba(38, 28, 21, 0.2);
-    }
-
-    .caption {
-      margin: 9px 0 0;
-      text-align: center;
-      font-size: 0.78rem;
-      line-height: 1.6;
-      color: var(--muted);
-      font-style: italic;
-    }
-
-    .story-grid {
-      display: grid;
-      gap: 14px;
-      animation-delay: 220ms;
-    }
-
-    .article-card,
-    .quote-card {
-      padding: 16px 15px;
-      background: linear-gradient(180deg, rgba(255, 251, 244, 0.82), rgba(244, 232, 214, 0.6));
-      border: 1px solid rgba(38, 28, 21, 0.12);
-      box-shadow: var(--shadow-soft);
-    }
-
-    .section-head {
-      margin: 0 0 10px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 0.74rem;
-      text-transform: uppercase;
-      letter-spacing: 0.24em;
-      color: var(--gold-deep);
-      font-weight: 700;
-    }
-
-    .section-head::after {
-      content: "";
-      flex: 1;
-      height: 1px;
-      background: var(--rule);
-    }
-
-    .article-copy {
-      margin: 0;
-      font-family: "Newsreader", Georgia, serif;
-      font-size: 1rem;
-      line-height: 1.85;
-      color: #372a21;
-      text-align: justify;
-    }
-
-    .article-copy .dropcap {
-      float: left;
-      margin: 0.08em 0.12em 0 0;
-      font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: 3.8rem;
-      line-height: 0.8;
-      color: var(--gold-deep);
-    }
-
-    .quote-card {
-      position: relative;
-      padding-left: 18px;
-      border-left: 3px solid rgba(168, 132, 88, 0.44);
-    }
-
-    .quote-card p {
-      margin: 0;
-      font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: 1.65rem;
-      line-height: 1.16;
-      color: var(--ink);
-    }
-
-    .quote-card span {
-      display: block;
-      margin-top: 10px;
-      font-size: 0.76rem;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--muted);
-      font-family: "Source Sans 3", "Segoe UI", sans-serif;
-    }
-
-    .program-panel {
-      padding: 18px 15px;
-      background: linear-gradient(180deg, rgba(245, 233, 214, 0.88), rgba(255, 249, 240, 0.82));
-      border: 1px solid rgba(38, 28, 21, 0.14);
-      box-shadow: var(--shadow-soft);
-      animation-delay: 300ms;
-    }
-
-    .facts-grid {
-      display: grid;
-      gap: 10px;
-      margin-bottom: 16px;
-    }
-
-    .fact {
-      padding: 13px 12px;
-      border: 1px solid rgba(38, 28, 21, 0.1);
-      background: rgba(255, 251, 244, 0.7);
-    }
-
-    .fact-label {
-      display: block;
-      margin-bottom: 4px;
-      font-size: 0.68rem;
-      letter-spacing: 0.24em;
-      text-transform: uppercase;
-      color: var(--muted);
-      font-weight: 700;
-    }
-
-    .fact-value {
-      display: block;
-      font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: 1.55rem;
-      line-height: 1.05;
-    }
-
-    .fact-note {
-      display: block;
-      margin-top: 5px;
-      font-size: 0.88rem;
-      line-height: 1.55;
-      color: var(--muted);
-    }
-
-    .timeline {
-      display: grid;
-      gap: 10px;
-      margin-top: 4px;
-    }
-
-    .timeline-row {
-      display: grid;
-      grid-template-columns: 76px 1fr;
-      gap: 12px;
-      align-items: start;
-      padding-top: 10px;
-      border-top: 1px solid rgba(38, 28, 21, 0.08);
-    }
-
-    .timeline-row:first-child {
-      border-top: 0;
-      padding-top: 0;
-    }
-
-    .timeline-time {
-      padding: 7px 10px;
-      border: 1px solid rgba(38, 28, 21, 0.12);
-      background: rgba(255, 250, 244, 0.72);
-      text-align: center;
-      font-size: 0.9rem;
-      font-weight: 700;
-      color: var(--gold-deep);
-    }
-
-    .timeline-copy strong {
-      display: block;
-      margin-bottom: 4px;
-      font-size: 1rem;
-      color: var(--ink);
-    }
-
-    .timeline-copy {
-      font-size: 0.94rem;
-      line-height: 1.65;
-      color: var(--muted);
-    }
-
-    .rsvp-slip {
-      margin-top: auto;
-      padding: 18px 15px 14px;
-      border: 1px dashed rgba(38, 28, 21, 0.36);
-      background:
-        linear-gradient(180deg, rgba(255, 250, 244, 0.9), rgba(243, 231, 213, 0.82));
-      box-shadow: var(--shadow-soft);
-      animation-delay: 380ms;
-    }
-
-    .rsvp-head {
-      text-align: center;
-      margin-bottom: 14px;
-    }
-
-    .rsvp-head h2 {
-      margin: 0;
-      font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: 2rem;
-      line-height: 1;
-    }
-
-    .rsvp-head p {
-      margin: 6px 0 0;
-      font-size: 0.88rem;
-      line-height: 1.65;
-      color: var(--muted);
-    }
-
-    .rsvp-form {
-      display: grid;
-      gap: 10px;
-    }
-
-    .form-row {
-      display: grid;
-      gap: 6px;
-    }
-
-    .form-row label {
-      font-size: 0.68rem;
-      text-transform: uppercase;
-      letter-spacing: 0.22em;
-      color: var(--muted);
-      font-weight: 700;
-    }
-
-    .rsvp-form input,
-    .rsvp-form select,
-    .rsvp-form textarea {
-      width: 100%;
-      border: 1px solid rgba(38, 28, 21, 0.15);
-      background: rgba(255, 255, 255, 0.82);
-      padding: 12px 13px;
-      font: inherit;
-      color: var(--ink);
-      outline: none;
-    }
-
-    .rsvp-form input:focus,
-    .rsvp-form select:focus,
-    .rsvp-form textarea:focus {
-      border-color: rgba(168, 132, 88, 0.5);
-      box-shadow: 0 0 0 4px rgba(168, 132, 88, 0.12);
-    }
-
-    .rsvp-form textarea {
-      resize: vertical;
-      min-height: 90px;
-    }
-
-    .submit-btn {
-      border: 0;
-      padding: 13px 16px;
-      background: linear-gradient(135deg, #2c2018, #19110d);
-      color: #f8f1e7;
-      font-size: 0.82rem;
-      font-weight: 700;
-      letter-spacing: 0.24em;
-      text-transform: uppercase;
-      cursor: pointer;
-      transition: transform 160ms ease, opacity 160ms ease;
-    }
-
-    .submit-btn:hover {
-      transform: translateY(-1px);
-      opacity: 0.96;
-    }
-
-    .success {
-      display: none;
-      padding: 10px 12px;
-      text-align: center;
-      background: rgba(168, 132, 88, 0.12);
-      border: 1px solid rgba(168, 132, 88, 0.18);
-      font-size: 0.9rem;
-      color: #4a3a2f;
-    }
-
-    .success.is-visible {
-      display: block;
-    }
-
-    .footer-rule {
-      margin-top: 2px;
-      height: 7px;
-      background: repeating-linear-gradient(
-        90deg,
-        rgba(38, 28, 21, 0.86) 0px,
-        rgba(38, 28, 21, 0.86) 8px,
-        transparent 8px,
-        transparent 14px
-      );
-      opacity: 0.9;
-    }
-
-    @keyframes rise {
-      from {
-        opacity: 0;
-        transform: translateY(22px);
-      }
-
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    @media (max-width: 520px) {
-      body {
-        padding: 0;
-      }
-
-      .front-page {
-        width: 100%;
-        min-height: 100svh;
-        border-radius: 0;
-        border: 0;
-        box-shadow: none;
-      }
-
-      .page-inner {
-        min-height: 100svh;
-      }
-
-      .front-page::before {
-        inset: 8px;
-      }
-    }
-
-    @media print {
-      body {
-        padding: 0;
-        background: #e9dcc7;
-      }
-
-      .front-page {
-        width: 430px;
-        min-height: auto;
-        border-radius: 0;
-        box-shadow: none;
-      }
+    /* reveal */
+    .rv { opacity: 0; transform: translateY(16px); transition: opacity .8s ease, transform .8s ease; }
+    .rv.in { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .rv { opacity: 1; transform: none; transition: none; }
+      .spin, .read-btn, .intro-hint, .ticker .track { animation: none !important; opacity: 1; }
+      html { scroll-behavior: auto; }
     }
   </style>
 </head>
-<body>
-  <main class="front-page">
-    <div class="page-inner">
-      <section class="edition-bar">
-        <span>Număr de colecție</span>
-        <strong>20 septembrie 2026</strong>
-        <span>Ediție premium</span>
-      </section>
+<body class="is-locked">
 
-      <header class="hero">
-        <div class="masthead">
-          <p class="masthead-kicker">Ediție specială de nuntă</p>
-          <h1 class="masthead-title">The Wedding Times</h1>
-          <p class="masthead-note">O ediție inspirată de farmecul ziarelor clasice</p>
-        </div>
-
-        <div class="headline">
-          <span class="headline-tag">Exclusiv</span>
-          <h2 class="headline-main">
-            Elena
-            <span>&amp;</span>
-            Victor
-          </h2>
-          <p class="headline-deck">
-            O poveste care merită tipărită frumos: eleganța veche, emoție reală și o seară memorabilă
-            în compania celor dragi.
-          </p>
-        </div>
-
-        <figure class="feature-photo">
-          <img src="miri.webp" alt="Elena și Victor" />
-        </figure>
-        <p class="caption">Portretul principal al ediției, într-o lumină caldă și atemporală.</p>
-      </header>
-
-      <section class="story-grid">
-        <article class="article-card">
-          <p class="section-head">Editorial</p>
-          <p class="article-copy">
-            <span class="dropcap">Î</span>ntr-o lume în care totul se mișcă repede, ei au ales să construiască
-            o iubire care se așază frumos în timp. Cu zâmbete sincere, promisiuni simple și o emoție
-            care nu are nevoie de artificii, Elena și Victor vă invită să fiți martori la începutul
-            celui mai important capitol al lor.
-          </p>
-        </article>
-
-        <aside class="quote-card">
-          <p>"Cea mai frumoasă ediție este cea în care iubirea devine știre de prima pagină."</p>
-          <span>Titlul zilei</span>
-        </aside>
-      </section>
-
-      <section class="program-panel">
-        <p class="section-head">Detalii de prima pagină</p>
-
-        <div class="facts-grid">
-          <article class="fact">
-            <span class="fact-label">Data</span>
-            <span class="fact-value">20 septembrie 2026</span>
-            <span class="fact-note">Duminică elegantă, cu accente clasice și atmosferă de colecție.</span>
-          </article>
-
-          <article class="fact">
-            <span class="fact-label">Ceremonia</span>
-            <span class="fact-value">16:00</span>
-            <span class="fact-note">Biserica Sf. Treime</span>
-          </article>
-
-          <article class="fact">
-            <span class="fact-label">Petrecerea</span>
-            <span class="fact-value">19:00</span>
-            <span class="fact-note">Royal Garden</span>
-          </article>
-        </div>
-
-        <div class="timeline">
-          <div class="timeline-row">
-            <div class="timeline-time">15:30</div>
-            <div class="timeline-copy">
-              <strong>Sosirea invitaților</strong>
-              Primele pagini ale serii se deschid cu revederi, emoții și un pahar de bun venit.
-            </div>
-          </div>
-
-          <div class="timeline-row">
-            <div class="timeline-time">16:00</div>
-            <div class="timeline-copy">
-              <strong>Cununia religioasă</strong>
-              Momentul central al ediției, în care iubirea lor devine legământ.
-            </div>
-          </div>
-
-          <div class="timeline-row">
-            <div class="timeline-time">19:00</div>
-            <div class="timeline-copy">
-              <strong>Recepția</strong>
-              Cina, muzică, dans și o atmosferă inspirată de farmecul unui mare bal.
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="rsvp-slip">
-        <div class="rsvp-head">
-          <h2>Confirmări</h2>
-          <p>Confirmați prezența până la 1 septembrie 2026, pentru a închide această ediție cu toți cei dragi aproape.</p>
-        </div>
-
-        <form class="rsvp-form" id="rsvpForm">
-          <div class="form-row">
-            <label for="name">Nume complet</label>
-            <input id="name" type="text" placeholder="Numele tău" required />
-          </div>
-
-          <div class="form-row">
-            <label for="phone">Telefon</label>
-            <input id="phone" type="tel" placeholder="+40..." />
-          </div>
-
-          <div class="form-row">
-            <label for="attendance">Participare</label>
-            <select id="attendance" required>
-              <option value="">Selectează răspunsul</option>
-              <option>Vin cu drag</option>
-              <option>Vin cu partener</option>
-              <option>Nu pot ajunge</option>
-            </select>
-          </div>
-
-          <div class="form-row">
-            <label for="message">Mesaj</label>
-            <textarea id="message" placeholder="Lasă-ne un gând frumos..."></textarea>
-          </div>
-
-          <button class="submit-btn" type="submit">Trimite confirmarea</button>
-          <div class="success" id="successMsg">Mulțumim! Răspunsul tău a fost înregistrat cu succes.</div>
-        </form>
-      </section>
-
-      <div class="footer-rule" aria-hidden="true"></div>
+  <!-- Ziarul care se rotește -->
+  <div class="intro" id="intro" role="dialog" aria-label="Coperta invitației">
+    <div class="spin" aria-hidden="true">
+      <div class="mini-mast">The Wedding Times</div>
+      <div class="mini-line"><span>Ediție specială</span><span>25.09.2027</span></div>
+      <div class="mini-head">Ei spun „da”!</div>
+      <div class="mini-photo"></div>
+      <div class="mini-sub">Sara și Matei se căsătoresc. Toate detaliile în interior.</div>
     </div>
+    <button class="read-btn" type="button" id="read">Citește ediția specială</button>
+    <p class="intro-hint">tiraj limitat: doar pentru cei dragi</p>
+  </div>
+
+  <main class="paper" id="top">
+
+    <!-- Antet -->
+    <div class="topline">
+      <span class="ear">Ediție specială<br>Nr. 1 · Anul I</span>
+      <span class="ear">Preț: o îmbrățișare<br>Tiraj: cei dragi</span>
+    </div>
+    <hr class="rule-thick">
+    <h1 class="mast">The Wedding Times</h1>
+    <hr class="rule-2">
+    <div class="dateline"><span>Sâmbătă, 25 septembrie 2027</span><b>Cluj-Napoca</b><span>Vremea: dragoste</span></div>
+    <hr class="rule">
+
+    <div class="ticker" aria-label="Știri de ultimă oră">
+      <span class="tag">Ultima oră</span>
+      <div class="track">
+        <span>Sara și Matei se căsătoresc</span><span>Cununia la ora 15:00</span><span>Petrecerea începe la 19:00</span><span>Confirmați până la 1 septembrie</span><span>Ringul de dans: deschis până dimineața</span>
+        <span>Sara și Matei se căsătoresc</span><span>Cununia la ora 15:00</span><span>Petrecerea începe la 19:00</span><span>Confirmați până la 1 septembrie</span><span>Ringul de dans: deschis până dimineața</span>
+      </div>
+    </div>
+
+    <!-- Prima pagină -->
+    <p class="kicker rv">Exclusiv · Știrea anului</p>
+    <h2 class="headline rv">Ei spun „da”!<span>Sara &amp; Matei</span></h2>
+    <p class="deck rv">După șase ani de povești, călătorii și cafele de duminică, cei doi au anunțat oficial: nunta are loc în această toamnă, iar voi sunteți pe lista invitaților.</p>
+
+    <figure class="photo rv">
+      <div class="img"><img src="miri.webp" alt="Sara și Matei" width="1200" height="1500"></div>
+      <span class="stamp" aria-hidden="true">Ediție<br>de<br>colecție</span>
+      <figcaption class="caption"><span>Mirii, surprinși de fotograful nostru</span><span>Foto: arhiva redacției</span></figcaption>
+    </figure>
+
+    <div class="article rv">
+      <p><span class="dropcap">C</span>luj-Napoca. Surse apropiate cuplului confirmă: Sara și Matei își vor uni destinele sâmbătă, 25 septembrie 2027. Cei doi s-au cunoscut într-o librărie din centrul orașului, unde amândoi căutau aceeași carte.</p>
+      <p>„Am lăsat-o pe ea să o cumpere, cu condiția să-mi povestească finalul la o cafea”, declară mirele. Cafeaua a durat până seara, iar povestea continuă și astăzi.</p>
+      <p>Redacția a aflat că mirii își doresc o zi caldă, plină de oameni dragi, muzică bună și dans până dimineața. Prezența voastră este, potrivit surselor noastre, absolut obligatorie.</p>
+      <p>Părinții, Ana și Mihai Pop, alături de Carmen și Radu Stan, împreună cu nașii, Irina și Vlad Moldovan, vă așteaptă cu drag.</p>
+    </div>
+    <p class="byline rv">Reporter: redacția The Wedding Times</p>
+
+    <!-- Data -->
+    <section class="sec rv">
+      <div class="sec-head"><h2>Calendar</h2><span class="pg">Pagina 2</span></div>
+      <div class="date-big">
+        <span class="d">25</span>
+        <p>Sâmbătă<br>Septembrie 2027<br>Cluj-Napoca</p>
+      </div>
+      <div class="counter" id="countdown" data-date="2027-09-25T15:00:00+03:00" aria-live="polite">
+        <div><b data-cd="d">00</b><small>Zile</small></div>
+        <div><b data-cd="h">00</b><small>Ore</small></div>
+        <div><b data-cd="m">00</b><small>Minute</small></div>
+        <div><b data-cd="s">00</b><small>Secunde</small></div>
+      </div>
+      <p class="counter-done" id="cdDone" hidden>Astăzi, la ora 15:00!</p>
+      <button class="ink-btn" type="button" id="calendar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+        Notează în calendar
+      </button>
+    </section>
+
+    <!-- Interviu -->
+    <section class="sec rv">
+      <div class="sec-head"><h2>Interviu</h2><span class="pg">Pagina 3</span></div>
+      <h3 class="sec-title">Față în față <i>cu mirii</i></h3>
+      <dl class="qa">
+        <dt>Cine a spus primul „te iubesc”?</dt>
+        <dd>Sara, într-o gară, cu două minute înainte să plece trenul.</dd>
+        <dt>Cum a fost cererea în căsătorie?</dt>
+        <dd>Pe un vârf de munte, la răsărit. Inelul a stat ascuns trei ore în rucsac.</dd>
+        <dt>Ce nu trebuie să lipsească la nuntă?</dt>
+        <dd>Voi. Și pantofii comozi pentru dans.</dd>
+      </dl>
+      <p class="pull">Cea mai frumoasă știre e cea pe care o scriem împreună cu voi.</p>
+    </section>
+
+    <!-- Program -->
+    <section class="sec rv">
+      <div class="sec-head"><h2>Programul zilei</h2><span class="pg">Pagina 4</span></div>
+      <div class="listing">
+        <div class="row"><time>14:30</time><div><strong>Sosirea invitaților</strong><em>Îmbrățișări, emoții și primele fotografii</em></div></div>
+        <div class="row"><time>15:00</time><div><strong>Cununia religioasă</strong><em>Momentul principal al ediției</em></div><span class="live">Live</span></div>
+        <div class="row"><time>19:00</time><div><strong>Cocktail de bun venit</strong><em>Limonadă, prosecco și povești</em></div></div>
+        <div class="row"><time>20:00</time><div><strong>Cina festivă</strong><em>Toasturi și primul dans al mirilor</em></div></div>
+        <div class="row"><time>00:00</time><div><strong>Tortul și surpriza serii</strong><em>Detalii strict secrete</em></div></div>
+      </div>
+    </section>
+
+    <!-- Locații -->
+    <section class="sec rv">
+      <div class="sec-head"><h2>Mica publicitate</h2><span class="pg">Pagina 5</span></div>
+      <div class="ads">
+        <div class="ad">
+          <span class="type">Anunț · Cununia</span>
+          <p class="time">15:00</p>
+          <p class="name">Biserica Sfântul Mihail</p>
+          <p class="addr">Piața Unirii, Cluj-Napoca</p>
+          <div class="links">
+            <a class="ink-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Biserica+Sf%C3%A2ntul+Mihail+Cluj-Napoca" target="_blank" rel="noopener">Google Maps</a>
+            <a class="ink-btn" href="https://waze.com/ul?q=Biserica%20Sf%C3%A2ntul%20Mihail%20Cluj-Napoca" target="_blank" rel="noopener">Waze</a>
+          </div>
+        </div>
+        <div class="ad">
+          <span class="type">Anunț · Petrecerea</span>
+          <p class="time">19:00</p>
+          <p class="name">Salonul Regal</p>
+          <p class="addr">Strada Memorandumului 21, Cluj-Napoca</p>
+          <div class="links">
+            <a class="ink-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Strada+Memorandumului+21+Cluj-Napoca" target="_blank" rel="noopener">Google Maps</a>
+            <a class="ink-btn" href="https://waze.com/ul?q=Strada%20Memorandumului%2021%20Cluj-Napoca" target="_blank" rel="noopener">Waze</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meteo + ținută -->
+    <section class="sec rv">
+      <div class="sec-head"><h2>Meteo &amp; stil</h2><span class="pg">Pagina 6</span></div>
+      <div class="two">
+        <div>
+          <p class="mini-h">Prognoza</p>
+          <div class="weather">
+            <svg viewBox="0 0 48 48" fill="none" stroke="#161412" stroke-width="1.6" aria-hidden="true"><circle cx="24" cy="24" r="8"/><path d="M24 6v6M24 36v6M6 24h6M36 24h6M11 11l4 4M33 33l4 4M37 11l-4 4M15 33l-4 4"/><path d="M24 21c-1-2-4-2-4 .5 0 2 4 4.5 4 4.5s4-2.5 4-4.5c0-2.5-3-2.5-4-.5Z" fill="#B1271D" stroke="none"/></svg>
+            <b>100%</b>
+          </div>
+          <p>Șanse de iubire maximă și averse de confetti după ora 20:00.</p>
+        </div>
+        <div>
+          <p class="mini-h">Ținuta</p>
+          <p><strong>Elegant, alb-negru.</strong> Un accent roșu (o cravată, o eșarfă, un ruj) va fi remarcat de redacție.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Talon RSVP -->
+    <section class="sec rv" id="rsvp">
+      <div class="sec-head"><h2>Talon de răspuns</h2><span class="pg">Pagina 7</span></div>
+      <div class="coupon">
+        <svg class="scissors" viewBox="0 0 34 24" fill="none" stroke="#161412" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="6" r="4"/><circle cx="7" cy="18" r="4"/><path d="M10.5 8 30 18M10.5 16 30 6"/></svg>
+        <h3>Confirmați prezența</h3>
+        <p class="by">Trimiteți talonul redacției până la 1 septembrie 2027.</p>
+        <form class="form" id="rsvpForm" novalidate>
+          <div class="f"><label for="nume">Nume și prenume</label><input id="nume" name="nume" type="text" autocomplete="name" required></div>
+          <div class="f"><label for="telefon">Telefon</label><input id="telefon" name="telefon" type="tel" autocomplete="tel" required></div>
+          <fieldset class="f">
+            <legend>Bifați răspunsul</legend>
+            <div class="ballot">
+              <label class="box"><input type="radio" name="prezenta" value="Da" required><i></i>Particip cu mare drag</label>
+              <label class="box"><input type="radio" name="prezenta" value="Nu"><i></i>Din păcate, nu pot ajunge</label>
+            </div>
+          </fieldset>
+          <div class="f" id="guests" hidden>
+            <label for="persoane">Număr de persoane</label>
+            <select id="persoane" name="persoane"><option value="1">1 persoană</option><option value="2" selected>2 persoane</option><option value="3">3 persoane</option><option value="4">4 persoane</option></select>
+          </div>
+          <div class="f" id="menu" hidden>
+            <label for="meniu">Meniu</label>
+            <select id="meniu" name="meniu"><option>Clasic</option><option>Vegetarian</option><option>Pentru copii</option></select>
+          </div>
+          <div class="f" id="song" hidden>
+            <label for="melodie">O melodie care nu trebuie să lipsească</label>
+            <input id="melodie" name="melodie" type="text" placeholder="Opțional">
+          </div>
+          <div class="f"><label for="mesaj">Mesaj pentru redacție</label><textarea id="mesaj" name="mesaj" placeholder="Un gând pentru miri…"></textarea></div>
+          <button class="send" type="submit">Trimite talonul</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Caseta redacției -->
+    <footer class="imprint rv">
+      <p class="mast-s">The Wedding Times</p>
+      <p>Redactori-șefi: Sara &amp; Matei · Corespondenți: toți cei dragi<br>Întrebări la redacție: <a href="tel:+40712345678">+40 712 345 678</a></p>
+      <p>Invitație realizată de DigitalByD</p>
+    </footer>
   </main>
 
   <script>
-    const rsvpForm = document.getElementById("rsvpForm");
-    const successMsg = document.getElementById("successMsg");
+    (function () {
+      var intro = document.getElementById("intro");
+      function open() {
+        intro.classList.add("is-done");
+        document.body.classList.remove("is-locked");
+        revealVisible();
+      }
+      document.getElementById("read").addEventListener("click", open);
+      if (location.hash) open();
 
-    rsvpForm.addEventListener("submit", (event) => {
-      event.preventDefault();
-      successMsg.classList.add("is-visible");
-      rsvpForm.reset();
-    });
+      var items = document.querySelectorAll(".rv");
+      var io = "IntersectionObserver" in window ? new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+      }, { rootMargin: "0px 0px -6% 0px" }) : null;
+      items.forEach(function (el) { io ? io.observe(el) : el.classList.add("in"); });
+      function revealVisible() {
+        items.forEach(function (el) { if (el.getBoundingClientRect().top < innerHeight) el.classList.add("in"); });
+      }
+
+      var cd = document.getElementById("countdown");
+      var target = new Date(cd.getAttribute("data-date")).getTime();
+      var parts = {};
+      cd.querySelectorAll("[data-cd]").forEach(function (b) { parts[b.getAttribute("data-cd")] = b; });
+      function pad(n) { return (n < 10 ? "0" : "") + n; }
+      (function tick() {
+        var diff = target - Date.now();
+        if (diff <= 0) { cd.hidden = true; document.getElementById("cdDone").hidden = false; return; }
+        var s = Math.floor(diff / 1000);
+        parts.d.textContent = pad(Math.floor(s / 86400));
+        parts.h.textContent = pad(Math.floor(s % 86400 / 3600));
+        parts.m.textContent = pad(Math.floor(s % 3600 / 60));
+        parts.s.textContent = pad(s % 60);
+        setTimeout(tick, 1000);
+      })();
+
+      document.getElementById("calendar").addEventListener("click", function () {
+        var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//DigitalByD//Invitatie//RO", "BEGIN:VEVENT",
+          "UID:sara-matei-20270925@digitalbyd.com", "DTSTAMP:20261201T000000Z",
+          "DTSTART:20270925T120000Z", "DTEND:20270925T230000Z",
+          "SUMMARY:Nunta Sara & Matei",
+          "LOCATION:Biserica Sfântul Mihail\\, Cluj-Napoca",
+          "DESCRIPTION:Cununia la 15:00\\, petrecerea la 19:00 la Salonul Regal.",
+          "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+        var a = document.createElement("a");
+        a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar;charset=utf-8" }));
+        a.download = "nunta-sara-matei.ics";
+        document.body.appendChild(a); a.click();
+        setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+      });
+
+      var form = document.getElementById("rsvpForm");
+      function sync() {
+        var c = form.querySelector('input[name="prezenta"]:checked');
+        var yes = !!c && c.value === "Da";
+        ["guests", "menu", "song"].forEach(function (id) { document.getElementById(id).hidden = !yes; });
+      }
+      form.addEventListener("change", sync);
+      sync();
+    })();
   </script>
   <script src="../shared/demo.js"></script>
 </body>

@@ -105,12 +105,12 @@ PRODUCTS = [
     {
         "key": "vintage", "id": "wedding-times", "cat": "nunta",
         "name": "The Wedding Times", "style": "Editorial",
-        "short": "Un ziar de colecție despre povestea voastră.",
-        "description": "Concept editorial cu aer de ziar de colecție și un efect puternic de teaser.",
+        "short": "Ziarul nunții voastre: titluri mari, interviu și talon de răspuns.",
+        "description": "Un ziar de nuntă cu umor și stil: apare rotindu-se ca în filmele vechi, cu titlul „Ei spun «da»!” pe prima pagină.",
         "details": [
-            "Un ziar de nuntă digital, pentru cuplurile care vor ceva memorabil și diferit.",
-            "Textul poate fi scris ca o poveste, cu titluri, mici articole despre voi, program, locație și detalii pentru invitați.",
-            "Se personalizează cu numele voastre, data, fotografii, tonul textului și orice element care face invitația mai personală.",
+            "Se deschide cu ziarul care vine rotindu-se spre ecran, apoi prima pagină: titlu de senzație, fotografia voastră cu efect de tipar și articolul despre voi.",
+            "Are bandă „Ultima oră”, numărătoare inversă, „Notează în calendar”, interviu cu mirii, programul zilei, locațiile ca anunțuri de mica publicitate cu Google Maps și Waze, plus „prognoza meteo” și ținuta.",
+            "Confirmarea e un talon de decupat, cu căsuțe de bifat, meniu și melodia preferată. Textele se scriu în tonul vostru.",
         ],
         "image": "img/invitatii/vintage-premium-preview.webp",
         "page": "invitatii-live/vintage/index.html",

@@ -68,14 +68,14 @@ window.DD_CATALOG = {
     "id": "wedding-times",
     "name": "The Wedding Times",
     "category": "Invitații de nuntă",
-    "description": "Concept editorial cu aer de ziar de colecție și un efect puternic de teaser.",
+    "description": "Un ziar de nuntă cu umor și stil: apare rotindu-se ca în filmele vechi, cu titlul „Ei spun «da»!” pe prima pagină.",
     "cartCategory": "Invitație de nuntă",
     "image": "img/invitatii/vintage-premium-preview.webp",
-    "page": "invitatii-live/vintage/index.html?v=c92f3970c5",
+    "page": "invitatii-live/vintage/index.html?v=77826aecc5",
     "details": [
-      "Un ziar de nuntă digital, pentru cuplurile care vor ceva memorabil și diferit.",
-      "Textul poate fi scris ca o poveste, cu titluri, mici articole despre voi, program, locație și detalii pentru invitați.",
-      "Se personalizează cu numele voastre, data, fotografii, tonul textului și orice element care face invitația mai personală."
+      "Se deschide cu ziarul care vine rotindu-se spre ecran, apoi prima pagină: titlu de senzație, fotografia voastră cu efect de tipar și articolul despre voi.",
+      "Are bandă „Ultima oră”, numărătoare inversă, „Notează în calendar”, interviu cu mirii, programul zilei, locațiile ca anunțuri de mica publicitate cu Google Maps și Waze, plus „prognoza meteo” și ținuta.",
+      "Confirmarea e un talon de decupat, cu căsuțe de bifat, meniu și melodia preferată. Textele se scriu în tonul vostru."
     ],
     "packages": [
       {
