@@ -7,7 +7,7 @@ window.DD_CATALOG = {
     "description": "Invitație de nuntă rafinată, în nuanțe pudră: se deschide de pe o copertă cu sigiliu și are numărătoare inversă, hărți și confirmare online.",
     "cartCategory": "Invitație de nuntă",
     "image": "img/invitatii/minimalist-premium-preview.webp",
-    "page": "invitatii-live/minimalist/minimalist.html",
+    "page": "invitatii-live/minimalist/minimalist.html?v=eac98d916d",
     "details": [
       "Se deschide ca un plic, de pe o copertă cu sigiliul vostru, apoi dezvăluie ilustrația, numele și povestea.",
       "Include părinți și nași, numărătoare inversă până la ceremonie, buton „Adaugă în calendar”, locații cu Google Maps și Waze, programul zilei și detalii utile (ținută, parcare).",
@@ -39,7 +39,7 @@ window.DD_CATALOG = {
     "description": "Model luminos și premium, potrivit pentru nunți clasice și rafinate.",
     "cartCategory": "Invitație de nuntă",
     "image": "img/invitatii/elegant-preview.webp",
-    "page": "invitatii-live/elegant/index.html",
+    "page": "invitatii-live/elegant/index.html?v=67922e24d9",
     "details": [
       "Invitație cu aspect cald, rafinat și festiv, gândită pentru nunți elegante, clasice sau ballroom.",
       "Poate include povestea voastră, programul zilei, harta locației, dress code, galerie foto și zona de confirmare.",
@@ -71,7 +71,7 @@ window.DD_CATALOG = {
     "description": "Concept editorial cu aer de ziar de colecție și un efect puternic de teaser.",
     "cartCategory": "Invitație de nuntă",
     "image": "img/invitatii/vintage-premium-preview.webp",
-    "page": "invitatii-live/vintage/index.html",
+    "page": "invitatii-live/vintage/index.html?v=c92f3970c5",
     "details": [
       "Un ziar de nuntă digital, pentru cuplurile care vor ceva memorabil și diferit.",
       "Textul poate fi scris ca o poveste, cu titluri, mici articole despre voi, program, locație și detalii pentru invitați.",
@@ -103,7 +103,7 @@ window.DD_CATALOG = {
     "description": "Invitație romantică și caldă, cu direcție boho și o atmosferă foarte plăcută pe telefon.",
     "cartCategory": "Invitație de nuntă",
     "image": "img/invitatii/boho-chic-preview.webp",
-    "page": "invitatii-live/boho-chic/index.html",
+    "page": "invitatii-live/boho-chic/index.html?v=c0104ea250",
     "details": [
       "Potrivită pentru nunți outdoor, în grădină, la cort, pe terasă sau în decoruri naturale.",
       "Include informațiile principale ale evenimentului, secțiuni vizuale aerisite și un ritm lin de parcurgere.",
@@ -135,7 +135,7 @@ window.DD_CATALOG = {
     "description": "Model pentru destination wedding, inspirat de pașaport, bilete de călătorie și plecări elegante.",
     "cartCategory": "Invitație de nuntă",
     "image": "img/invitatii/destination-travel-preview.webp",
-    "page": "invitatii-live/destination-travel/index.html",
+    "page": "invitatii-live/destination-travel/index.html?v=b04b4f9db4",
     "details": [
       "Pentru nunți în altă țară, la mare, la munte sau oriunde călătoria face parte din poveste.",
       "Poate include program pe zile, locație, hartă, recomandări de cazare, dress code și informații utile pentru invitați.",
@@ -167,7 +167,7 @@ window.DD_CATALOG = {
     "description": "Invitație statement în negru și auriu, cu direcție editorială puternică.",
     "cartCategory": "Invitație de nuntă",
     "image": "img/invitatii/modern-bold-preview.webp",
-    "page": "invitatii-live/modern-bold/index.html",
+    "page": "invitatii-live/modern-bold/index.html?v=2ebbd24288",
     "details": [
       "Impact vizual puternic, pentru cupluri care vor o invitație modernă, curajoasă și premium.",
       "Structura poate include numele mirilor, data, locația, programul, galerie foto, RSVP și detalii speciale.",
@@ -199,7 +199,7 @@ window.DD_CATALOG = {
     "description": "Invitație de botez delicată și blândă, gândită pentru telefon.",
     "cartCategory": "Invitație de botez",
     "image": "img/invitatii/baby-pastel-preview.webp",
-    "page": "invitatii-live/baby-pastel/index.html",
+    "page": "invitatii-live/baby-pastel/index.html?v=11474bc912",
     "details": [
       "Model dulce și luminos, potrivit pentru teme pastelate, florale sau cu decoruri fine de familie.",
       "Include numele copilului, data, biserica, restaurantul, programul și mesajul pentru invitați.",
@@ -231,7 +231,7 @@ window.DD_CATALOG = {
     "description": "Model de botez cu ritm narativ și o atmosferă de familie foarte caldă.",
     "cartCategory": "Invitație de botez",
     "image": "img/invitatii/sweet-little-story-preview.webp",
-    "page": "invitatii-live/sweet-little-story/index.html",
+    "page": "invitatii-live/sweet-little-story/index.html?v=8e4c067f65",
     "details": [
       "Potrivită când vreți un ton cald, emoționant și mai personal.",
       "Poate include un mesaj despre copil, detaliile ceremoniei, petrecerea, harta locației și confirmarea invitaților.",
@@ -263,7 +263,7 @@ window.DD_CATALOG = {
     "description": "Invitație de botez cu direcție regală și compoziție premium.",
     "cartCategory": "Invitație de botez",
     "image": "img/invitatii/little-prince-princess-preview.webp",
-    "page": "invitatii-live/little-prince-princess/index.html",
+    "page": "invitatii-live/little-prince-princess/index.html?v=0728f6449d",
     "details": [
       "Atmosferă regală, accente fine și o compoziție elegantă pentru telefon.",
       "Include numele copilului, data, locația ceremoniei, petrecerea, programul și mesajul familiei.",

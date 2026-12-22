@@ -242,6 +242,19 @@
         }
         window.addEventListener("resize", fitFrame);
 
+        // Hide the invitation's own scrollbar so it sits flush in the phone mock-up.
+        frame.addEventListener("load", function () {
+            try {
+                var doc = frame.contentDocument;
+                if (!doc || !doc.head || doc.getElementById("dd-frame-style")) return;
+                var st = doc.createElement("style");
+                st.id = "dd-frame-style";
+                st.textContent = "html{scrollbar-width:none}html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}";
+                doc.head.appendChild(st);
+            } catch (err) { /* cross-origin page: leave it as it is */ }
+            fitFrame();
+        });
+
         function textEl(tag, text) {
             var el = document.createElement(tag);
             el.textContent = text;

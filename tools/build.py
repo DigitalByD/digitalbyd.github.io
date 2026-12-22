@@ -7,6 +7,7 @@ invitatii.html and js/catalog.js. Edit the catalog or the templates here,
 never the generated files, or the next build will overwrite the change.
 """
 import json
+import hashlib
 import os
 import sys
 from html import escape
@@ -17,7 +18,23 @@ from catalog import CATEGORIES, FEATURED, PACKAGE_SUMMARY, PRODUCTS  # noqa: E40
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://digitalbyd.com"
 FORM_ENDPOINT = "https://formspree.io/f/mvkkqonk"
-VERSION = "20261222"
+
+
+def _digest(paths):
+    """Short content hash, so browsers fetch a file again as soon as it changes."""
+    h = hashlib.sha1()
+    for path in paths:
+        full = os.path.join(ROOT, path)
+        files = [full] if os.path.isfile(full) else sorted(
+            os.path.join(d, f) for d, _, fs in os.walk(full) for f in fs
+            if f.endswith((".html", ".css", ".js")))
+        for f in files:
+            with open(f, "rb") as fh:
+                h.update(fh.read())
+    return h.hexdigest()[:10]
+
+
+VERSION = _digest(["css/site.css", "js/site.js", "storefront.js", "tools/catalog.py", "tools/build.py"])
 
 BY_KEY = {p["key"]: p for p in PRODUCTS}
 CAT = {c["slug"]: c for c in CATEGORIES}
@@ -817,9 +834,10 @@ def build_catalog_js():
             "description": p["description"],
             "cartCategory": p["cart_category"],
         }
-        for k in ("image", "page"):
-            if p.get(k):
-                item[k] = p[k]
+        if p.get("image"):
+            item["image"] = p["image"]
+        if p.get("page"):
+            item["page"] = p["page"] + "?v=" + _digest([os.path.dirname(p["page"])])
         if p.get("details"):
             item["details"] = p["details"]
         if p.get("includes"):
