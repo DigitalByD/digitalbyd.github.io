@@ -4,14 +4,14 @@ window.DD_CATALOG = {
     "id": "minimalist-premium",
     "name": "Minimalist Premium",
     "category": "Invitații de nuntă",
-    "description": "Invitație de nuntă în format de telefon, cu tipografie elegantă și o compoziție aerisită.",
+    "description": "Invitație de nuntă rafinată, în nuanțe pudră: se deschide de pe o copertă cu sigiliu și are numărătoare inversă, hărți și confirmare online.",
     "cartCategory": "Invitație de nuntă",
     "image": "img/invitatii/minimalist-premium-preview.webp",
     "page": "invitatii-live/minimalist/minimalist.html",
     "details": [
-      "Potrivită pentru cuplurile care vor o invitație curată, modernă și ușor de parcurs pe telefon.",
-      "Include secțiuni pentru numele mirilor, dată, locație, program, detalii importante și confirmare RSVP, adaptate pe textul vostru.",
-      "Se personalizează cu paleta voastră de culori, fonturi mai fine sau mai moderne și ordinea informațiilor."
+      "Se deschide ca un plic, de pe o copertă cu sigiliul vostru, apoi dezvăluie ilustrația, numele și povestea.",
+      "Include părinți și nași, numărătoare inversă până la ceremonie, buton „Adaugă în calendar”, locații cu Google Maps și Waze, programul zilei și detalii utile (ținută, parcare).",
+      "Confirmarea cere numele, telefonul, numărul de persoane și preferințele de meniu. Culorile, textele și ilustrația se adaptează pentru voi."
     ],
     "packages": [
       {
