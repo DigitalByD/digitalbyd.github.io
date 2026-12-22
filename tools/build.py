@@ -8,6 +8,7 @@ never the generated files, or the next build will overwrite the change.
 """
 import json
 import hashlib
+import re
 import os
 import sys
 from html import escape
@@ -855,7 +856,16 @@ def build_catalog_js():
             "window.DD_CATALOG = " + json.dumps(data, ensure_ascii=False, indent=2) + ";\n")
 
 
+def _version_images(content):
+    """Add a content hash to every local image URL, so a changed image is fetched again at once."""
+    def repl(m):
+        path = m.group(1)
+        return path + "?v=" + _digest([path]) if os.path.isfile(os.path.join(ROOT, path)) else path
+    return re.sub(r'(?<![\w/.:-])(img/[\w/.-]+\.(?:webp|jpe?g|png|svg))(?=["\')\s,])', repl, content)
+
+
 def write(name, content):
+    content = _version_images(content)
     path = os.path.join(ROOT, name)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as fh:

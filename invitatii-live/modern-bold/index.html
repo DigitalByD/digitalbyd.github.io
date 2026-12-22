@@ -36,12 +36,12 @@
     .intro { position: fixed; inset: 0; z-index: 60; background: var(--black); display: flex; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; }
     .intro.is-done { visibility: hidden; transition: visibility 0s 1.1s; }
     .intro .stage { position: relative; height: 150px; width: 100%; text-align: center; }
-    .word { position: absolute; left: 0; right: 0; top: 0; font-family: var(--display); font-size: 132px; line-height: 1.1; text-transform: uppercase; opacity: 0; animation: word .5s steps(1) both; }
+    .word { position: absolute; left: 0; right: 0; top: 0; font-family: var(--display); font-size: 132px; line-height: 1.1; text-transform: uppercase; opacity: 0; animation: word .5s linear both; }
     .word:nth-child(1) { animation-delay: .3s; }
     .word:nth-child(2) { animation-delay: .8s; color: var(--lime); }
     .word:nth-child(3) { animation-delay: 1.3s; }
     .word:nth-child(4) { animation: word-stay .6s var(--ease) both 1.8s; font-size: 84px; padding-top: 22px; }
-    @keyframes word { 0% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes word { 0%, 100% { opacity: 0; } 2%, 96% { opacity: 1; } }
     @keyframes word-stay { from { opacity: 0; transform: scale(1.6); letter-spacing: .2em; } to { opacity: 1; transform: none; letter-spacing: 0; } }
     .intro .sub { margin-top: 10px; font-family: var(--serif); font-style: italic; font-size: 26px; color: var(--grey); opacity: 0; animation: fade .6s ease both 2.3s; }
     .enter {

@@ -6,7 +6,7 @@ window.DD_CATALOG = {
     "category": "Invitații de nuntă",
     "description": "Invitație de nuntă rafinată, în nuanțe pudră: se deschide de pe o copertă cu sigiliu și are numărătoare inversă, hărți și confirmare online.",
     "cartCategory": "Invitație de nuntă",
-    "image": "img/invitatii/minimalist-premium-preview.webp",
+    "image": "img/invitatii/minimalist-premium-preview.webp?v=28ffa4f1b3",
     "page": "invitatii-live/minimalist/minimalist.html?v=eac98d916d",
     "details": [
       "Se deschide ca un plic, de pe o copertă cu sigiliul vostru, apoi dezvăluie ilustrația, numele și povestea.",
@@ -38,7 +38,7 @@ window.DD_CATALOG = {
     "category": "Invitații de nuntă",
     "description": "Invitație clasică de bal: se deschide ca două uși de salon, cu fotografia voastră pe tot ecranul și accente aurii.",
     "cartCategory": "Invitație de nuntă",
-    "image": "img/invitatii/elegant-preview.webp",
+    "image": "img/invitatii/elegant-preview.webp?v=e661f79e67",
     "page": "invitatii-live/elegant/index.html?v=e15304db1f",
     "details": [
       "Se deschide cu două uși care se dau în lături și dezvăluie fotografia voastră pe tot ecranul, cu numele și data.",
@@ -70,7 +70,7 @@ window.DD_CATALOG = {
     "category": "Invitații de nuntă",
     "description": "Un ziar de nuntă cu umor și stil: apare rotindu-se ca în filmele vechi, cu titlul „Ei spun «da»!” pe prima pagină.",
     "cartCategory": "Invitație de nuntă",
-    "image": "img/invitatii/vintage-premium-preview.webp",
+    "image": "img/invitatii/vintage-premium-preview.webp?v=2c6b35bc86",
     "page": "invitatii-live/vintage/index.html?v=77826aecc5",
     "details": [
       "Se deschide cu ziarul care vine rotindu-se spre ecran, apoi prima pagină: titlu de senzație, fotografia voastră cu efect de tipar și articolul despre voi.",
@@ -102,7 +102,7 @@ window.DD_CATALOG = {
     "category": "Invitații de nuntă",
     "description": "Pentru nunți în aer liber: invitația iese dintr-un plic kraft legat cu sfoară, cu ilustrații de pampas și eucalipt.",
     "cartCategory": "Invitație de nuntă",
-    "image": "img/invitatii/boho-chic-preview.webp",
+    "image": "img/invitatii/boho-chic-preview.webp?v=dd665f1a30",
     "page": "invitatii-live/boho-chic/index.html?v=2d5c246466",
     "details": [
       "Se deschide dintr-un plic de hârtie kraft cu o margaretă, apoi apare un apus ilustrat cu pampas și eucalipt care se leagănă ușor.",
@@ -134,7 +134,7 @@ window.DD_CATALOG = {
     "category": "Invitații de nuntă",
     "description": "Pentru nunți în altă țară sau într-o destinație de vacanță: se deschide cu un boarding pass care se rupe, apoi tabela de plecări afișează destinația.",
     "cartCategory": "Invitație de nuntă",
-    "image": "img/invitatii/destination-travel-preview.webp",
+    "image": "img/invitatii/destination-travel-preview.webp?v=0e54dbc8a7",
     "page": "invitatii-live/destination-travel/index.html?v=7f177d6039",
     "details": [
       "Invitatul primește un bilet de avion pe numele lui. Când apasă „Îmbarcarea”, biletul se rupe, iar tabela de plecări întoarce literele până la destinația voastră.",
@@ -166,8 +166,8 @@ window.DD_CATALOG = {
     "category": "Invitații de nuntă",
     "description": "Pentru cupluri urbane care vor ceva îndrăzneț: intro animat „Save the Date”, nume pe tot ecranul și fotografia în duoton lime.",
     "cartCategory": "Invitație de nuntă",
-    "image": "img/invitatii/modern-bold-preview.webp",
-    "page": "invitatii-live/modern-bold/index.html?v=1da8415405",
+    "image": "img/invitatii/modern-bold-preview.webp?v=ab3d242584",
+    "page": "invitatii-live/modern-bold/index.html?v=3524bf38af",
     "details": [
       "Se deschide cu un intro cinetic: cuvintele „Save the Date” apar pe rând, apoi data. La „Intră”, un panou lime trece peste ecran și dezvăluie numele voastre uriașe.",
       "Include fotografia în duoton cu autocolant rotativ, bandă care rulează, manifest care se aprinde cuvânt cu cuvânt la derulare, numărătoare inversă, „Salvează în calendar”, programul ca un line-up de festival, locații cu Google Maps și Waze, dress code, părinți și nași.",
@@ -198,7 +198,7 @@ window.DD_CATALOG = {
     "category": "Invitații de botez",
     "description": "Invitație de botez delicată și blândă, gândită pentru telefon.",
     "cartCategory": "Invitație de botez",
-    "image": "img/invitatii/baby-pastel-preview.webp",
+    "image": "img/invitatii/baby-pastel-preview.webp?v=b6448551ef",
     "page": "invitatii-live/baby-pastel/index.html?v=11474bc912",
     "details": [
       "Model dulce și luminos, potrivit pentru teme pastelate, florale sau cu decoruri fine de familie.",
@@ -230,7 +230,7 @@ window.DD_CATALOG = {
     "category": "Invitații de botez",
     "description": "Model de botez cu ritm narativ și o atmosferă de familie foarte caldă.",
     "cartCategory": "Invitație de botez",
-    "image": "img/invitatii/sweet-little-story-preview.webp",
+    "image": "img/invitatii/sweet-little-story-preview.webp?v=edcf8d176c",
     "page": "invitatii-live/sweet-little-story/index.html?v=8e4c067f65",
     "details": [
       "Potrivită când vreți un ton cald, emoționant și mai personal.",
@@ -262,7 +262,7 @@ window.DD_CATALOG = {
     "category": "Invitații de botez",
     "description": "Invitație de botez cu direcție regală și compoziție premium.",
     "cartCategory": "Invitație de botez",
-    "image": "img/invitatii/little-prince-princess-preview.webp",
+    "image": "img/invitatii/little-prince-princess-preview.webp?v=798fa64df2",
     "page": "invitatii-live/little-prince-princess/index.html?v=0728f6449d",
     "details": [
       "Atmosferă regală, accente fine și o compoziție elegantă pentru telefon.",
@@ -294,7 +294,7 @@ window.DD_CATALOG = {
     "category": "Evenimente private",
     "description": "Model premium pentru bal, cu prezență glamour și o structură clară.",
     "cartCategory": "Eveniment privat",
-    "image": "img/bob.webp",
+    "image": "img/bob.webp?v=3e36887bb1",
     "details": [
       "Ideal pentru licee, facultăți sau gale de debut, cu program, dress code, locație și RSVP clar așezate.",
       "După ce ne trimiteți detaliile, adaptăm culorile, sigla, textele și ordinea informațiilor exact pe stilul dorit."
@@ -310,7 +310,7 @@ window.DD_CATALOG = {
     "category": "Evenimente private",
     "description": "Pentru petreceri în club, lansări sau majorate, cu atmosferă urbană și ritm puternic.",
     "cartCategory": "Eveniment privat",
-    "image": "img/club.webp",
+    "image": "img/club.webp?v=b6e3db2ee4",
     "details": [
       "Potrivit pentru evenimente unde contează impactul vizual: line-up DJ, guest list, ora de acces și dress code.",
       "Designul poate fi pe culorile brandului, pe tema petrecerii sau într-o direcție complet personalizată."
@@ -326,7 +326,7 @@ window.DD_CATALOG = {
     "category": "Evenimente private",
     "description": "Variantă premium pentru cină privată, aniversare elegantă sau white party.",
     "cartCategory": "Eveniment privat",
-    "image": "img/18.webp",
+    "image": "img/18.webp?v=3e8ba3911a",
     "details": [
       "Potrivit când vreți un concept rafinat, cu ton premium și informații prezentate elegant.",
       "Poate include meniul, locația, harta, programul serii și un formular simplu de confirmare."
@@ -342,7 +342,7 @@ window.DD_CATALOG = {
     "category": "QR pentru poze și video",
     "description": "QR de masă cu fundal negru și accente aurii elegante.",
     "cartCategory": "QR pentru amintiri",
-    "image": "img/qr-previews/qr-black-gold-preview.webp",
+    "image": "img/qr-previews/qr-black-gold-preview.webp?v=9afe91ad7c",
     "details": [
       "Codurile QR se livrează tipărite pe carton gros, într-un format elegant, gata de pus pe masă.",
       "Suportul este inclus, iar livrarea o stabilim împreună, la adresa discutată după confirmarea comenzii."
@@ -358,7 +358,7 @@ window.DD_CATALOG = {
     "category": "QR pentru poze și video",
     "description": "QR pentru intrare sau photo corner, în bleu, ivory și detalii aurii.",
     "cartCategory": "QR pentru amintiri",
-    "image": "img/qr-previews/qr-blue-arch-preview.webp",
+    "image": "img/qr-previews/qr-blue-arch-preview.webp?v=ebfc42c466",
     "details": [
       "Potrivit pentru intrare, photo corner sau zona de welcome, tipărit pe carton gros și livrat cu suport.",
       "După comandă stabilim împreună dimensiunea dorită și adresa de livrare."
@@ -374,7 +374,7 @@ window.DD_CATALOG = {
     "category": "QR pentru poze și video",
     "description": "QR delicat, cu fundal ivory și accente florale, asortat cu invitația digitală.",
     "cartCategory": "QR pentru amintiri",
-    "image": "img/qr-previews/qr-floral-ivory-preview.webp",
+    "image": "img/qr-previews/qr-floral-ivory-preview.webp?v=b2f2279221",
     "details": [
       "Se poate comanda separat sau împreună cu invitația digitală, tipărit pe carton gros și cu suport inclus.",
       "Livrarea fizică se face ulterior, la adresa stabilită împreună după confirmarea comenzii."
@@ -390,7 +390,7 @@ window.DD_CATALOG = {
     "category": "Save the Date",
     "description": "Save the Date cinematic, pentru cupluri care vor un teaser regal și memorabil.",
     "cartCategory": "Save the Date",
-    "image": "img/save-the-date/save-the-date-editorial-1.webp",
+    "image": "img/save-the-date/save-the-date-editorial-1.webp?v=bde9642307",
     "details": [
       "Ne trimiteți fotografia dorită, data și direcția vizuală, iar noi construim designul în stilul ales.",
       "Înainte de varianta finală ajustăm textul, cromatica și compoziția, ca teaserul să se potrivească perfect cu invitația."
@@ -406,7 +406,7 @@ window.DD_CATALOG = {
     "category": "Save the Date",
     "description": "Variantă editorială, caldă și rafinată, pentru o lansare elegantă a datei.",
     "cartCategory": "Save the Date",
-    "image": "img/save-the-date/save-the-date-editorial-2.webp",
+    "image": "img/save-the-date/save-the-date-editorial-2.webp?v=58787a0e16",
     "details": [
       "Ne trimiteți fotografia preferată, iar noi pregătim compoziția, textul și atmosfera finală.",
       "Ideal de trimis înaintea invitației complete, ca teaser pentru familie, prieteni și invitați."
@@ -422,7 +422,7 @@ window.DD_CATALOG = {
     "category": "Save the Date",
     "description": "Save the Date alb-negru, elegant și modern, cu monogramă.",
     "cartCategory": "Save the Date",
-    "image": "img/save-the-date/save-the-date-editorial-3.webp",
+    "image": "img/save-the-date/save-the-date-editorial-3.webp?v=1699fd3bc0",
     "details": [
       "După ce primim fotografia și textul dorit, realizăm designul și revenim cu varianta pentru aprobare.",
       "Se personalizează cu monogramă, dată, locație și direcția de imagine dorită."
