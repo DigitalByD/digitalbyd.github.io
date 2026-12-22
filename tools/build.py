@@ -438,7 +438,7 @@ def build_index():
                 <div class="hero-arch"></div>
                 <div class="device device-hero">
                     <span class="device-notch"></span>
-                    <div class="device-screen"><img class="auto-scroll" src="img/invitatii/elegant-preview.webp" alt="" width="1000" height="2458" fetchpriority="high"></div>
+                    <div class="device-screen"><img class="auto-scroll" src="img/invitatii/elegant-preview.webp" alt="" width="1000" height="6923" fetchpriority="high"></div>
                 </div>
                 <div class="hero-card hero-card-a">
                     <img src="img/invitatii/minimalist-premium-preview.webp" alt="" loading="lazy">

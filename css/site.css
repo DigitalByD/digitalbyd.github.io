@@ -559,7 +559,7 @@ h2 { font-size: clamp(36px, 4.2vw, 58px); line-height: 1.04; }
 
 .auto-scroll {
     width: 100%;
-    animation: auto-scroll 26s ease-in-out 1.2s infinite alternate;
+    animation: auto-scroll 44s ease-in-out 1.2s infinite alternate;
 }
 
 @keyframes auto-scroll {

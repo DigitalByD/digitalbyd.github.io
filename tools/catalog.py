@@ -86,12 +86,12 @@ PRODUCTS = [
     {
         "key": "elegant", "id": "elegant", "cat": "nunta",
         "name": "Elegant", "style": "Clasic",
-        "short": "Luminos și rafinat, pentru nunți clasice și ballroom.",
-        "description": "Model luminos și premium, potrivit pentru nunți clasice și rafinate.",
+        "short": "Alb-negru, șampanie și auriu, pentru nunți clasice și ballroom.",
+        "description": "Invitație clasică de bal: se deschide ca două uși de salon, cu fotografia voastră pe tot ecranul și accente aurii.",
         "details": [
-            "Invitație cu aspect cald, rafinat și festiv, gândită pentru nunți elegante, clasice sau ballroom.",
-            "Poate include povestea voastră, programul zilei, harta locației, dress code, galerie foto și zona de confirmare.",
-            "Culorile, accentele decorative și textele se ajustează după tema nunții, ca invitația să pară făcută special pentru voi.",
+            "Se deschide cu două uși care se dau în lături și dezvăluie fotografia voastră pe tot ecranul, cu numele și data.",
+            "Include scrisoarea de invitație cu părinți și nași, numărătoare inversă, „Adaugă în calendar”, povestea voastră pe ani, locații cu Google Maps și Waze, programul serii și dress code cu paleta de culori.",
+            "Confirmarea întreabă de numărul de persoane, meniu și cazare. Fotografia, culorile și textele se adaptează pentru voi.",
         ],
         "image": "img/invitatii/elegant-preview.webp",
         "page": "invitatii-live/elegant/index.html",
