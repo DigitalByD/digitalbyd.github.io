@@ -196,14 +196,14 @@ window.DD_CATALOG = {
     "id": "baby-pastel",
     "name": "Baby Pastel",
     "category": "Invitații de botez",
-    "description": "Invitație de botez delicată și blândă, gândită pentru telefon.",
+    "description": "Invitație de botez dulce și jucăușă: invitatul sparge un balon, iar din confetti apare invitația celui mic.",
     "cartCategory": "Invitație de botez",
-    "image": "img/invitatii/baby-pastel-preview.webp?v=b6448551ef",
-    "page": "invitatii-live/baby-pastel/index.html?v=11474bc912",
+    "image": "img/invitatii/baby-pastel-preview.webp?v=9fa5b30d38",
+    "page": "invitatii-live/baby-pastel/index.html?v=535850ae9e",
     "details": [
-      "Model dulce și luminos, potrivit pentru teme pastelate, florale sau cu decoruri fine de familie.",
-      "Include numele copilului, data, biserica, restaurantul, programul și mesajul pentru invitați.",
-      "Se personalizează cu roz pudrat, bleu, ivory, bej, accente florale sau elemente din decorul botezului."
+      "Se deschide cu un buchet de baloane pastel care plutesc. Invitatul sparge balonul mare, iar celelalte zboară în timp ce cad confetti colorate.",
+      "Include mesajul scris „de bebeluș”, fișa „Despre mine” (data nașterii, greutate, lungime), numărătoare inversă în baloane, „Adaugă în calendar”, biserica și restaurantul cu Google Maps și Waze, părinți și nași.",
+      "Confirmarea numără separat adulții și copiii și întreabă de meniu. Se face în roz pentru fetiță sau bleu pentru băiețel, cu numele, fotografiile și textele voastre."
     ],
     "packages": [
       {

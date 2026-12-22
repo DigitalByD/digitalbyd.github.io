@@ -182,12 +182,12 @@ PRODUCTS = [
     {
         "key": "babyPastel", "id": "baby-pastel", "cat": "botez",
         "name": "Baby Pastel", "style": "Delicat",
-        "short": "Blândă și luminoasă, în nuanțe pastelate.",
-        "description": "Invitație de botez delicată și blândă, gândită pentru telefon.",
+        "short": "Baloane pastel, nori pufoși și un balon de spart la deschidere.",
+        "description": "Invitație de botez dulce și jucăușă: invitatul sparge un balon, iar din confetti apare invitația celui mic.",
         "details": [
-            "Model dulce și luminos, potrivit pentru teme pastelate, florale sau cu decoruri fine de familie.",
-            "Include numele copilului, data, biserica, restaurantul, programul și mesajul pentru invitați.",
-            "Se personalizează cu roz pudrat, bleu, ivory, bej, accente florale sau elemente din decorul botezului.",
+            "Se deschide cu un buchet de baloane pastel care plutesc. Invitatul sparge balonul mare, iar celelalte zboară în timp ce cad confetti colorate.",
+            "Include mesajul scris „de bebeluș”, fișa „Despre mine” (data nașterii, greutate, lungime), numărătoare inversă în baloane, „Adaugă în calendar”, biserica și restaurantul cu Google Maps și Waze, părinți și nași.",
+            "Confirmarea numără separat adulții și copiii și întreabă de meniu. Se face în roz pentru fetiță sau bleu pentru băiețel, cu numele, fotografiile și textele voastre.",
         ],
         "image": "img/invitatii/baby-pastel-preview.webp",
         "page": "invitatii-live/baby-pastel/index.html",
