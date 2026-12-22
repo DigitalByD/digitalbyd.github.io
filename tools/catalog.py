@@ -124,12 +124,12 @@ PRODUCTS = [
     {
         "key": "bohoChic", "id": "boho-chic", "cat": "nunta",
         "name": "Boho Chic", "style": "Boho",
-        "short": "Romantică și caldă, cu accente florale și organice.",
-        "description": "Invitație romantică și caldă, cu direcție boho și o atmosferă foarte plăcută pe telefon.",
+        "short": "Natural și relaxat: plic kraft, flori presate, teracotă și salvie.",
+        "description": "Pentru nunți în aer liber: invitația iese dintr-un plic kraft legat cu sfoară, cu ilustrații de pampas și eucalipt.",
         "details": [
-            "Potrivită pentru nunți outdoor, în grădină, la cort, pe terasă sau în decoruri naturale.",
-            "Include informațiile principale ale evenimentului, secțiuni vizuale aerisite și un ritm lin de parcurgere.",
-            "Paleta, florile și textele se adaptează pentru boho, rustic elegant, nude, ivory sau alte direcții apropiate.",
+            "Se deschide dintr-un plic de hârtie kraft cu o margaretă, apoi apare un apus ilustrat cu pampas și eucalipt care se leagănă ușor.",
+            "Include mesajul de bun venit, părinți și nași, numărătoare inversă, „Adaugă în calendar”, locația cu Google Maps și Waze, programul zilei, paleta de culori pentru ținută și sfaturi pentru invitați.",
+            "Confirmarea întreabă de persoane, preferințe de meniu (vegetarian, vegan, fără gluten) și brunch-ul de a doua zi. Culorile și textele se adaptează pentru voi.",
         ],
         "image": "img/invitatii/boho-chic-preview.webp",
         "page": "invitatii-live/boho-chic/index.html",
