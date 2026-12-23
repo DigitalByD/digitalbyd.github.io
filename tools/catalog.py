@@ -201,12 +201,12 @@ PRODUCTS = [
     {
         "key": "sweetLittleStory", "id": "sweet-little-story", "cat": "botez",
         "name": "Sweet Little Story", "style": "Poveste",
-        "short": "Caldă și expresivă, cu ritm de poveste de familie.",
-        "description": "Model de botez cu ritm narativ și o atmosferă de familie foarte caldă.",
+        "short": "O carte de povești: „A fost odată ca niciodată…”",
+        "description": "Invitație de botez scrisă ca o carte de povești: coperta se deschide, iar fiecare secțiune e un capitol din povestea celui mic.",
         "details": [
-            "Potrivită când vreți un ton cald, emoționant și mai personal.",
-            "Poate include un mesaj despre copil, detaliile ceremoniei, petrecerea, harta locației și confirmarea invitaților.",
-            "Textul, culorile și micile detalii vizuale se ajustează după tema voastră: elegantă, jucăușă, delicată sau clasică.",
+            "Se deschide cu o carte cu copertă de pânză și titlu auriu („Povestea lui David”), care se întoarce ca o pagină adevărată.",
+            "Capitolele spun povestea: pagina de titlu cu fotografia în ramă ovală, „Un băiețel pe nume…” cu data nașterii, greutatea și lungimea, „Ziua cea mare” cu numărătoare inversă și calendar, „Unde ne întâlnim” cu Google Maps și Waze și „Personajele poveștii”: părinții, nașii și micul erou.",
+            "Confirmarea e capitolul V: adulți și copii numărați separat, meniu și o urare pentru cel mic. Se face pentru băiețel sau fetiță, cu fotografia, numele și textele voastre.",
         ],
         "image": "img/invitatii/sweet-little-story-preview.webp",
         "page": "invitatii-live/sweet-little-story/index.html",

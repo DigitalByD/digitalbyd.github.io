@@ -228,14 +228,14 @@ window.DD_CATALOG = {
     "id": "sweet-little-story",
     "name": "Sweet Little Story",
     "category": "Invitații de botez",
-    "description": "Model de botez cu ritm narativ și o atmosferă de familie foarte caldă.",
+    "description": "Invitație de botez scrisă ca o carte de povești: coperta se deschide, iar fiecare secțiune e un capitol din povestea celui mic.",
     "cartCategory": "Invitație de botez",
-    "image": "img/invitatii/sweet-little-story-preview.webp?v=edcf8d176c",
-    "page": "invitatii-live/sweet-little-story/index.html?v=8e4c067f65",
+    "image": "img/invitatii/sweet-little-story-preview.webp?v=b160c9b906",
+    "page": "invitatii-live/sweet-little-story/index.html?v=6fcf7af976",
     "details": [
-      "Potrivită când vreți un ton cald, emoționant și mai personal.",
-      "Poate include un mesaj despre copil, detaliile ceremoniei, petrecerea, harta locației și confirmarea invitaților.",
-      "Textul, culorile și micile detalii vizuale se ajustează după tema voastră: elegantă, jucăușă, delicată sau clasică."
+      "Se deschide cu o carte cu copertă de pânză și titlu auriu („Povestea lui David”), care se întoarce ca o pagină adevărată.",
+      "Capitolele spun povestea: pagina de titlu cu fotografia în ramă ovală, „Un băiețel pe nume…” cu data nașterii, greutatea și lungimea, „Ziua cea mare” cu numărătoare inversă și calendar, „Unde ne întâlnim” cu Google Maps și Waze și „Personajele poveștii”: părinții, nașii și micul erou.",
+      "Confirmarea e capitolul V: adulți și copii numărați separat, meniu și o urare pentru cel mic. Se face pentru băiețel sau fetiță, cu fotografia, numele și textele voastre."
     ],
     "packages": [
       {
